@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-28T19:32:35.512254+00:00",
-  "nextUpdate": "2026-11-29T07:32:35.512254+00:00",
+  "updatedAt": "2026-11-29T05:32:56.280077+00:00",
+  "nextUpdate": "2026-11-29T17:32:56.280077+00:00",
   "sources": [
     {
       "name": "InfoQ 中文公众号候选源",
@@ -76,6 +76,27 @@
   "errors": [],
   "items": [
     {
+      "title": "Qwik 2.0 RC：替换 HTML 注释标记，实现更快的响应速度和无序流式传输",
+      "titleZh": "Qwik 2.0 RC：替换 HTML 注释标记，实现更快的响应速度和无序流式传输",
+      "summary": "刚刚发布的 2.0 候选版本（RC）旨在重写服务器端渲染 HTML 中可恢复状态的编码方式，并引入了实验性的乱序流式传输功能 Qwik 最初是由 Builder.io 开发的一个可恢复 JavaScript 框架。刚刚发布的 2.0 候选版本（RC）旨在重写服务器端渲染 HTML 中可恢复状态的编码方式，并引入了实验性的乱序流式传输功能 Qwik 2.0 RC 重构了服务端状态序列化机制，移除 HTML 注释标记，改用文档末尾的压...。性能测试显示其较 v1 提升 2.59 倍，交互所需 JS 体积从 59KB 降至 9KB 状态编码从注释迁移至文档末尾压缩块。",
+      "originalSummary": "刚刚发布的 2.0 候选版本（RC）旨在重写服务器端渲染 HTML 中可恢复状态的编码方式，并引入了实验性的乱序流式传输功能 Qwik 最初是由 Builder.io 开发的一个可恢复 JavaScript 框架。刚刚发布的 2.0 候选版本（RC）旨在重写服务器端渲染 HTML 中可恢复状态的编码方式，并引入了实验性的乱序流式传输功能 Qwik 2.0 RC 重构了服务端状态序列化机制，移除 HTML 注释标记，改用文档末尾的压...。性能测试显示其较 v1 提升 2.59 倍，交互所需 JS 体积从 59KB 降至 9KB 状态编码从注释迁移至文档末尾压缩块。",
+      "url": "https://www.infoq.cn/article/WoDauuU0C7iFk5XyWtsK?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文深度",
+      "region": "中文技术深度",
+      "publishedAt": "2026-11-29T11:00:00+00:00",
+      "tags": [
+        "架构",
+        "软件工程",
+        "中文深度"
+      ],
+      "analysisMethod": "article-text",
+      "sourceTextLength": 437,
+      "summaryLength": 235,
+      "summaryQuality": "medium",
+      "readerTextZh": "Qwik 最初是由 Builder.io 开发的一个可恢复 JavaScript 框架 刚刚发布的 2.0 候选版本（RC）旨在重写服务器端渲染 HTML 中可恢复状态的编码方式，并引入了实验性的乱序流式传输功能 Qwik 最初是由 Builder.io 开发的一个可恢复 JavaScript 框架 刚刚发布的 2.0 候选版本（RC）旨在重写服务器端渲染 HTML 中可恢复状态的编码方式，并引入了实验性的乱序流式传输功能 Qwik 2.0 RC 重构了服务端状态序列化机制，移除 HTML 注释标记，改用文档末尾的压缩块存储状态与虚拟节点，支持乱序流式传输 性能测试显示其较 v1 提升 2.59 倍，交互所需 JS 体积从 59KB 降至 9KB 状态编码从注释迁移至文档末尾压缩块 实现乱序流式传输，突破 v1 的有序写入瓶颈 交互 JS 体积降低 85%，显著提升首屏可交互速度 适合前端框架开发者、SSR/流式渲染工程师、性能优化工程师阅读",
+      "isTranslated": false
+    },
+    {
       "title": "《Agent 评测白皮书》系列01：Agent 评测全览",
       "titleZh": "《Agent 评测白皮书》系列01：Agent 评测全览",
       "summary": "当 Agent Harness 的任何一个环节发生变化——模型升级、Prompt 调整、知识库更新、Skill 新增或下线——都可以通过离线评测验证效果，避免不成熟的变更导致 Agent 能力劣化。借用 Anthropic《 Demystifying evals for AI agents 》文中对长程 Agent 评测 Task 定义：为“具有明确输入和成功标准的单个测试”，这个概念同样可以泛化到短程 Agent...。如果 Skill 都正常，但“数据对比类”任务占比从 10% 涨到 35%，那结论是用户结构变了、Agent 在新场景上能力不足——这两种情况的应对完全不同。",
@@ -83,7 +104,7 @@
       "url": "https://tech.meituan.com/2026/09/10/Agent-Evaluation-White-Paper-01.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-11-28T19:31:50.697697+00:00",
+      "publishedAt": "2026-11-29T05:32:07.080123+00:00",
       "tags": [
         "后端",
         "工程",
@@ -105,7 +126,7 @@
       "url": "https://tech.meituan.com/2026/09/22/Meituan-Foundation-Model-for-Recommendation.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-11-28T19:31:50.005943+00:00",
+      "publishedAt": "2026-11-29T05:32:06.328616+00:00",
       "tags": [
         "后端",
         "工程",
@@ -128,7 +149,7 @@
       "url": "https://tech.meituan.com/2026/10/15/Small-Language-Model-in-meituan.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-11-28T19:31:49.364430+00:00",
+      "publishedAt": "2026-11-29T05:32:05.658050+00:00",
       "tags": [
         "后端",
         "工程",
@@ -150,7 +171,7 @@
       "url": "https://tech.meituan.com/2026/10/22/LOOP-AutoResearch.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-11-28T19:31:48.627978+00:00",
+      "publishedAt": "2026-11-29T05:32:04.993618+00:00",
       "tags": [
         "后端",
         "工程",
@@ -173,7 +194,7 @@
       "url": "https://tech.meituan.com/2026/10/29/AI-Coding-IN-Distributed-Storage-System.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-11-28T19:31:47.953124+00:00",
+      "publishedAt": "2026-11-29T05:32:04.352734+00:00",
       "tags": [
         "后端",
         "工程",
@@ -195,7 +216,7 @@
       "url": "https://tech.meituan.com/2026/11/02/Meituan-LongCat-2.5.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-11-28T19:31:47.313181+00:00",
+      "publishedAt": "2026-11-29T05:32:03.680022+00:00",
       "tags": [
         "后端",
         "工程",
@@ -218,7 +239,7 @@
       "url": "https://tech.meituan.com/2026/11/10/Meituan-LongCat-2.5-Open-Source.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-11-28T19:31:46.623007+00:00",
+      "publishedAt": "2026-11-29T05:32:03.021927+00:00",
       "tags": [
         "后端",
         "工程",
@@ -241,7 +262,7 @@
       "url": "https://tech.meituan.com/2026/11/17/Agent-Evaluation-White-Paper-02.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-11-28T19:31:45.941545+00:00",
+      "publishedAt": "2026-11-29T05:32:02.378934+00:00",
       "tags": [
         "后端",
         "工程",
@@ -256,10 +277,78 @@
       "isTranslated": false
     },
     {
+      "title": "26. 随机访问O(1)！ArkTS动态数组ArrayList实战 - 老陈说编程",
+      "titleZh": "26. 随机访问O(1)！ArkTS动态数组ArrayList实战 - 老陈说编程",
+      "summary": "尖括号里写 string，devices 阅读全文 动态数组ArrayList，随机访问和遍历速度很快，需要频繁读取元素时是首选。尖括号里写 string，devices 动态数组 ArrayList，随机访问和遍历速度很快，需要频繁读取元素时是首选 视频在《 随机访问O(1)！。posted @ 2026-11-29 12:24 老陈说编程 阅读( 3 ) 评论( 1 ) 收藏 举报 公告。",
+      "originalSummary": "尖括号里写 string，devices 阅读全文 动态数组ArrayList，随机访问和遍历速度很快，需要频繁读取元素时是首选。尖括号里写 string，devices 动态数组 ArrayList，随机访问和遍历速度很快，需要频繁读取元素时是首选 视频在《 随机访问O(1)！。posted @ 2026-11-29 12:24 老陈说编程 阅读( 3 ) 评论( 1 ) 收藏 举报 公告。",
+      "url": "https://www.cnblogs.com/halfcode/p/23817584",
+      "source": "博客园技术文章",
+      "region": "中文技术深度",
+      "publishedAt": "2026-11-29T04:25:00+00:00",
+      "tags": [
+        "开发者",
+        "后端",
+        "中文深度",
+        "硬件",
+        "软件工程"
+      ],
+      "analysisMethod": "article-text",
+      "sourceTextLength": 759,
+      "summaryLength": 156,
+      "summaryQuality": "weak",
+      "readerTextZh": "【摘要】动态数组ArrayList，随机访问和遍历速度很快，需要频繁读取元素时是首选 ArkTS动态数组ArrayList实战》 导入与创建 先导入 ArrayList 尖括号里写 string，devices 阅读全文 动态数组ArrayList，随机访问和遍历速度很快，需要频繁读取元素时是首选 尖括号里写 string，devices 动态数组ArrayList，随机访问和遍历速度很快，需要频繁读取元素时是首选 尖括号里写 string，devices 动态数组 ArrayList，随机访问和遍历速度很快，需要频繁读取元素时是首选 视频在《 随机访问O(1)！ ArkTS动态数组ArrayList实战 》 先导入 ArrayList 尖括号里写 string ， devices 里就只能放字符串 import { ArrayList } from '@kit.ArkTS'",
+      "isTranslated": false
+    },
+    {
+      "title": "提示词工程实践——从给人像贴胡子说起 - 寻找无名的特质",
+      "titleZh": "提示词工程实践——从给人像贴胡子说起 - 寻找无名的特质",
+      "summary": "【摘要】在合集开发基于ComfyUI图片生成类应用Step by step（五）AI辅助开发Image Studio中，我们开发了一款图片生成工具 zhenl/image-studio。它基于 ComfyUI 和本地 Qwen Image 模型，实现“文生图”与“图生图”。同时它也是一款提示词调试工具——反 阅读全文。",
+      "originalSummary": "【摘要】在合集开发基于ComfyUI图片生成类应用Step by step（五）AI辅助开发Image Studio中，我们开发了一款图片生成工具 zhenl/image-studio。它基于 ComfyUI 和本地 Qwen Image 模型，实现“文生图”与“图生图”。同时它也是一款提示词调试工具——反 阅读全文。",
+      "url": "https://www.cnblogs.com/zhenl/p/23817460",
+      "source": "博客园技术文章",
+      "region": "中文技术深度",
+      "publishedAt": "2026-11-29T03:46:00+00:00",
+      "tags": [
+        "开发者",
+        "后端",
+        "中文深度",
+        "AI"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 159,
+      "summaryLength": 133,
+      "summaryQuality": "weak",
+      "readerTextZh": "【摘要】在合集开发基于ComfyUI图片生成类应用Step by step（五）AI辅助开发Image Studio中，我们开发了一款图片生成工具 zhenl/image-studio 它基于 ComfyUI 和本地 Qwen Image 模型，实现“文生图”与“图生图” 同时它也是一款提示词调试工具——反 阅读全文",
+      "isTranslated": false
+    },
+    {
+      "title": "我让 AI 读了我的数据库，它编出一个不存在的外键 - 9931666",
+      "titleZh": "我让 AI 读了我的数据库，它编出一个不存在的外键 - 9931666",
+      "summary": "【摘要】先说结论 我给 DeepSeek Harness 写了个插件：把数据库结构变成一棵 AI 能导航的树。直到我自己用它，并且盯着它的输出看，才发现一个让我后背发凉的问题： 在加入关联图之前，它会一本正经地推荐一张错的表。",
+      "originalSummary": "【摘要】先说结论 我给 DeepSeek Harness 写了个插件：把数据库结构变成一棵 AI 能导航的树。直到我自己用它，并且盯着它的输出看，才发现一个让我后背发凉的问题： 在加入关联图之前，它会一本正经地推荐一张错的表。",
+      "url": "https://www.cnblogs.com/Y9931666/p/23817383",
+      "source": "博客园技术文章",
+      "region": "中文技术深度",
+      "publishedAt": "2026-11-29T03:25:00+00:00",
+      "tags": [
+        "开发者",
+        "后端",
+        "中文深度",
+        "AI",
+        "软件工程"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 159,
+      "summaryLength": 97,
+      "summaryQuality": "weak",
+      "readerTextZh": "【摘要】先说结论 我给 DeepSeek Harness 写了个插件：把数据库结构变成一棵 AI 能导航的树 直到我自己用它，并且盯着它的输出看，才发现一个让我后背发凉的问题： 在加入关联图之前，它会一本正经地推荐一张错的表",
+      "isTranslated": false
+    },
+    {
       "title": "纯 Go 底层实战：百万级 GeoIP 内存索引与 nftables 无锁热切换设计 - anye1991",
       "titleZh": "纯 Go 底层实战：百万级 GeoIP 内存索引与 nftables 无锁热切换设计 - anye1991",
-      "summary": "本文深度剖析开源项目 gofw 的底层实现，探讨如何通过流式加载与最长前缀二分索引处理 141 万条 GeoIP 数据，以及利用原子指针（Atomic Pointer）实现用户态与内核 阅读全文 摘要： 在纯 Go 环境下构建 L3/L4 网络层防火墙，最大的...。今天，我们直接切入代码的深水区，聊聊用纯 Go 手搓底层网络组件时，两个极其核心的工程难点：千万级 IP 库的极速匹配与运行时的内核态热切换 一、 千万级 GeoIP 库：流式加载与最长前缀二分索引。要想实现国家级别的网络拦截，GeoIP 库的加载与查询是基础 市面上的外部 DBIP 全量库通常包含上百万条 IPv4 与 IPv6 的 CIDR 网段。",
-      "originalSummary": "本文深度剖析开源项目 gofw 的底层实现，探讨如何通过流式加载与最长前缀二分索引处理 141 万条 GeoIP 数据，以及利用原子指针（Atomic Pointer）实现用户态与内核 阅读全文 摘要： 在纯 Go 环境下构建 L3/L4 网络层防火墙，最大的...。今天，我们直接切入代码的深水区，聊聊用纯 Go 手搓底层网络组件时，两个极其核心的工程难点：千万级 IP 库的极速匹配与运行时的内核态热切换 一、 千万级 GeoIP 库：流式加载与最长前缀二分索引。要想实现国家级别的网络拦截，GeoIP 库的加载与查询是基础 市面上的外部 DBIP 全量库通常包含上百万条 IPv4 与 IPv6 的 CIDR 网段。",
+      "summary": "【摘要】摘要： 在纯 Go 环境下构建 L3/L4 网络层防火墙，最大的挑战在于海量数据的内存管理以及内核态规则的动态下发。本文深度剖析开源项目 gofw 的底层实现，探讨如何通过流式加载与最长前缀二分索引处理 141 万条 GeoIP 数据，以及利用原子指针（Atomic Pointer）实现用户态与内核 阅读全文。",
+      "originalSummary": "【摘要】摘要： 在纯 Go 环境下构建 L3/L4 网络层防火墙，最大的挑战在于海量数据的内存管理以及内核态规则的动态下发。本文深度剖析开源项目 gofw 的底层实现，探讨如何通过流式加载与最长前缀二分索引处理 141 万条 GeoIP 数据，以及利用原子指针（Atomic Pointer）实现用户态与内核 阅读全文。",
       "url": "https://www.cnblogs.com/anye1991/p/23814526",
       "source": "博客园技术文章",
       "region": "中文技术深度",
@@ -270,11 +359,11 @@
         "中文深度",
         "开源"
       ],
-      "analysisMethod": "article-text",
-      "sourceTextLength": 1966,
-      "summaryLength": 259,
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 159,
+      "summaryLength": 136,
       "summaryQuality": "weak",
-      "readerTextZh": "【摘要】摘要： 在纯 Go 环境下构建 L3/L4 网络层防火墙，最大的挑战在于海量数据的内存管理以及内核态规则的动态下发 本文深度剖析开源项目 gofw 的底层实现，探讨如何通过流式加载与最长前缀二分索引处理 141 万条 GeoIP 数据，以及利用原子指针（Atomic Pointer）实现用户态与内核 阅读全文 摘要： 在纯 Go 环境下构建 L3/L4 网络层防火墙，最大的挑战在于海量数据的内存管理以及内核态规则的动态下发 本文深度剖析开源项目 gofw 的底层实现，探讨如何通过流式加载与最长前缀二分索引处理 141 万条 GeoIP 数据，以及利用原子指针（Atomic Pointer）实现用户态与内核 摘要： 在纯 Go 环境下构建 L3/L4 网络层防火墙，最大的挑战在于海量数据的内存管理以及内核态规则的动态下发 本文深度剖析开源项目 gofw 的底层实现，探讨如何通过流式加载与最长前缀二分索引处理 141 万条 GeoIP 数据，以及利用原子指针（Atomic Pointer）实现用户态与内核态之间的无锁平滑切换 在上一篇关于网络层防火墙 gofw 的文章中，我们探讨了其在低配云主机上的性能调优与日志排坑 今天，我们直接切入代码的深水区，聊聊用纯 Go 手搓底层网络组件时，两个极其核心的工程难点：千万级 IP 库的极速匹配与运行时的内核态热切换 一、 千万级 GeoIP 库：流式加载与最长前缀二分索引 要想实现国家级别的网络拦截，GeoIP 库的加载与查询是基础 市面上的外部 DBIP 全量库通常包含上百万条 IPv4 与 IPv6 的 CIDR 网段 如果在 Go 里直接用 map[string]string 存储，不仅内存占用极大，且在路由匹配时无法实现“最长前缀”的语义 流式加载：在 geoip/ 包中，系统并没有把整个 CSV 读入内存再解析，而是利用 csv.Reader 进行流式逐行读取 这种做法的好处是，即使服务器的内存极小，也能平滑加载百万级数据，不会引发 OOM 分族与二分索引：数据结构上，它严格将 IPv4（597K+）与 IP...",
+      "readerTextZh": "【摘要】摘要： 在纯 Go 环境下构建 L3/L4 网络层防火墙，最大的挑战在于海量数据的内存管理以及内核态规则的动态下发 本文深度剖析开源项目 gofw 的底层实现，探讨如何通过流式加载与最长前缀二分索引处理 141 万条 GeoIP 数据，以及利用原子指针（Atomic Pointer）实现用户态与内核 阅读全文",
       "isTranslated": false
     },
     {
@@ -322,50 +411,6 @@
       "isTranslated": false
     },
     {
-      "title": "venv虚拟环境基础使用说明 - chinaxz",
-      "titleZh": "venv虚拟环境基础使用说明 - chinaxz",
-      "summary": "【摘要】venv 虚拟环境基础使用说明与入门教程 上一篇教程结尾留了个悬念：为什么不能把所有库都装在全局环境里？。两个项目要同一个库的不同版本，全局环境只能存一份，必然打架。虚拟环境就是解决这个问题的标准答案，而 venv 是 Python 自带的、零门槛的虚拟环境工具。",
-      "originalSummary": "【摘要】venv 虚拟环境基础使用说明与入门教程 上一篇教程结尾留了个悬念：为什么不能把所有库都装在全局环境里？。两个项目要同一个库的不同版本，全局环境只能存一份，必然打架。虚拟环境就是解决这个问题的标准答案，而 venv 是 Python 自带的、零门槛的虚拟环境工具。",
-      "url": "https://www.cnblogs.com/chinaxz/p/23814112",
-      "source": "博客园技术文章",
-      "region": "中文技术深度",
-      "publishedAt": "2026-11-28T12:52:00+00:00",
-      "tags": [
-        "开发者",
-        "后端",
-        "中文深度"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 159,
-      "summaryLength": 119,
-      "summaryQuality": "weak",
-      "readerTextZh": "【摘要】venv 虚拟环境基础使用说明与入门教程 上一篇教程结尾留了个悬念：为什么不能把所有库都装在全局环境里？ 两个项目要同一个库的不同版本，全局环境只能存一份，必然打架 虚拟环境就是解决这个问题的标准答案，而 venv 是 Python 自带的、零门槛的虚拟环境工具",
-      "isTranslated": false
-    },
-    {
-      "title": "技术没有按时改变世界，但有些事正在发生｜与 Werner 聊 2027 技术趋势的一小时",
-      "titleZh": "技术没有按时改变世界，但有些事正在发生｜与 Werner 聊 2027 技术趋势的一小时",
-      "summary": "2019 年，马斯克在 Tesla 自动驾驶投资者日上预测，到 2020 年，路上将有超过 100 万辆 Tesla 机器人出租车，乘客甚至可以在途中睡觉 在刚刚过去的小鹏科技日上，何小鹏也回顾了自己的预期：“2014 年，小鹏汽车正式成立。让 Agent 持续模拟攻击，把发现、验证与修复漏洞贯穿开发和运行 Sovereignty becomes a non-functional requirement：主权成为非功能性需求。他在原文中写道，活细胞为达到目标而调整行为的场景，此后一直留在他的记忆里 这家公司的 CL1 设备，把神经元、电极、软件和生命维持系统装在一起：软件提供环境，电信号把信息传给细胞，细胞的活动又影响环境，反馈由此形成闭环。",
-      "originalSummary": "2019 年，马斯克在 Tesla 自动驾驶投资者日上预测，到 2020 年，路上将有超过 100 万辆 Tesla 机器人出租车，乘客甚至可以在途中睡觉 在刚刚过去的小鹏科技日上，何小鹏也回顾了自己的预期：“2014 年，小鹏汽车正式成立。让 Agent 持续模拟攻击，把发现、验证与修复漏洞贯穿开发和运行 Sovereignty becomes a non-functional requirement：主权成为非功能性需求。他在原文中写道，活细胞为达到目标而调整行为的场景，此后一直留在他的记忆里 这家公司的 CL1 设备，把神经元、电极、软件和生命维持系统装在一起：软件提供环境，电信号把信息传给细胞，细胞的活动又影响环境，反馈由此形成闭环。",
-      "url": "https://www.infoq.cn/article/FBXHYmfe2kQm7gTAu4yK?utm_source=rss&utm_medium=article",
-      "source": "InfoQ 中文深度",
-      "region": "中文技术深度",
-      "publishedAt": "2026-11-28T12:07:43+00:00",
-      "tags": [
-        "架构",
-        "软件工程",
-        "中文深度",
-        "安全",
-        "机器人"
-      ],
-      "analysisMethod": "article-text",
-      "sourceTextLength": 2188,
-      "summaryLength": 280,
-      "summaryQuality": "strong",
-      "readerTextZh": "退休博士的技术愿望：一些过去的设想，正在找到更有效、更优雅的实现路径 退休博士的技术愿望：一些过去的设想，正在找到更有效、更优雅的实现路径 头图来自 Werner Vogels 个人博客：https://www.allthingsdistributed.com/ 即便是那些理工背景的 CEO，在科技趋势预测这件事儿上，通常也算不准时间 2015 年末，百度为无人驾驶列出了一张时间表：三年商用，五年量产，十年改变出行方式 2019 年，马斯克在 Tesla 自动驾驶投资者日上预测，到 2020 年，路上将有超过 100 万辆 Tesla 机器人出租车，乘客甚至可以在途中睡觉 在刚刚过去的小鹏科技日上，何小鹏也回顾了自己的预期：“2014 年，小鹏汽车正式成立 作为软件出身的创业者，我也曾经相信软件可以快速改变汽车行业 但在过去十二年里，我们在物理世界遇到的挑战远超预期 ” 技术预测经常与产品发布、融资和商业竞争交织在一起 我们期待它给出清晰的时间表，帮助判断什么时候投入、什么时候能够获得回报 但真实世界需要解决的问题，往往复杂的多 我更想知道的是：当一项技术没有如期成为成熟生意，它本身又走到了哪里？ 今年 11 月 20 日，我参加了亚马逊 CTO Werner Vogels 年度预测的媒体预沟通",
-      "isTranslated": false
-    },
-    {
       "title": "CF2081D MST in Modulo Graph - 头像是美食",
       "titleZh": "CF2081D MST in Modulo Graph - 头像是美食",
       "summary": "【摘要】CF2081D MST in Modulo Graph 思路分析 首先思考暴力，考虑给 \\(n\\) 个点两两连边，总共 \\(n^2\\) 条边。然后思考这些边哪些需要保留，很明显，边权小的优先保留，才能使最终总边权最小。",
@@ -409,27 +454,6 @@
       "isTranslated": false
     },
     {
-      "title": "用 DispatchProxy 实现动态代理和拦截器 - yuyuyui",
-      "titleZh": "用 DispatchProxy 实现动态代理和拦截器 - yuyuyui",
-      "summary": "【摘要】整理项目代码时，发现不少应用服务都在重复做几件事方法开始时记日志，结束时统计耗时，有些查询还要先查缓存。单看一个方法，几行代码不算多，但是放到几十个方法里，维护起来就麻烦了下面这个查询就是例子。public async Task GetAsync(Guid id) { _logg 阅读全文。",
-      "originalSummary": "【摘要】整理项目代码时，发现不少应用服务都在重复做几件事方法开始时记日志，结束时统计耗时，有些查询还要先查缓存。单看一个方法，几行代码不算多，但是放到几十个方法里，维护起来就麻烦了下面这个查询就是例子。public async Task GetAsync(Guid id) { _logg 阅读全文。",
-      "url": "https://www.cnblogs.com/taotaoi/p/23692874",
-      "source": "博客园技术文章",
-      "region": "中文技术深度",
-      "publishedAt": "2026-11-28T06:28:00+00:00",
-      "tags": [
-        "开发者",
-        "后端",
-        "中文深度"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 150,
-      "summaryLength": 128,
-      "summaryQuality": "weak",
-      "readerTextZh": "【摘要】整理项目代码时，发现不少应用服务都在重复做几件事方法开始时记日志，结束时统计耗时，有些查询还要先查缓存 单看一个方法，几行代码不算多，但是放到几十个方法里，维护起来就麻烦了下面这个查询就是例子 public async Task GetAsync(Guid id) { _logg 阅读全文",
-      "isTranslated": false
-    },
-    {
       "title": "「黑五」值得买：不容错过的数码硬件优惠",
       "titleZh": "「黑五」值得买：不容错过的数码硬件优惠",
       "summary": "然而，随着国补的上线、国产品牌的强势发展、亚马逊电商退出中国市场等因素的叠加，黑色星期五对我们的吸引力也越来越低 即便如此，临近 2026 年的黑色星期五我们还是整理了一些海外平台上的促销活动，主要是国内没有官方销售渠道的一些商品和当下比较热门的单品。可穿戴设备同样享有折扣，今年刚刚发布的无屏运动手环 Fitbit Air 套装 从 149.99 美元降至 119.99 美元，Fitbit Inspire 3 则从 99.95 美元降至 69.95 美元 如果你不太习...。",
@@ -450,28 +474,6 @@
       "summaryLength": 204,
       "summaryQuality": "strong",
       "readerTextZh": "除了软件服务，这个黑五还有这些硬件值得一看 查看全文 除了软件服务，这个黑五还有这些硬件值得一看 除了软件服务，这个黑五还有这些硬件值得一看 除了软件服务，这个黑五还有这些硬件值得一看 曾几何时，黑色星期五对于国内的数码爱好者来说也是一个重要的购物节日，一方面恰好衔接了双十一和双十二之间的空档期，另一方面能通过海外的平台购买到一些国内售价较高或者没有官方售卖渠道的商品 然而，随着国补的上线、国产品牌的强势发展、亚马逊电商退出中国市场等因素的叠加，黑色星期五对我们的吸引力也越来越低 即便如此，临近 2026 年的黑色星期五我们还是整理了一些海外平台上的促销活动，主要是国内没有官方销售渠道的一些商品和当下比较热门的单品 另外大家也可以比较下国内电商平台即将开始的双十二预热活动，综合考虑后再下手 如今，微信小程序已成为亚马逊中国海外购的唯一官方渠道 对于想要购买没有国行版本的 Android 手机的用户来说，这仍是一个相当靠谱的渠道 平台还会提前计算进口税费，主打一个海外数码购物无烦恼 虽说 2026 年数码产品及零部件普遍涨价，但如果你是非 Google Pixel 不买的 Android 死忠用户，那么选择亚马逊海外购准没错 以今年 Google 推出的 Pixel 11 系列为例，512 GB 版 Pixel 11 到手价可低至 5820.66 元，256 GB 版 Pixel 11 Pro 则可低至 6375.28 元 考虑到从 Pixel 11 系列开始，在国内网络环境下使用也不再需要太多折腾，还是相当值得推荐的 同样，如果你是 Google Pixel 的死忠粉，且有能力搞定转运、报关等一系列操作，那么购买 Google 硬件的最佳渠道可能就是官方商城 Google Store",
-      "isTranslated": false
-    },
-    {
-      "title": "你有没有好奇过 Linux 定时任务如何实现的？ - leikooo",
-      "titleZh": "你有没有好奇过 Linux 定时任务如何实现的？ - leikooo",
-      "summary": "【摘要】大家在服务器上应该都写过这样一行： 0 3 * * * /opt/backup.sh 每天凌晨 3 点，备份脚本准时跑起来，从来不用管。类似的事情还有很多： 每 5 分钟拉一次监控数据。用久了难免会好奇：机器是怎么知道「到点了」的？。",
-      "originalSummary": "【摘要】大家在服务器上应该都写过这样一行： 0 3 * * * /opt/backup.sh 每天凌晨 3 点，备份脚本准时跑起来，从来不用管。类似的事情还有很多： 每 5 分钟拉一次监控数据。用久了难免会好奇：机器是怎么知道「到点了」的？。",
-      "url": "https://www.cnblogs.com/leikooo/p/23810623",
-      "source": "博客园技术文章",
-      "region": "中文技术深度",
-      "publishedAt": "2026-11-28T03:10:00+00:00",
-      "tags": [
-        "开发者",
-        "后端",
-        "中文深度",
-        "开源"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 159,
-      "summaryLength": 90,
-      "summaryQuality": "weak",
-      "readerTextZh": "【摘要】大家在服务器上应该都写过这样一行： 0 3 * * * /opt/backup.sh 每天凌晨 3 点，备份脚本准时跑起来，从来不用管 类似的事情还有很多： 每 5 分钟拉一次监控数据 用久了难免会好奇：机器是怎么知道「到点了」的？",
       "isTranslated": false
     },
     {
