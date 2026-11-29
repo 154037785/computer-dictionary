@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-29T05:32:56.280077+00:00",
-  "nextUpdate": "2026-11-29T17:32:56.280077+00:00",
+  "updatedAt": "2026-11-29T19:56:17.465757+00:00",
+  "nextUpdate": "2026-11-30T07:56:17.465757+00:00",
   "sources": [
     {
       "name": "InfoQ 中文公众号候选源",
@@ -76,24 +76,26 @@
   "errors": [],
   "items": [
     {
-      "title": "Qwik 2.0 RC：替换 HTML 注释标记，实现更快的响应速度和无序流式传输",
-      "titleZh": "Qwik 2.0 RC：替换 HTML 注释标记，实现更快的响应速度和无序流式传输",
-      "summary": "刚刚发布的 2.0 候选版本（RC）旨在重写服务器端渲染 HTML 中可恢复状态的编码方式，并引入了实验性的乱序流式传输功能 Qwik 最初是由 Builder.io 开发的一个可恢复 JavaScript 框架。刚刚发布的 2.0 候选版本（RC）旨在重写服务器端渲染 HTML 中可恢复状态的编码方式，并引入了实验性的乱序流式传输功能 Qwik 2.0 RC 重构了服务端状态序列化机制，移除 HTML 注释标记，改用文档末尾的压...。性能测试显示其较 v1 提升 2.59 倍，交互所需 JS 体积从 59KB 降至 9KB 状态编码从注释迁移至文档末尾压缩块。",
-      "originalSummary": "刚刚发布的 2.0 候选版本（RC）旨在重写服务器端渲染 HTML 中可恢复状态的编码方式，并引入了实验性的乱序流式传输功能 Qwik 最初是由 Builder.io 开发的一个可恢复 JavaScript 框架。刚刚发布的 2.0 候选版本（RC）旨在重写服务器端渲染 HTML 中可恢复状态的编码方式，并引入了实验性的乱序流式传输功能 Qwik 2.0 RC 重构了服务端状态序列化机制，移除 HTML 注释标记，改用文档末尾的压...。性能测试显示其较 v1 提升 2.59 倍，交互所需 JS 体积从 59KB 降至 9KB 状态编码从注释迁移至文档末尾压缩块。",
-      "url": "https://www.infoq.cn/article/WoDauuU0C7iFk5XyWtsK?utm_source=rss&utm_medium=article",
+      "title": "估值430亿、明年1月量产：何小鹏详谈人形机器人何以反向颠覆车企",
+      "titleZh": "估值430亿、明年1月量产：何小鹏详谈人形机器人何以反向颠覆车企",
+      "summary": "但即便跻身国内第一梯队，距离真正意义上的完全自动驾驶， 仍有不小的距离 12 年造车，让何小鹏见识了算法在真实道路上能走多远，也让他看清了 算法在物理世界的诸多局限 ——复杂的硬件、不可预测的长尾环境，以及成本、安全和可靠性等现实约束，远比模型指标难缠得多。但钻进汽车行业后，他才明白，在同等能力下 把成本打下来 20%甚至 30%，往往更有杀伤力 在物理世界里， 模型指标拉高，从来不等于产品价值等比例放大 ——硬件成本、实时响应、制造一致性与安全责任，任何一环掉链子，技术都...。",
+      "originalSummary": "但即便跻身国内第一梯队，距离真正意义上的完全自动驾驶， 仍有不小的距离 12 年造车，让何小鹏见识了算法在真实道路上能走多远，也让他看清了 算法在物理世界的诸多局限 ——复杂的硬件、不可预测的长尾环境，以及成本、安全和可靠性等现实约束，远比模型指标难缠得多。但钻进汽车行业后，他才明白，在同等能力下 把成本打下来 20%甚至 30%，往往更有杀伤力 在物理世界里， 模型指标拉高，从来不等于产品价值等比例放大 ——硬件成本、实时响应、制造一致性与安全责任，任何一环掉链子，技术都...。",
+      "url": "https://www.infoq.cn/article/yBW8DMsxTdqOzpmqJCCZ?utm_source=rss&utm_medium=article",
       "source": "InfoQ 中文深度",
       "region": "中文技术深度",
-      "publishedAt": "2026-11-29T11:00:00+00:00",
+      "publishedAt": "2026-11-29T21:52:37+00:00",
       "tags": [
         "架构",
         "软件工程",
-        "中文深度"
+        "中文深度",
+        "AI",
+        "安全"
       ],
       "analysisMethod": "article-text",
-      "sourceTextLength": 437,
-      "summaryLength": 235,
-      "summaryQuality": "medium",
-      "readerTextZh": "Qwik 最初是由 Builder.io 开发的一个可恢复 JavaScript 框架 刚刚发布的 2.0 候选版本（RC）旨在重写服务器端渲染 HTML 中可恢复状态的编码方式，并引入了实验性的乱序流式传输功能 Qwik 最初是由 Builder.io 开发的一个可恢复 JavaScript 框架 刚刚发布的 2.0 候选版本（RC）旨在重写服务器端渲染 HTML 中可恢复状态的编码方式，并引入了实验性的乱序流式传输功能 Qwik 2.0 RC 重构了服务端状态序列化机制，移除 HTML 注释标记，改用文档末尾的压缩块存储状态与虚拟节点，支持乱序流式传输 性能测试显示其较 v1 提升 2.59 倍，交互所需 JS 体积从 59KB 降至 9KB 状态编码从注释迁移至文档末尾压缩块 实现乱序流式传输，突破 v1 的有序写入瓶颈 交互 JS 体积降低 85%，显著提升首屏可交互速度 适合前端框架开发者、SSR/流式渲染工程师、性能优化工程师阅读",
+      "sourceTextLength": 2306,
+      "summaryLength": 204,
+      "summaryQuality": "strong",
+      "readerTextZh": "今天看起来是车企跨界造机器人，明天很可能变成机器人公司从高维向下收割车企 今天看起来是车企跨界造机器人，明天很可能变成机器人公司从高维向下收割车企 尤其在这批互联网出身的造车新势力里，他对前沿技术的押注，算得上相当激进：不仅敢跨界进入 陌生产业 ，还习惯把筹码押在 技术门槛高、短期难见回报 的方向上 早年，他凭 UC 浏览器在移动互联网站稳脚跟，又在行业黄金期将一手创办的公司卖给阿里 转身跨界造车后，他一头扎进了 人工智能最难兑现的应用方向 之一：智能驾驶 从早期的 XPILOT、端到端，再到如今量产上车的第二代 VLA，小鹏将 智能辅助驾驶做成了自己的招牌 但即便跻身国内第一梯队，距离真正意义上的完全自动驾驶， 仍有不小的距离 12 年造车，让何小鹏见识了算法在真实道路上能走多远，也让他看清了 算法在物理世界的诸多局限 ——复杂的硬件、不可预测的长尾环境，以及成本、安全和可靠性等现实约束，远比模型指标难缠得多 这也构成了他如今理解 “物理 AI” 的一个重要起点 然而，造车这场硬仗远未结束，何小鹏又把筹码推向了一个更难的产业——人形机器人—— 不仅亲自兼任业务 CEO、拿下超 9 亿美元首轮融资，还明确将在明年 1 月启动硬件量产 这很难称得上是造车的顺水推舟 智能驾驶终究有车道与交规兜底，人形机器人却 要闯入无边界的开放空间 ，直面灵巧抓取、全身协调与近距离人机交互 但在何小鹏看来，当汽车越来越依赖 AI 应对真实世界， 车企与机器人公司的边界正在改写 他甚至抛出了一个颇具冲击力的判断： 未来汽车公司最大的对手 ，或许不是另一家车企， 而是率先造出通用人形机器人的公司 这究竟是看穿终局的提前卡位，还是车企高估了自身技术的可迁移性？ 在小鹏科技日与会后的采访中，何小鹏正面回应了外界的疑虑，回答甚至颇为坦诚：他复盘了从 软件思维转向硬件现实后的认知反转 ，拆解了“大模型打开上限、工程守住下限”的 物理 AI 法则 ，主动聊起 IRON 砍掉外观噱头、仍留模型 Bug 的真实进度，也抛出了“ 通用人形机器人公司可能反向颠覆车企 ”的重要判断 一年前，小鹏 Iron...",
       "isTranslated": false
     },
     {
@@ -104,7 +106,7 @@
       "url": "https://tech.meituan.com/2026/09/10/Agent-Evaluation-White-Paper-01.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-11-29T05:32:07.080123+00:00",
+      "publishedAt": "2026-11-29T19:55:34.111820+00:00",
       "tags": [
         "后端",
         "工程",
@@ -126,7 +128,7 @@
       "url": "https://tech.meituan.com/2026/09/22/Meituan-Foundation-Model-for-Recommendation.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-11-29T05:32:06.328616+00:00",
+      "publishedAt": "2026-11-29T19:55:33.477839+00:00",
       "tags": [
         "后端",
         "工程",
@@ -149,7 +151,7 @@
       "url": "https://tech.meituan.com/2026/10/15/Small-Language-Model-in-meituan.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-11-29T05:32:05.658050+00:00",
+      "publishedAt": "2026-11-29T19:55:32.816079+00:00",
       "tags": [
         "后端",
         "工程",
@@ -171,7 +173,7 @@
       "url": "https://tech.meituan.com/2026/10/22/LOOP-AutoResearch.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-11-29T05:32:04.993618+00:00",
+      "publishedAt": "2026-11-29T19:55:32.171274+00:00",
       "tags": [
         "后端",
         "工程",
@@ -194,7 +196,7 @@
       "url": "https://tech.meituan.com/2026/10/29/AI-Coding-IN-Distributed-Storage-System.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-11-29T05:32:04.352734+00:00",
+      "publishedAt": "2026-11-29T19:55:31.528767+00:00",
       "tags": [
         "后端",
         "工程",
@@ -216,7 +218,7 @@
       "url": "https://tech.meituan.com/2026/11/02/Meituan-LongCat-2.5.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-11-29T05:32:03.680022+00:00",
+      "publishedAt": "2026-11-29T19:55:30.897673+00:00",
       "tags": [
         "后端",
         "工程",
@@ -239,7 +241,7 @@
       "url": "https://tech.meituan.com/2026/11/10/Meituan-LongCat-2.5-Open-Source.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-11-29T05:32:03.021927+00:00",
+      "publishedAt": "2026-11-29T19:55:30.260470+00:00",
       "tags": [
         "后端",
         "工程",
@@ -262,7 +264,7 @@
       "url": "https://tech.meituan.com/2026/11/17/Agent-Evaluation-White-Paper-02.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-11-29T05:32:02.378934+00:00",
+      "publishedAt": "2026-11-29T19:55:29.616528+00:00",
       "tags": [
         "后端",
         "工程",
@@ -277,26 +279,200 @@
       "isTranslated": false
     },
     {
-      "title": "26. 随机访问O(1)！ArkTS动态数组ArrayList实战 - 老陈说编程",
-      "titleZh": "26. 随机访问O(1)！ArkTS动态数组ArrayList实战 - 老陈说编程",
-      "summary": "尖括号里写 string，devices 阅读全文 动态数组ArrayList，随机访问和遍历速度很快，需要频繁读取元素时是首选。尖括号里写 string，devices 动态数组 ArrayList，随机访问和遍历速度很快，需要频繁读取元素时是首选 视频在《 随机访问O(1)！。posted @ 2026-11-29 12:24 老陈说编程 阅读( 3 ) 评论( 1 ) 收藏 举报 公告。",
-      "originalSummary": "尖括号里写 string，devices 阅读全文 动态数组ArrayList，随机访问和遍历速度很快，需要频繁读取元素时是首选。尖括号里写 string，devices 动态数组 ArrayList，随机访问和遍历速度很快，需要频繁读取元素时是首选 视频在《 随机访问O(1)！。posted @ 2026-11-29 12:24 老陈说编程 阅读( 3 ) 评论( 1 ) 收藏 举报 公告。",
-      "url": "https://www.cnblogs.com/halfcode/p/23817584",
+      "title": "我和 rust-anything：AI 时代，重写代码不再靠“信心“，而靠“证据“",
+      "titleZh": "我和 rust-anything：AI 时代，重写代码不再靠“信心“，而靠“证据“",
+      "summary": "我和 rust-anything：AI 时代，重写代码不再靠\"信心\"，而靠\"证据\" 开篇｜如果 AI 一天能写几十万行代码，重构会变简单吗？。先问一个问题： 如果未来 AI 可以一天生成几十万行代码， 我和 rust-anything：AI 时代，重写代码不再靠 我和 rust-anything：AI 时代，重写代码不再靠\"信心\"，而靠\"证据\" 首先和筒子们说...。未来的软件工程，会越来越依赖证据保证变化 如果未来 AI 可以一天生成几十万行代码，软件重构会因此变得简单吗？。",
+      "originalSummary": "我和 rust-anything：AI 时代，重写代码不再靠\"信心\"，而靠\"证据\" 开篇｜如果 AI 一天能写几十万行代码，重构会变简单吗？。先问一个问题： 如果未来 AI 可以一天生成几十万行代码， 我和 rust-anything：AI 时代，重写代码不再靠 我和 rust-anything：AI 时代，重写代码不再靠\"信心\"，而靠\"证据\" 首先和筒子们说...。未来的软件工程，会越来越依赖证据保证变化 如果未来 AI 可以一天生成几十万行代码，软件重构会因此变得简单吗？。",
+      "url": "https://juejin.cn/post/7713510606993571875",
+      "source": "掘金技术社区",
+      "region": "中文技术深度",
+      "publishedAt": "2026-11-29T17:17:58+00:00",
+      "tags": [
+        "前端",
+        "后端",
+        "开发者",
+        "AI"
+      ],
+      "analysisMethod": "article-text",
+      "sourceTextLength": 1421,
+      "summaryLength": 190,
+      "summaryQuality": "weak",
+      "readerTextZh": "我和 rust-anything：AI 时代，重写代码不再靠\"信心\"，而靠\"证据\" 开篇｜如果 AI 一天能写几十万行代码，重构会变简单吗？ 先问一个问题： 如果未来 AI 可以一天生成几十万行代码， 我和 rust-anything：AI 时代，重写代码不再靠 我和 rust-anything：AI 时代，重写代码不再靠\"信心\"，而靠\"证据\" 首先和筒子们说声抱歉，最近断更有点久了，闭关修炼的有点久了，今天和大家聊聊我的闭关的成果，首先我们来聊聊rust-anything,鄙人不才暂居项目的二号人物😄，我今天不是来嘚瑟的哈，我是想跟筒子聊聊关于当下的AI软件工程哪些发生了改变哪些还是不变的，我的观点是： 过去的软件工程，靠经验保证质量 未来的软件工程，会越来越依赖证据保证变化 如果未来 AI 可以一天生成几十万行代码，软件重构会因此变得简单吗？ 因为软件工程里真正困难的事，从来不是\"写代码\"，也不是\"生成代码\"，而是： 这篇文章不打算介绍一个 Rust 开源项目 我想把它拆开，讲清楚它 为什么这么设计 ，以及它让我重新思考了什么 但大量企业的核心系统，依然跑在 Java、C++、Python、JavaScript、PHP 上 旧系统里沉淀的不只是代码，还有十年间踩过的坑、修过的 bug、对接过的奇怪上下游 这些东西比代码本身更值钱，也更难迁移 行为不可知 旧系统里有大量隐含逻辑：边界条件、历史兼容、异常流程 文档里没有，注释里没有，往往只有当年写代码的人才知道，甚至他们自己也忘了 测试无法覆盖真实世界",
+      "isTranslated": false
+    },
+    {
+      "title": "Aspire 17：先算三笔账，再谈升级 - 张善友",
+      "titleZh": "Aspire 17：先算三笔账，再谈升级 - 张善友",
+      "summary": "有三处改动让我停了下来： 团队的默认配置可以放进一个 Git 仓库，CLI 直接认 agent 技能改由插件分发，不再往你代码仓库里写 Markdown 阅读全文 Aspire 17 刚发布，官方给这次发布的说法是 \"ready for primetime\"。平台团队把服务模板、内部托管集成、agent 技能放进一个 Git 仓库， aspire new 和 aspire init 会提示这个来源， aspire add 能找到内部包源， aspire agent init...。说明里明确写了，模板和插件是可以执行代码的，所以这些默认值不构成强制策略，开发者自己决定信不信 一个愿意让执行代码的默认值进入团队仓库的框架，它对协作的假设已经和前几个版本不一样了 早期版本跑完 as...。",
+      "originalSummary": "有三处改动让我停了下来： 团队的默认配置可以放进一个 Git 仓库，CLI 直接认 agent 技能改由插件分发，不再往你代码仓库里写 Markdown 阅读全文 Aspire 17 刚发布，官方给这次发布的说法是 \"ready for primetime\"。平台团队把服务模板、内部托管集成、agent 技能放进一个 Git 仓库， aspire new 和 aspire init 会提示这个来源， aspire add 能找到内部包源， aspire agent init...。说明里明确写了，模板和插件是可以执行代码的，所以这些默认值不构成强制策略，开发者自己决定信不信 一个愿意让执行代码的默认值进入团队仓库的框架，它对协作的假设已经和前几个版本不一样了 早期版本跑完 as...。",
+      "url": "https://www.cnblogs.com/shanyou/p/23820090",
       "source": "博客园技术文章",
       "region": "中文技术深度",
-      "publishedAt": "2026-11-29T04:25:00+00:00",
+      "publishedAt": "2026-11-29T15:28:00+00:00",
       "tags": [
         "开发者",
         "后端",
         "中文深度",
-        "硬件",
         "软件工程"
       ],
       "analysisMethod": "article-text",
-      "sourceTextLength": 759,
-      "summaryLength": 156,
+      "sourceTextLength": 2407,
+      "summaryLength": 291,
       "summaryQuality": "weak",
-      "readerTextZh": "【摘要】动态数组ArrayList，随机访问和遍历速度很快，需要频繁读取元素时是首选 ArkTS动态数组ArrayList实战》 导入与创建 先导入 ArrayList 尖括号里写 string，devices 阅读全文 动态数组ArrayList，随机访问和遍历速度很快，需要频繁读取元素时是首选 尖括号里写 string，devices 动态数组ArrayList，随机访问和遍历速度很快，需要频繁读取元素时是首选 尖括号里写 string，devices 动态数组 ArrayList，随机访问和遍历速度很快，需要频繁读取元素时是首选 视频在《 随机访问O(1)！ ArkTS动态数组ArrayList实战 》 先导入 ArrayList 尖括号里写 string ， devices 里就只能放字符串 import { ArrayList } from '@kit.ArkTS'",
+      "readerTextZh": "【摘要】Aspire 17 刚发布，官方给这次发布的说法是 \"ready for primetime\" 有三处改动让我停了下来： 团队的默认配置可以放进一个 Git 仓库，CLI 直接认 agent 技能改由插件分发，不再往你代码仓库里写 Markdown 阅读全文 Aspire 17 刚发布，官方给这次发布的说法是 \"ready for primetime\" 有三处改动让我停了下来： 团队的默认配置可以放进一个 Git 仓库，CLI 直接认 agent 技能改由插件分发，不再往你代码仓库里 Aspire 17 刚发布，官方给这次发布的说法是 \"ready for primetime\" 有三处改动让我停了下来： 团队的默认配置可以放进一个 Git 仓库，CLI 直接认 agent 技能改由插件分发，不再往你代码仓库里 Aspire 17 刚发布，官方给这次发布的说法是 \"ready for primetime\" agent 技能改由插件分发，不再往你代码仓库里写 Markdown 这三件事指向同一件事： Aspire 想从\"跑服务的工具\"，变成\"团队建平台的底座\" 过去新同事入职，或者平台团队想推一套统一的托管集成，靠的是 wiki 加口头约定，代码要散在各个仓库里自己抄 这一版加了 ASPIRE_INIT_SOURCE_URL 平台团队把服务模板、内部托管集成、agent 技能放进一个 Git 仓库， aspire new 和 aspire init 会提示这个来源， aspire add 能找到内部包源， aspire agent init 负责配置团队技能 aspire new --template-repository https://github.com/Azure/aspire-templates 有个细节容易被跳过 说明里明确写了，模板和插件是可以执行代码的，所以这些默认值不构成强制策略，开发者自己决定信不信 一个愿意让执行代码的默认值进入团队仓库的框架，它对协作的假设已经和前几个版本不一样了 早期版本跑完 aspire agent init ，会往...",
+      "isTranslated": false
+    },
+    {
+      "title": "基于 .NET 11 深入理解 ThreadPool - 黑洞视界",
+      "titleZh": "基于 .NET 11 深入理解 ThreadPool - 黑洞视界",
+      "summary": "【摘要】目录基于 .NET 11 深入理解 ThreadPool前言ThreadPool 的整体设计工作线程与工作项共享资源与执行上下文基本调度单元队列系统：全局队列与本地队列工作线程：取出、执行与等待工作项的提交与执行工作线程执行委托的两条路径工作项的执行上...。",
+      "originalSummary": "【摘要】目录基于 .NET 11 深入理解 ThreadPool前言ThreadPool 的整体设计工作线程与工作项共享资源与执行上下文基本调度单元队列系统：全局队列与本地队列工作线程：取出、执行与等待工作项的提交与执行工作线程执行委托的两条路径工作项的执行上...。",
+      "url": "https://www.cnblogs.com/eventhorizon/p/23819911",
+      "source": "博客园技术文章",
+      "region": "中文技术深度",
+      "publishedAt": "2026-11-29T14:16:00+00:00",
+      "tags": [
+        "开发者",
+        "后端",
+        "中文深度"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 159,
+      "summaryLength": 119,
+      "summaryQuality": "weak",
+      "readerTextZh": "【摘要】目录基于 .NET 11 深入理解 ThreadPool前言ThreadPool 的整体设计工作线程与工作项共享资源与执行上下文基本调度单元队列系统：全局队列与本地队列工作线程：取出、执行与等待工作项的提交与执行工作线程执行委托的两条路径工作项的执行上下文线程池的队列调度提交到本地队列或全局队列本地 阅读全文",
+      "isTranslated": false
+    },
+    {
+      "title": "【轻量化复刻大模型 / KIMI K3】MoonViT-V2 视觉通路交互式演示 - 罗西的思考",
+      "titleZh": "【轻量化复刻大模型 / KIMI K3】MoonViT-V2 视觉通路交互式演示 - 罗西的思考",
+      "summary": "【摘要】【轻量化复刻大模型 / KIMI K3】MoonViT-V2 视觉通路交互式演示 目录【轻量化复刻大模型 / KIMI K3】MoonViT-V2 视觉通路交互式演示0x01 实现概览0x02 运行方式0x03 核心数学3.1 总体公式3.2 子机制分...。",
+      "originalSummary": "【摘要】【轻量化复刻大模型 / KIMI K3】MoonViT-V2 视觉通路交互式演示 目录【轻量化复刻大模型 / KIMI K3】MoonViT-V2 视觉通路交互式演示0x01 实现概览0x02 运行方式0x03 核心数学3.1 总体公式3.2 子机制分...。",
+      "url": "https://www.cnblogs.com/rossiXYZ/p/23746165",
+      "source": "博客园技术文章",
+      "region": "中文技术深度",
+      "publishedAt": "2026-11-29T13:45:00+00:00",
+      "tags": [
+        "开发者",
+        "后端",
+        "中文深度",
+        "AI"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 159,
+      "summaryLength": 104,
+      "summaryQuality": "weak",
+      "readerTextZh": "【摘要】【轻量化复刻大模型 / KIMI K3】MoonViT-V2 视觉通路交互式演示 目录【轻量化复刻大模型 / KIMI K3】MoonViT-V2 视觉通路交互式演示0x01 实现概览0x02 运行方式0x03 核心数学3.1 总体公式3.2 子机制分解3.3 关键洞察0x04 每个 Tab 的详细 阅读全文",
+      "isTranslated": false
+    },
+    {
+      "title": "如何基于 uv 构建 JupyterLab 工作流 - xiaoniu142857",
+      "titleZh": "如何基于 uv 构建 JupyterLab 工作流 - xiaoniu142857",
+      "summary": "【摘要】1. 概览 本文主要介绍如何基于 uv 构建 JupyterLab 工作流，并让同一套 JupyterLab 安装服务于多个相互隔离的项目。这在 Kaggle 比赛等场景中非常有用。具体地： 使用 uv tool 安装 JupyterLab，将它放在独立的工具环境中。",
+      "originalSummary": "【摘要】1. 概览 本文主要介绍如何基于 uv 构建 JupyterLab 工作流，并让同一套 JupyterLab 安装服务于多个相互隔离的项目。这在 Kaggle 比赛等场景中非常有用。具体地： 使用 uv tool 安装 JupyterLab，将它放在独立的工具环境中。",
+      "url": "https://www.cnblogs.com/xiaoniu142857/p/23819672",
+      "source": "博客园技术文章",
+      "region": "中文技术深度",
+      "publishedAt": "2026-11-29T12:38:00+00:00",
+      "tags": [
+        "开发者",
+        "后端",
+        "中文深度"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 159,
+      "summaryLength": 114,
+      "summaryQuality": "weak",
+      "readerTextZh": "【摘要】1. 概览 本文主要介绍如何基于 uv 构建 JupyterLab 工作流，并让同一套 JupyterLab 安装服务于多个相互隔离的项目 这在 Kaggle 比赛等场景中非常有用 具体地： 使用 uv tool 安装 JupyterLab，将它放在独立的工具环境中 使用 uv-kernel-m 阅读全文",
+      "isTranslated": false
+    },
+    {
+      "title": "为什么越来越多人用Sa-Token？ - 苏三说技术",
+      "titleZh": "为什么越来越多人用Sa-Token？ - 苏三说技术",
+      "summary": "【摘要】前言 从Spring Security到Sa-Token，Java权限认证的一次效率革命 前阵子帮一个团队做技术评审，发现了一个非常典型的现象。他们的新项目在技术选型的时候，团队内部吵得不可开交——架构师坚持要用Spring Security，说这是“企业级标准”。资深开发说Spring Sec 阅读全文。",
+      "originalSummary": "【摘要】前言 从Spring Security到Sa-Token，Java权限认证的一次效率革命 前阵子帮一个团队做技术评审，发现了一个非常典型的现象。他们的新项目在技术选型的时候，团队内部吵得不可开交——架构师坚持要用Spring Security，说这是“企业级标准”。资深开发说Spring Sec 阅读全文。",
+      "url": "https://www.cnblogs.com/12lisu/p/23818860",
+      "source": "博客园技术文章",
+      "region": "中文技术深度",
+      "publishedAt": "2026-11-29T08:23:00+00:00",
+      "tags": [
+        "开发者",
+        "后端",
+        "中文深度",
+        "安全",
+        "软件工程"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 159,
+      "summaryLength": 138,
+      "summaryQuality": "weak",
+      "readerTextZh": "【摘要】前言 从Spring Security到Sa-Token，Java权限认证的一次效率革命 前阵子帮一个团队做技术评审，发现了一个非常典型的现象 他们的新项目在技术选型的时候，团队内部吵得不可开交——架构师坚持要用Spring Security，说这是“企业级标准” 资深开发说Spring Sec 阅读全文",
+      "isTranslated": false
+    },
+    {
+      "title": "ArcZip：更关心「下一步」的解压工具",
+      "titleZh": "ArcZip：更关心「下一步」的解压工具",
+      "summary": "我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文 Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选 Matrix 最优质的文章，展示来自用户的最真实的体验和观点 大家好，我是 Mac 张，一名主要分享 Mac 使用技巧和软件体验的自媒体博主，也是 ArcZip 的开发者。",
+      "originalSummary": "我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文 Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选 Matrix 最优质的文章，展示来自用户的最真实的体验和观点 大家好，我是 Mac 张，一名主要分享 Mac 使用技巧和软件体验的自媒体博主，也是 ArcZip 的开发者。",
+      "url": "https://sspai.com/post/119133",
+      "source": "少数派深度",
+      "region": "中文技术深度",
+      "publishedAt": "2026-11-29T07:54:33+00:00",
+      "tags": [
+        "工具",
+        "数字生活",
+        "中文深度",
+        "软件工程"
+      ],
+      "analysisMethod": "article-text",
+      "sourceTextLength": 2536,
+      "summaryLength": 180,
+      "summaryQuality": "weak",
+      "readerTextZh": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考 我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点 文章代表作者个人观点 ... 查看全文 Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考 文章代表作者个人观点 Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考 文章代表作者个人观点 Matrix 是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考 我们会不定期挑选 Matrix 最优质的文章，展示来自用户的最真实的体验和观点 大家好，我是 Mac 张，一名主要分享 Mac 使用技巧和软件体验的自媒体博主，也是 ArcZip 的开发者 平时我更多是在介绍别人的软件，这次想和大家聊聊自己的作品：我为什么要做 ArcZip，以及它的这些设计是怎么来的 我对这个问题的答案是极为明确的：需要！ 诚然，macOS 上已经有相当多可供你选择的解压缩工具，但我认为它们都没有回答一个根本问题 这个问题的答案看似简单：不就是为了压缩或者解压缩吗？",
+      "isTranslated": false
+    },
+    {
+      "title": "Antigravity 进阶工作流全解：从 Rules、Plan、Grill-me 到双模型接力、Swarm 与动态工作流 - BytesLoop",
+      "titleZh": "Antigravity 进阶工作流全解：从 Rules、Plan、Grill-me 到双模型接力、Swarm 与动态工作流 - BytesLoop",
+      "summary": "【摘要】结论先行 很多人刚上手 AI 编程工具时，习惯只用一个对话框直接写提示词让模型改代码，遇到复杂项目便容易出现「改东忘西、反复返工、Token 消耗失控」的问题。真正决定开发体验上限的，往往不只是底层模型本身，而是外层的 Harness（工程化调度与约束体系）。将 Antigravity 的基础特性 阅读全文。",
+      "originalSummary": "【摘要】结论先行 很多人刚上手 AI 编程工具时，习惯只用一个对话框直接写提示词让模型改代码，遇到复杂项目便容易出现「改东忘西、反复返工、Token 消耗失控」的问题。真正决定开发体验上限的，往往不只是底层模型本身，而是外层的 Harness（工程化调度与约束体系）。将 Antigravity 的基础特性 阅读全文。",
+      "url": "https://www.cnblogs.com/iwanc/p/23814667",
+      "source": "博客园技术文章",
+      "region": "中文技术深度",
+      "publishedAt": "2026-11-29T07:39:00+00:00",
+      "tags": [
+        "开发者",
+        "后端",
+        "中文深度",
+        "AI",
+        "软件工程"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 159,
+      "summaryLength": 136,
+      "summaryQuality": "weak",
+      "readerTextZh": "【摘要】结论先行 很多人刚上手 AI 编程工具时，习惯只用一个对话框直接写提示词让模型改代码，遇到复杂项目便容易出现「改东忘西、反复返工、Token 消耗失控」的问题 真正决定开发体验上限的，往往不只是底层模型本身，而是外层的 Harness（工程化调度与约束体系） 将 Antigravity 的基础特性 阅读全文",
+      "isTranslated": false
+    },
+    {
+      "title": "Redis 明明有 10GB 数据，fork 为什么一瞬间就完成了？ - leikooo",
+      "titleZh": "Redis 明明有 10GB 数据，fork 为什么一瞬间就完成了？ - leikooo",
+      "summary": "【摘要】大家用 Redis 久了，多少会碰到这几件怪事： 一个占了 10GB 内存的 Redis，执行 BGSAVE 要 fork 出一个子进程去写 RDB 文件，可 fork 几乎是一瞬间就返回了，10GB 的数据好像根本没被复制。运维总叮嘱「Redis 所在的机器内存别用满，要给持久化留余量」，可既然 阅读全文。",
+      "originalSummary": "【摘要】大家用 Redis 久了，多少会碰到这几件怪事： 一个占了 10GB 内存的 Redis，执行 BGSAVE 要 fork 出一个子进程去写 RDB 文件，可 fork 几乎是一瞬间就返回了，10GB 的数据好像根本没被复制。运维总叮嘱「Redis 所在的机器内存别用满，要给持久化留余量」，可既然 阅读全文。",
+      "url": "https://www.cnblogs.com/leikooo/p/23818156",
+      "source": "博客园技术文章",
+      "region": "中文技术深度",
+      "publishedAt": "2026-11-29T06:42:00+00:00",
+      "tags": [
+        "开发者",
+        "后端",
+        "中文深度"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 159,
+      "summaryLength": 129,
+      "summaryQuality": "weak",
+      "readerTextZh": "【摘要】大家用 Redis 久了，多少会碰到这几件怪事： 一个占了 10GB 内存的 Redis，执行 BGSAVE 要 fork 出一个子进程去写 RDB 文件，可 fork 几乎是一瞬间就返回了，10GB 的数据好像根本没被复制 运维总叮嘱「Redis 所在的机器内存别用满，要给持久化留余量」，可既然 阅读全文",
       "isTranslated": false
     },
     {
@@ -319,161 +495,6 @@
       "summaryLength": 133,
       "summaryQuality": "weak",
       "readerTextZh": "【摘要】在合集开发基于ComfyUI图片生成类应用Step by step（五）AI辅助开发Image Studio中，我们开发了一款图片生成工具 zhenl/image-studio 它基于 ComfyUI 和本地 Qwen Image 模型，实现“文生图”与“图生图” 同时它也是一款提示词调试工具——反 阅读全文",
-      "isTranslated": false
-    },
-    {
-      "title": "我让 AI 读了我的数据库，它编出一个不存在的外键 - 9931666",
-      "titleZh": "我让 AI 读了我的数据库，它编出一个不存在的外键 - 9931666",
-      "summary": "【摘要】先说结论 我给 DeepSeek Harness 写了个插件：把数据库结构变成一棵 AI 能导航的树。直到我自己用它，并且盯着它的输出看，才发现一个让我后背发凉的问题： 在加入关联图之前，它会一本正经地推荐一张错的表。",
-      "originalSummary": "【摘要】先说结论 我给 DeepSeek Harness 写了个插件：把数据库结构变成一棵 AI 能导航的树。直到我自己用它，并且盯着它的输出看，才发现一个让我后背发凉的问题： 在加入关联图之前，它会一本正经地推荐一张错的表。",
-      "url": "https://www.cnblogs.com/Y9931666/p/23817383",
-      "source": "博客园技术文章",
-      "region": "中文技术深度",
-      "publishedAt": "2026-11-29T03:25:00+00:00",
-      "tags": [
-        "开发者",
-        "后端",
-        "中文深度",
-        "AI",
-        "软件工程"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 159,
-      "summaryLength": 97,
-      "summaryQuality": "weak",
-      "readerTextZh": "【摘要】先说结论 我给 DeepSeek Harness 写了个插件：把数据库结构变成一棵 AI 能导航的树 直到我自己用它，并且盯着它的输出看，才发现一个让我后背发凉的问题： 在加入关联图之前，它会一本正经地推荐一张错的表",
-      "isTranslated": false
-    },
-    {
-      "title": "纯 Go 底层实战：百万级 GeoIP 内存索引与 nftables 无锁热切换设计 - anye1991",
-      "titleZh": "纯 Go 底层实战：百万级 GeoIP 内存索引与 nftables 无锁热切换设计 - anye1991",
-      "summary": "【摘要】摘要： 在纯 Go 环境下构建 L3/L4 网络层防火墙，最大的挑战在于海量数据的内存管理以及内核态规则的动态下发。本文深度剖析开源项目 gofw 的底层实现，探讨如何通过流式加载与最长前缀二分索引处理 141 万条 GeoIP 数据，以及利用原子指针（Atomic Pointer）实现用户态与内核 阅读全文。",
-      "originalSummary": "【摘要】摘要： 在纯 Go 环境下构建 L3/L4 网络层防火墙，最大的挑战在于海量数据的内存管理以及内核态规则的动态下发。本文深度剖析开源项目 gofw 的底层实现，探讨如何通过流式加载与最长前缀二分索引处理 141 万条 GeoIP 数据，以及利用原子指针（Atomic Pointer）实现用户态与内核 阅读全文。",
-      "url": "https://www.cnblogs.com/anye1991/p/23814526",
-      "source": "博客园技术文章",
-      "region": "中文技术深度",
-      "publishedAt": "2026-11-28T15:04:00+00:00",
-      "tags": [
-        "开发者",
-        "后端",
-        "中文深度",
-        "开源"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 159,
-      "summaryLength": 136,
-      "summaryQuality": "weak",
-      "readerTextZh": "【摘要】摘要： 在纯 Go 环境下构建 L3/L4 网络层防火墙，最大的挑战在于海量数据的内存管理以及内核态规则的动态下发 本文深度剖析开源项目 gofw 的底层实现，探讨如何通过流式加载与最长前缀二分索引处理 141 万条 GeoIP 数据，以及利用原子指针（Atomic Pointer）实现用户态与内核 阅读全文",
-      "isTranslated": false
-    },
-    {
-      "title": "企业级 npm 私服安全治理实践：从依赖瘦身、dist-tags 陷阱到元数据修复规范 - emiya丶zero",
-      "titleZh": "企业级 npm 私服安全治理实践：从依赖瘦身、dist-tags 陷阱到元数据修复规范 - emiya丶zero",
-      "summary": "【摘要】企业级 npm 私服安全治理实践：从依赖瘦身、dist-tags 陷阱到元数据修复规范 摘要：在互联网开源 npm 仓库供应链投毒频发的严峻背景下，企业决定全面切断公网直连，实施“私服隔离 + 审批准入”的安全治理策略，并利用生产构建主机的 packa...。",
-      "originalSummary": "【摘要】企业级 npm 私服安全治理实践：从依赖瘦身、dist-tags 陷阱到元数据修复规范 摘要：在互联网开源 npm 仓库供应链投毒频发的严峻背景下，企业决定全面切断公网直连，实施“私服隔离 + 审批准入”的安全治理策略，并利用生产构建主机的 packa...。",
-      "url": "https://www.cnblogs.com/emiyazero/p/23814514",
-      "source": "博客园技术文章",
-      "region": "中文技术深度",
-      "publishedAt": "2026-11-28T14:58:00+00:00",
-      "tags": [
-        "开发者",
-        "后端",
-        "中文深度",
-        "安全",
-        "开源"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 159,
-      "summaryLength": 109,
-      "summaryQuality": "weak",
-      "readerTextZh": "【摘要】企业级 npm 私服安全治理实践：从依赖瘦身、dist-tags 陷阱到元数据修复规范 摘要：在互联网开源 npm 仓库供应链投毒频发的严峻背景下，企业决定全面切断公网直连，实施“私服隔离 + 审批准入”的安全治理策略，并利用生产构建主机的 package-lock.json 对庞大臃肿的代理缓存库 阅读全文",
-      "isTranslated": false
-    },
-    {
-      "title": "01-日程和待办挤进 300×380：桌面组件「今日安排」实现笔记 - ucfar",
-      "titleZh": "01-日程和待办挤进 300×380：桌面组件「今日安排」实现笔记 - ucfar",
-      "summary": "【摘要】日程和待办挤进 300×380：桌面组件「今日安排」实现笔记 桌面组件深度解析系列 01 / 16。UCalendar 是一个 Windows 桌面日历，技术栈是 Tauri 2 + React + Rust + SQLite。UCalendar 第一次启动时会 阅读全文。",
-      "originalSummary": "【摘要】日程和待办挤进 300×380：桌面组件「今日安排」实现笔记 桌面组件深度解析系列 01 / 16。UCalendar 是一个 Windows 桌面日历，技术栈是 Tauri 2 + React + Rust + SQLite。UCalendar 第一次启动时会 阅读全文。",
-      "url": "https://www.cnblogs.com/ucfar/p/23814295",
-      "source": "博客园技术文章",
-      "region": "中文技术深度",
-      "publishedAt": "2026-11-28T13:46:00+00:00",
-      "tags": [
-        "开发者",
-        "后端",
-        "中文深度"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 159,
-      "summaryLength": 109,
-      "summaryQuality": "weak",
-      "readerTextZh": "【摘要】日程和待办挤进 300×380：桌面组件「今日安排」实现笔记 桌面组件深度解析系列 01 / 16 UCalendar 是一个 Windows 桌面日历，技术栈是 Tauri 2 + React + Rust + SQLite UCalendar 第一次启动时会 阅读全文",
-      "isTranslated": false
-    },
-    {
-      "title": "CF2081D MST in Modulo Graph - 头像是美食",
-      "titleZh": "CF2081D MST in Modulo Graph - 头像是美食",
-      "summary": "【摘要】CF2081D MST in Modulo Graph 思路分析 首先思考暴力，考虑给 \\(n\\) 个点两两连边，总共 \\(n^2\\) 条边。然后思考这些边哪些需要保留，很明显，边权小的优先保留，才能使最终总边权最小。",
-      "originalSummary": "【摘要】CF2081D MST in Modulo Graph 思路分析 首先思考暴力，考虑给 \\(n\\) 个点两两连边，总共 \\(n^2\\) 条边。然后思考这些边哪些需要保留，很明显，边权小的优先保留，才能使最终总边权最小。",
-      "url": "https://www.cnblogs.com/CJRcn/p/23813147",
-      "source": "博客园技术文章",
-      "region": "中文技术深度",
-      "publishedAt": "2026-11-28T08:54:00+00:00",
-      "tags": [
-        "开发者",
-        "后端",
-        "中文深度"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 159,
-      "summaryLength": 85,
-      "summaryQuality": "weak",
-      "readerTextZh": "【摘要】CF2081D MST in Modulo Graph 思路分析 首先思考暴力，考虑给 \\(n\\) 个点两两连边，总共 \\(n^2\\) 条边 然后思考这些边哪些需要保留，很明显，边权小的优先保留，才能使最终总边权最小",
-      "isTranslated": false
-    },
-    {
-      "title": "【轻量化复刻大模型 / KIMI K3】MoonViT-V2 视觉处理梳理 - 罗西的思考",
-      "titleZh": "【轻量化复刻大模型 / KIMI K3】MoonViT-V2 视觉处理梳理 - 罗西的思考",
-      "summary": "【摘要】【轻量化复刻大模型 / KIMI K3】MoonViT-V2 视觉处理梳理 目录【轻量化复刻大模型 / KIMI K3】MoonViT-V2 视觉处理梳理0x00 概要0.1 原始论文0.2 关键信息完整性0.3 直接相关的图/表0x01 为何要加入视...。",
-      "originalSummary": "【摘要】【轻量化复刻大模型 / KIMI K3】MoonViT-V2 视觉处理梳理 目录【轻量化复刻大模型 / KIMI K3】MoonViT-V2 视觉处理梳理0x00 概要0.1 原始论文0.2 关键信息完整性0.3 直接相关的图/表0x01 为何要加入视...。",
-      "url": "https://www.cnblogs.com/rossiXYZ/p/23746138",
-      "source": "博客园技术文章",
-      "region": "中文技术深度",
-      "publishedAt": "2026-11-28T07:39:00+00:00",
-      "tags": [
-        "开发者",
-        "后端",
-        "中文深度",
-        "AI"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 159,
-      "summaryLength": 102,
-      "summaryQuality": "weak",
-      "readerTextZh": "【摘要】【轻量化复刻大模型 / KIMI K3】MoonViT-V2 视觉处理梳理 目录【轻量化复刻大模型 / KIMI K3】MoonViT-V2 视觉处理梳理0x00 概要0.1 原始论文0.2 关键信息完整性0.3 直接相关的图/表0x01 为何要加入视觉信息1.1 从静态识别转向过程理解1.2 支撑 阅读全文",
-      "isTranslated": false
-    },
-    {
-      "title": "「黑五」值得买：不容错过的数码硬件优惠",
-      "titleZh": "「黑五」值得买：不容错过的数码硬件优惠",
-      "summary": "然而，随着国补的上线、国产品牌的强势发展、亚马逊电商退出中国市场等因素的叠加，黑色星期五对我们的吸引力也越来越低 即便如此，临近 2026 年的黑色星期五我们还是整理了一些海外平台上的促销活动，主要是国内没有官方销售渠道的一些商品和当下比较热门的单品。可穿戴设备同样享有折扣，今年刚刚发布的无屏运动手环 Fitbit Air 套装 从 149.99 美元降至 119.99 美元，Fitbit Inspire 3 则从 99.95 美元降至 69.95 美元 如果你不太习...。",
-      "originalSummary": "然而，随着国补的上线、国产品牌的强势发展、亚马逊电商退出中国市场等因素的叠加，黑色星期五对我们的吸引力也越来越低 即便如此，临近 2026 年的黑色星期五我们还是整理了一些海外平台上的促销活动，主要是国内没有官方销售渠道的一些商品和当下比较热门的单品。可穿戴设备同样享有折扣，今年刚刚发布的无屏运动手环 Fitbit Air 套装 从 149.99 美元降至 119.99 美元，Fitbit Inspire 3 则从 99.95 美元降至 69.95 美元 如果你不太习...。",
-      "url": "https://sspai.com/post/119651",
-      "source": "少数派深度",
-      "region": "中文技术深度",
-      "publishedAt": "2026-11-28T03:30:00+00:00",
-      "tags": [
-        "工具",
-        "数字生活",
-        "中文深度",
-        "AI",
-        "硬件"
-      ],
-      "analysisMethod": "article-text",
-      "sourceTextLength": 3298,
-      "summaryLength": 204,
-      "summaryQuality": "strong",
-      "readerTextZh": "除了软件服务，这个黑五还有这些硬件值得一看 查看全文 除了软件服务，这个黑五还有这些硬件值得一看 除了软件服务，这个黑五还有这些硬件值得一看 除了软件服务，这个黑五还有这些硬件值得一看 曾几何时，黑色星期五对于国内的数码爱好者来说也是一个重要的购物节日，一方面恰好衔接了双十一和双十二之间的空档期，另一方面能通过海外的平台购买到一些国内售价较高或者没有官方售卖渠道的商品 然而，随着国补的上线、国产品牌的强势发展、亚马逊电商退出中国市场等因素的叠加，黑色星期五对我们的吸引力也越来越低 即便如此，临近 2026 年的黑色星期五我们还是整理了一些海外平台上的促销活动，主要是国内没有官方销售渠道的一些商品和当下比较热门的单品 另外大家也可以比较下国内电商平台即将开始的双十二预热活动，综合考虑后再下手 如今，微信小程序已成为亚马逊中国海外购的唯一官方渠道 对于想要购买没有国行版本的 Android 手机的用户来说，这仍是一个相当靠谱的渠道 平台还会提前计算进口税费，主打一个海外数码购物无烦恼 虽说 2026 年数码产品及零部件普遍涨价，但如果你是非 Google Pixel 不买的 Android 死忠用户，那么选择亚马逊海外购准没错 以今年 Google 推出的 Pixel 11 系列为例，512 GB 版 Pixel 11 到手价可低至 5820.66 元，256 GB 版 Pixel 11 Pro 则可低至 6375.28 元 考虑到从 Pixel 11 系列开始，在国内网络环境下使用也不再需要太多折腾，还是相当值得推荐的 同样，如果你是 Google Pixel 的死忠粉，且有能力搞定转运、报关等一系列操作，那么购买 Google 硬件的最佳渠道可能就是官方商城 Google Store",
       "isTranslated": false
     },
     {
@@ -678,114 +699,6 @@
       "isTranslated": false
     },
     {
-      "title": "求帮忙判断下这个前离职员工做恶可能性有多大？",
-      "titleZh": "求帮忙判断下这个前离职员工做恶可能性有多大？",
-      "summary": "我们遇到一起 EC2 服务器被异常登录、数据库数据被下载的事件，想请有 AWS 或 Linux 取证经验的同行帮忙判断一下，现有证据能在多大程度上指向原运维。1 月 19 日 ，我们通知原运维结束合作。1 月 23 日 ，原运维把 MFA 手机寄给接手的同事，交接记录中没有这把 root 密钥。",
-      "originalSummary": "我们遇到一起 EC2 服务器被异常登录、数据库数据被下载的事件，想请有 AWS 或 Linux 取证经验的同行帮忙判断一下，现有证据能在多大程度上指向原运维。1 月 19 日 ，我们通知原运维结束合作。1 月 23 日 ，原运维把 MFA 手机寄给接手的同事，交接记录中没有这把 root 密钥。",
-      "url": "https://segmentfault.com/q/1010000048424686",
-      "source": "SegmentFault 思否",
-      "region": "中文技术深度",
-      "publishedAt": "2026-11-25T04:58:32+00:00",
-      "tags": [
-        "开发者",
-        "前端",
-        "后端",
-        "开源",
-        "硬件"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 426,
-      "summaryLength": 121,
-      "summaryQuality": "weak",
-      "readerTextZh": "我们遇到一起 EC2 服务器被异常登录、数据库数据被下载的事件，想请有 AWS 或 Linux 取证经验的同行帮忙判断一下，现有证据能在多大程度上指向原运维 1 月 19 日 ，我们通知原运维结束合作 当时，绑定 AWS 账号 MFA 的手机仍由他保管 根据此前核对的记录，涉事的 Linux root SSH 密钥是在当天创建的 1 月 23 日 ，原运维把 MFA 手机寄给接手的同事，交接记录中没有这把 root 密钥 我们平时用 ec2-user 做运维，交接时轮换的也是 ec2-user 的 SSH 密钥 接手同事之后一直按这个流程维护，当时没有发现 root 用户还有一把能直接登录的密钥 11 月 21 日 ，有人用这把 root 私钥登录服务器，下载了全部数据库数据",
-      "isTranslated": false
-    },
-    {
-      "title": "Node.js 使用 Axios 请求时，如何配置 HTTP 代理并验证是否生效？",
-      "titleZh": "Node.js 使用 Axios 请求时，如何配置 HTTP 代理并验证是否生效？",
-      "summary": "使用 HTTP 代理地址：http://用户名:密码@代理IP:端口。我现在需要在 Node.js 里通过代理发送请求，想确认请求是否真的走了代理，而不是本地直连。const agent = new httpsProxyAgent.HttpsProxyAgent(proxyUrl)。",
-      "originalSummary": "使用 HTTP 代理地址：http://用户名:密码@代理IP:端口。我现在需要在 Node.js 里通过代理发送请求，想确认请求是否真的走了代理，而不是本地直连。const agent = new httpsProxyAgent.HttpsProxyAgent(proxyUrl)。",
-      "url": "https://segmentfault.com/q/1010000048424441",
-      "source": "SegmentFault 思否",
-      "region": "中文技术深度",
-      "publishedAt": "2026-11-25T02:55:00+00:00",
-      "tags": [
-        "开发者",
-        "前端",
-        "后端"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 822,
-      "summaryLength": 117,
-      "summaryQuality": "weak",
-      "readerTextZh": "使用 HTTP 代理地址：http://用户名:密码@代理IP:端口 我现在需要在 Node.js 里通过代理发送请求，想确认请求是否真的走了代理，而不是本地直连 const axios = require(\"axios\") const httpsProxyAgent = require(\"https-proxy-agent\") const proxyUrl = \"http://用户名:密码@代理IP:端口\" const agent = new httpsProxyAgent.HttpsProxyAgent(proxyUrl) async function testProxy() { const res = await axios.get(\"https://api.ipify.org?",
-      "isTranslated": false
-    },
-    {
-      "title": "一瞬即逝，如何锁定？",
-      "titleZh": "一瞬即逝，如何锁定？",
-      "summary": "闪现目标的抓拍与识别（边缘掠过/树荫间闪现）。难度 A｜边缘斜掠 目标自画面边缘斜向穿入，视场内仅停留 1~2 秒，随即出画。难度 B｜树荫闪现 视场覆盖树荫 A、B 两片区域，树冠下不可见，仅林间空隙可观测，窗口 1~2 秒。",
-      "originalSummary": "闪现目标的抓拍与识别（边缘掠过/树荫间闪现）。难度 A｜边缘斜掠 目标自画面边缘斜向穿入，视场内仅停留 1~2 秒，随即出画。难度 B｜树荫闪现 视场覆盖树荫 A、B 两片区域，树冠下不可见，仅林间空隙可观测，窗口 1~2 秒。",
-      "url": "https://segmentfault.com/q/1010000048424301",
-      "source": "SegmentFault 思否",
-      "region": "中文技术深度",
-      "publishedAt": "2026-11-25T02:21:35+00:00",
-      "tags": [
-        "开发者",
-        "前端",
-        "后端"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 233,
-      "summaryLength": 88,
-      "summaryQuality": "weak",
-      "readerTextZh": "闪现目标的抓拍与识别（边缘掠过/树荫间闪现） 难度 A｜边缘斜掠 目标自画面边缘斜向穿入，视场内仅停留 1~2 秒，随即出画 难度 B｜树荫闪现 视场覆盖树荫 A、B 两片区域，树冠下不可见，仅林间空隙可观测，窗口 1~2 秒 不限姿态・不限落点 不要求机体水平，不要求云台正对目标 目标落在边缘、中心或角部，均须完成抓拍识别 闪现目标抓拍与识别， 1~2 秒窗口，考验捕捉与识别",
-      "isTranslated": false
-    },
-    {
-      "title": "如何实现绕点飞行 360° ， 旋转圈 360°？",
-      "titleZh": "如何实现绕点飞行 360° ， 旋转圈 360°？",
-      "summary": "场景 A｜绕点飞行 360° 沿目标点上方定高圆航线环绕。机头与云台指向目标，yaw 保持 0°，仅调 pitch，视锥轴线穿过目标点、锥底落在目标上，目标保持视野中心。场景 B｜旋转圈 360° 沿圆形航线跟踪，机头与云台均指向圆的切线方向，速度方向与机头一致。",
-      "originalSummary": "场景 A｜绕点飞行 360° 沿目标点上方定高圆航线环绕。机头与云台指向目标，yaw 保持 0°，仅调 pitch，视锥轴线穿过目标点、锥底落在目标上，目标保持视野中心。场景 B｜旋转圈 360° 沿圆形航线跟踪，机头与云台均指向圆的切线方向，速度方向与机头一致。",
-      "url": "https://segmentfault.com/q/1010000048422850",
-      "source": "SegmentFault 思否",
-      "region": "中文技术深度",
-      "publishedAt": "2026-11-24T09:05:10+00:00",
-      "tags": [
-        "开发者",
-        "前端",
-        "后端",
-        "云计算"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 203,
-      "summaryLength": 108,
-      "summaryQuality": "weak",
-      "readerTextZh": "场景 A｜绕点飞行 360° 沿目标点上方定高圆航线环绕 机头与云台指向目标，yaw 保持 0°，仅调 pitch，视锥轴线穿过目标点、锥底落在目标上，目标保持视野中心 场景 B｜旋转圈 360° 沿圆形航线跟踪，机头与云台均指向圆的切线方向，速度方向与机头一致 两类载体，同一约束 航线稳定、指向正确、跟踪不失 定高环绕、切线跟圈，姿态与指向如何配合？",
-      "isTranslated": false
-    },
-    {
-      "title": "如何定位或解决公众号白屏问题？",
-      "titleZh": "如何定位或解决公众号白屏问题？",
-      "summary": "uniapp的h5，列表页A进入业务办理页B。提交业务信息后会跳到（window.location.replace）第三方页面签署合同，第三方的地址是一个 短链接 ，会跳转几次，到了合同详情页后，滑动屏幕后退会回到A列表页。项目中有多个业务是 相同流程 ，部分业务回到列表页A会白屏且100%复现。",
-      "originalSummary": "uniapp的h5，列表页A进入业务办理页B。提交业务信息后会跳到（window.location.replace）第三方页面签署合同，第三方的地址是一个 短链接 ，会跳转几次，到了合同详情页后，滑动屏幕后退会回到A列表页。项目中有多个业务是 相同流程 ，部分业务回到列表页A会白屏且100%复现。",
-      "url": "https://segmentfault.com/q/1010000048420301",
-      "source": "SegmentFault 思否",
-      "region": "中文技术深度",
-      "publishedAt": "2026-11-23T07:01:24+00:00",
-      "tags": [
-        "开发者",
-        "前端",
-        "后端"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 369,
-      "summaryLength": 131,
-      "summaryQuality": "weak",
-      "readerTextZh": "uniapp的h5，列表页A进入业务办理页B 提交业务信息后会跳到（window.location.replace）第三方页面签署合同，第三方的地址是一个 短链接 ，会跳转几次，到了合同详情页后，滑动屏幕后退会回到A列表页 但这个列表页A会 白屏 ，复制地址后确认地址是正确的，url上无任何查询参数或hash值存在 项目中有多个业务是 相同流程 ，部分业务回到列表页A会白屏且100%复现 其它的业务回到列表页A会正常更新数据且正常显示 测试人员在本地浏览器中测试，不存在白屏问题 通过内网穿透（ngrok）+ 本地开发环境在微信中进行操作，不存在白屏问题 就发布到正式上会出现部分业务返回白屏问题",
-      "isTranslated": false
-    },
-    {
       "title": "科技爱好者周刊（第 420 期）：最分心的一年",
       "titleZh": "科技爱好者周刊（第 420 期）：最分心的一年",
       "summary": "这里记录每周值得分享的科技内容，周五发布。法国开发者 亚历杭德罗·奥 （Alejandro AO），是世界最大的大模型社区 Hugging Face 的布道师。如果你同时使用多个 AI 代理，本文认为有三种使用模式：（1）管道式（做完一步移交给下一步），（2）编排式（通过编排器来指挥），（3）白板式（每个 AI 自己阅读白板信息，自由行动）。",
@@ -809,28 +722,6 @@
       "isTranslated": false
     },
     {
-      "title": "配置SSL证书报错，如何解决？",
-      "titleZh": "配置SSL证书报错，如何解决？",
-      "summary": "原有的SSL证书使用正常，现需增加一个二级域名的SSL证书，在申请页面 https://amh.sh/ssl.htm 输入域名，域名验证成功，但底部一直显示“验证完成，证书读取中…”，多次尝试均如此。以为是amh版本低的原因，将旧版7.1升级至7.3，amssl也升级至4.2。\"detail\": \" . . . : Invalid response from http://invest. * .cn/.well-known/acme-challenge/WPqkU278PAJ9tjRxE5-Z...。",
-      "originalSummary": "原有的SSL证书使用正常，现需增加一个二级域名的SSL证书，在申请页面 https://amh.sh/ssl.htm 输入域名，域名验证成功，但底部一直显示“验证完成，证书读取中…”，多次尝试均如此。以为是amh版本低的原因，将旧版7.1升级至7.3，amssl也升级至4.2。\"detail\": \" . . . : Invalid response from http://invest. * .cn/.well-known/acme-challenge/WPqkU278PAJ9tjRxE5-Z...。",
-      "url": "https://segmentfault.com/q/1010000048396717",
-      "source": "SegmentFault 思否",
-      "region": "中文技术深度",
-      "publishedAt": "2026-11-15T05:41:00+00:00",
-      "tags": [
-        "开发者",
-        "前端",
-        "后端",
-        "AI"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 472,
-      "summaryLength": 193,
-      "summaryQuality": "weak",
-      "readerTextZh": "原有的SSL证书使用正常，现需增加一个二级域名的SSL证书，在申请页面 https://amh.sh/ssl.htm 输入域名，域名验证成功，但底部一直显示“验证完成，证书读取中…”，多次尝试均如此 以为是amh版本低的原因，将旧版7.1升级至7.3，amssl也升级至4.2 升级后删除原有证书，再使用“一键自动配置应用证书”创建证书，失败报错： \"type\": \"urn:ietf:params:acme:error:unauthorized\" \"detail\": \" . . . : Invalid response from http://invest. * .cn/.well-known/acme-challenge/WPqkU278PAJ9tjRxE5-ZPCHMM4wjiKuqZj_-14Hli_w: 404\" 多次删除证书，重新创建，问题仍然存在 请问应怎样设置，正常使用，并实现SSL证书的自动续期 以前问过自动续期的问题，说有『自动续期』选项，但始终没找到",
-      "isTranslated": false
-    },
-    {
       "title": "科技爱好者周刊（第 419 期）：机房来了，写字楼走了",
       "titleZh": "科技爱好者周刊（第 419 期）：机房来了，写字楼走了",
       "summary": "一个内陆地级市，最新统计是已经有100多个数据中心（包括建设中），全国主要 IT 公司和算力公司几乎都在那里有自己的机房。假设 AI 平均每天改动5次代码，那么你平均每天至少要阅读10次代码（采样），否则很快就会丧失对代码仓库的理解。一个 Web 组件，可以在网页插入 SVG 机器人脸组件，适用于 AI 聊天机器人和 Agent 界面，提供18种表情和互动。",
@@ -851,49 +742,6 @@
       "summaryLength": 154,
       "summaryQuality": "weak",
       "readerTextZh": "这里记录每周值得分享的科技内容，周五发布 另有 《谁在招人》 服务，发布程序员招聘信息 合作请 邮件联系 （yifeng.ruan@gmail.com） 成都麓湖生态城的 Q8 步行桥，采用双曲线造型，在机动车桥的下方穿过，盘旋处形成一个湖心岛 有个博主来到内蒙古乌兰察布，拍下自己看到的景象，非常震惊 那里现在是真正的\"热土\"，曾经的草原遍布工地，聚集了几万个建筑工人，到处都在开工建设机房 一个内陆地级市，最新统计是已经有100多个数据中心（包括建设中），全国主要 IT 公司和算力公司几乎都在那里有自己的机房 乌兰察布已经成了我国算力战略的重点城市",
-      "isTranslated": false
-    },
-    {
-      "title": "系统默认组件改为8.5之后 证书续期时遇到报错?",
-      "titleZh": "系统默认组件改为8.5之后 证书续期时遇到报错?",
-      "summary": "Deprecated: Function curl_close() is deprecated since 8.5, as it has no effect since PHP 8.0 in /root/amh/modules/amssl-4.2/lessl...。因为之前的漏洞事件 把环境都更新了 系统组件也改成了8.5。然后在SSL证书续期时就遇到了这个报错。",
-      "originalSummary": "Deprecated: Function curl_close() is deprecated since 8.5, as it has no effect since PHP 8.0 in /root/amh/modules/amssl-4.2/lessl...。因为之前的漏洞事件 把环境都更新了 系统组件也改成了8.5。然后在SSL证书续期时就遇到了这个报错。",
-      "url": "https://segmentfault.com/q/1010000048380236",
-      "source": "SegmentFault 思否",
-      "region": "中文技术深度",
-      "publishedAt": "2026-10-30T05:22:32+00:00",
-      "tags": [
-        "开发者",
-        "前端",
-        "后端",
-        "安全"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 1686,
-      "summaryLength": 144,
-      "summaryQuality": "weak",
-      "readerTextZh": "系统默认组件改为8.5之后 证书续期时遇到报错 Deprecated: Function curl_close() is deprecated since 8.5, as it has no effect since PHP 8.0 in /root/amh/modules/amssl-4.2/lessl.php on line 119 因为之前的漏洞事件 把环境都更新了 系统组件也改成了8.5 然后在SSL证书续期时就遇到了这个报错 Deprecated: Function curl_close() is deprecated since 8.5, as it has no effect since PHP 8.0 in /root/amh/modules/amssl-4.2/lessl.php on line 119 Deprecated: Function curl_close() is deprecated since 8.5, as it has no effect since PHP 8.0 in /root/amh/modules/amssl-4.2/lessl.php on line 119 Deprecated: Function curl_close() is deprecated since 8.5, as it has no effect since PHP 8.0 in /root/amh/modules/amssl-4.2/lessl.php on line 119 Deprecated: Function curl_close() is deprecated since 8.5, as it has no effect since PHP 8.0 in /root/amh/modules/amssl-4.2/lessl.php on line 119 Deprecated: Function curl_close() is deprecated since 8.5, as it has no effect since PHP 8.0...",
-      "isTranslated": false
-    },
-    {
-      "title": "如何设计接口，统计各个模块的三个类型的值？",
-      "titleZh": "如何设计接口，统计各个模块的三个类型的值？",
-      "summary": "1、我要统计各个模块的的数量，一级模块9个，二级模块33个，每个一级对应1~6个子模块，每个子模块返回三个类型的值。2、我有个想法，接口想设计成，共请求10次。3、只是由于水平有限，不知道其他接口和汇总接口怎么设计是合理的、常用的。",
-      "originalSummary": "1、我要统计各个模块的的数量，一级模块9个，二级模块33个，每个一级对应1~6个子模块，每个子模块返回三个类型的值。2、我有个想法，接口想设计成，共请求10次。3、只是由于水平有限，不知道其他接口和汇总接口怎么设计是合理的、常用的。",
-      "url": "https://segmentfault.com/q/1010000048369167",
-      "source": "SegmentFault 思否",
-      "region": "中文技术深度",
-      "publishedAt": "2026-10-23T02:33:33+00:00",
-      "tags": [
-        "开发者",
-        "前端",
-        "后端"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 335,
-      "summaryLength": 101,
-      "summaryQuality": "weak",
-      "readerTextZh": "1、我要统计各个模块的的数量，一级模块9个，二级模块33个，每个一级对应1~6个子模块，每个子模块返回三个类型的值 2、我有个想法，接口想设计成，共请求10次 其中的九次，传入不同的模块名，返回不同的结果，这样可以并发、异步处理各个模块的计算，提高页面加载速度 剩下的一次是一个汇总接口，汇总各个模块各个类型的值，包括一级模块汇总，所有一级模块汇总 3、只是由于水平有限，不知道其他接口和汇总接口怎么设计是合理的、常用的 其他接口和汇总接口是否都可以都快速返回，返回顺序 中，是不是汇总接口肯定是最后一个返回？ 4、项目使用python开发语言，python的设计、组织、写法、文件目录拆分上，我也不是很清楚 5、综上所述，请帮忙提供一个具体一点的方案和示例",
       "isTranslated": false
     }
   ],
