@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-04T12:54:33.404526+00:00",
-  "nextUpdate": "2026-12-05T00:54:33.404526+00:00",
+  "updatedAt": "2026-12-05T05:57:30.488100+00:00",
+  "nextUpdate": "2026-12-05T17:57:30.488100+00:00",
   "sources": [
     {
       "name": "InfoQ 中文公众号候选源",
@@ -76,26 +76,26 @@
   "errors": [],
   "items": [
     {
-      "title": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘",
-      "titleZh": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘",
-      "summary": "他透露 OpenAI 和 Anthropic 没有“黑魔法”，模型底层架构其实离开源头部没差多少（如 Kimi K3）。他 20 岁入职 OpenAI，最初只有 5 人时便加入 Sora 核心团队，随后深度参与 GPT-4o、o3、o4-mini 与 GPT-5 的后训练对齐，直到 2026 年 4 月才离职 整场 70 分钟的信息密度极...。核心机密在 Slack 上裸奔，大厂也是草台班子 核心机密在 Slack 上裸奔，大厂也是草台班子 前 OpenAI 核心研究员，把外界对前沿实验室最好奇的机密摊在了台面上。",
-      "originalSummary": "他透露 OpenAI 和 Anthropic 没有“黑魔法”，模型底层架构其实离开源头部没差多少（如 Kimi K3）。他 20 岁入职 OpenAI，最初只有 5 人时便加入 Sora 核心团队，随后深度参与 GPT-4o、o3、o4-mini 与 GPT-5 的后训练对齐，直到 2026 年 4 月才离职 整场 70 分钟的信息密度极...。核心机密在 Slack 上裸奔，大厂也是草台班子 核心机密在 Slack 上裸奔，大厂也是草台班子 前 OpenAI 核心研究员，把外界对前沿实验室最好奇的机密摊在了台面上。",
-      "url": "https://www.infoq.cn/article/lohZSy8mWjkDdF4NXeUr?utm_source=rss&utm_medium=article",
+      "title": "再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
+      "titleZh": "再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
+      "summary": "大厂也已经将AI漏洞修复做成了对外产品，各家的切入点也不相同 大厂也已经将AI漏洞修复做成了对外产品，各家的切入点也不相同 一段没有使用任何 unsafe 关键字的 Rust 代码，竟然绕过了编译器检查，运行时访问了已经释放的内存 按照 Rust 的设计，这种...。但当 AI 开始批量挖出那些长期潜伏、经过多年维护和审查仍未被发现的问题，软件的安全承诺就需要重新审视了 Rust 一直以安全著称。这并不意味着 Rust 整体失去安全性，但它确实提醒开发者：再严格的语言安全机制，也无法保证实现它的编译器永远没有 Bug 今年 4 月，Rust Foundation 曾获得 Claude Mythos 的使用权限，并...。",
+      "originalSummary": "大厂也已经将AI漏洞修复做成了对外产品，各家的切入点也不相同 大厂也已经将AI漏洞修复做成了对外产品，各家的切入点也不相同 一段没有使用任何 unsafe 关键字的 Rust 代码，竟然绕过了编译器检查，运行时访问了已经释放的内存 按照 Rust 的设计，这种...。但当 AI 开始批量挖出那些长期潜伏、经过多年维护和审查仍未被发现的问题，软件的安全承诺就需要重新审视了 Rust 一直以安全著称。这并不意味着 Rust 整体失去安全性，但它确实提醒开发者：再严格的语言安全机制，也无法保证实现它的编译器永远没有 Bug 今年 4 月，Rust Foundation 曾获得 Claude Mythos 的使用权限，并...。",
+      "url": "https://www.infoq.cn/article/voNoklSOkqSvGuFmYDQq?utm_source=rss&utm_medium=article",
       "source": "InfoQ 中文深度",
       "region": "中文技术深度",
-      "publishedAt": "2026-12-04T18:11:03+00:00",
+      "publishedAt": "2026-12-05T11:09:13+00:00",
       "tags": [
         "架构",
         "软件工程",
         "中文深度",
         "AI",
-        "开源"
+        "安全"
       ],
       "analysisMethod": "article-text",
-      "sourceTextLength": 2378,
-      "summaryLength": 207,
+      "sourceTextLength": 2500,
+      "summaryLength": 269,
       "summaryQuality": "strong",
-      "readerTextZh": "核心机密在 Slack 上裸奔，大厂也是草台班子 核心机密在 Slack 上裸奔，大厂也是草台班子 前 OpenAI 核心研究员，把外界对前沿实验室最好奇的机密摊在了台面上 他透露 OpenAI 和 Anthropic 没有“黑魔法”，模型底层架构其实离开源头部没差多少（如 Kimi K3） 还谈及实验室内部的混乱程度，研发讨论全在聊天软件 Slack 上，员工也总在 X 和会议上泄密 11 月 30 日早，播客节目 Sabrina Halper Show 放出了一段 70 分钟的对谈 嘉宾是 23 岁的前 OpenAI 核心研究员 Will DePue 他 20 岁入职 OpenAI，最初只有 5 人时便加入 Sora 核心团队，随后深度参与 GPT-4o、o3、o4-mini 与 GPT-5 的后训练对齐，直到 2026 年 4 月才离职 整场 70 分钟的信息密度极高，直接戳破了外界对前沿实验室的几重误解 【图注： 前 OpenAI 核心研究员 Will DePue 专访现场 ，图源：Sabrina Halper Show】 底层架构没有黑魔法 ：据他观察，开源前沿模型如 Kimi K3 架构已接近某些未公开私有模型，OA 两家公司并没有底层架构上的黑魔法 真正的壁垒在于持续做对工程决策 OA 双雄对决 ：他说 OpenAI 是“多动症（ADHD）”科研文化，突破多但做不扎实 Anthropic 极其靠谱但突破少 谁会赢，看真正的终局需要的到底是哪种类型的研究 OpenAI 被迫跟进 RSI 竞赛 ：他透露 Anthropic 押注递归自我改进（RSI，即 AI 自主迭代造出更强下一代 AI）后，OpenAI 随即立项造“自动化研究实习生”",
+      "readerTextZh": "大厂也已经将AI漏洞修复做成了对外产品，各家的切入点也不相同 大厂也已经将AI漏洞修复做成了对外产品，各家的切入点也不相同 一段没有使用任何 unsafe 关键字的 Rust 代码，竟然绕过了编译器检查，运行时访问了已经释放的内存 按照 Rust 的设计，这种情况本不应该发生 它之所以能够通过编译，是因为编译器自身的借用检查逻辑出现了漏洞 让人意外的是，这个 Bug 已经潜伏了 7 年，直到 Claude 帮助研究人员发现，才被提交给 Rust 社区 不仅在 Rust 编译器中发现了数十个类型安全问题，Anthropic 在 12 月 2 日公布的研究中还在 Linux 的 eBPF 验证器中发现了 100 多个健全性缺陷，并在 macOS 和开源芯片安全项目 Caliptra 中找到了此前未公开的安全漏洞 过去，一些软件厂商喜欢把安全作为产品卖点，Rust 甚至将内存安全作为语言的重要优势 但当 AI 开始批量挖出那些长期潜伏、经过多年维护和审查仍未被发现的问题，软件的安全承诺就需要重新审视了 Rust 一直以安全著称 通过所有权、借用和生命周期机制，Rust 能够在编译阶段阻止安全 Rust 代码中大量常见的内存安全问题，而不需要依赖垃圾回收机制 但这套机制有一个前提：编译器必须正确执行这些规则 Claude 发现的 Bug 就出在这里 Anthropic 展示的代码只有几行 程序创建了一个包含堆内存对象的二维数组，随后在计算数组索引的过程中，将数组中的对象转移给另一个变量，并通过 drop 释放其占用的内存 let alias = &mut arr[0][{ let [row] = arr // use-after-free of arr's dead stack slot 按照 Rust 的所有权规则，数组内部的对象被移动到 row 后，原来的位置就不再拥有有效值 随后 drop(row) 释放了 Box 及其指向的堆内存",
       "isTranslated": false
     },
     {
@@ -106,7 +106,7 @@
       "url": "https://tech.meituan.com/2026/09/22/Meituan-Foundation-Model-for-Recommendation.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-04T12:53:54.314903+00:00",
+      "publishedAt": "2026-12-05T05:56:44.927114+00:00",
       "tags": [
         "后端",
         "工程",
@@ -129,7 +129,7 @@
       "url": "https://tech.meituan.com/2026/10/15/Small-Language-Model-in-meituan.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-04T12:53:53.677943+00:00",
+      "publishedAt": "2026-12-05T05:56:44.263892+00:00",
       "tags": [
         "后端",
         "工程",
@@ -151,7 +151,7 @@
       "url": "https://tech.meituan.com/2026/10/22/LOOP-AutoResearch.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-04T12:53:53.053622+00:00",
+      "publishedAt": "2026-12-05T05:56:43.594738+00:00",
       "tags": [
         "后端",
         "工程",
@@ -174,7 +174,7 @@
       "url": "https://tech.meituan.com/2026/10/29/AI-Coding-IN-Distributed-Storage-System.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-04T12:53:52.428316+00:00",
+      "publishedAt": "2026-12-05T05:56:42.826003+00:00",
       "tags": [
         "后端",
         "工程",
@@ -196,7 +196,7 @@
       "url": "https://tech.meituan.com/2026/11/02/Meituan-LongCat-2.5.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-04T12:53:51.807904+00:00",
+      "publishedAt": "2026-12-05T05:56:42.172953+00:00",
       "tags": [
         "后端",
         "工程",
@@ -219,7 +219,7 @@
       "url": "https://tech.meituan.com/2026/11/10/Meituan-LongCat-2.5-Open-Source.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-04T12:53:51.216312+00:00",
+      "publishedAt": "2026-12-05T05:56:41.440587+00:00",
       "tags": [
         "后端",
         "工程",
@@ -242,7 +242,7 @@
       "url": "https://tech.meituan.com/2026/11/17/Agent-Evaluation-White-Paper-02.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-04T12:53:50.629571+00:00",
+      "publishedAt": "2026-12-05T05:56:40.788966+00:00",
       "tags": [
         "后端",
         "工程",
@@ -264,7 +264,7 @@
       "url": "https://tech.meituan.com/2026/11/18/Papers-EMNLP-2026.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-04T12:53:50.030797+00:00",
+      "publishedAt": "2026-12-05T05:56:40.060360+00:00",
       "tags": [
         "后端",
         "工程",
@@ -278,25 +278,114 @@
       "isTranslated": false
     },
     {
-      "title": "什么是人工智能？ - ReverieAI",
-      "titleZh": "什么是人工智能？ - ReverieAI",
-      "summary": "人工智能（Artificial Intelligence，简称 AI）是计算机科学的一个重要研究领域，旨在使机器具备感知、理解、学习、推理、决策和生成等智能行为，从而完成通常需要人类智能参与的任务。从技术角度看，人工智能并不是某一种具体算法或模型，而是一系列算法、模型、数据、 阅读全文 一、什么是人工智能？。",
-      "originalSummary": "人工智能（Artificial Intelligence，简称 AI）是计算机科学的一个重要研究领域，旨在使机器具备感知、理解、学习、推理、决策和生成等智能行为，从而完成通常需要人类智能参与的任务。从技术角度看，人工智能并不是某一种具体算法或模型，而是一系列算法、模型、数据、 阅读全文 一、什么是人工智能？。",
-      "url": "https://www.cnblogs.com/ReverieAI/p/23876239",
+      "title": "GORM连接数据库和Get请求 - 何人陪我共长生",
+      "titleZh": "GORM连接数据库和Get请求 - 何人陪我共长生",
+      "summary": "charset=utf8mb4&parseTime=True&loc=Local\" func InitDB() { Db, err = gorm.Open(mysql.Open(Mysqldb), &gorm.Config{}) if err !。= nil { panic(\"failed to connect database: \" + err.Error()) } } 声明变量写括号的作用。models\\employee.go 文件 package models import \"go-serve-blog/dao\" // 字段ID,NickName 首字母大写的原因 // Go 反射本身只能访问导出字段。",
+      "originalSummary": "charset=utf8mb4&parseTime=True&loc=Local\" func InitDB() { Db, err = gorm.Open(mysql.Open(Mysqldb), &gorm.Config{}) if err !。= nil { panic(\"failed to connect database: \" + err.Error()) } } 声明变量写括号的作用。models\\employee.go 文件 package models import \"go-serve-blog/dao\" // 字段ID,NickName 首字母大写的原因 // Go 反射本身只能访问导出字段。",
+      "url": "https://www.cnblogs.com/ishoulgodo/p/23880089",
       "source": "博客园技术文章",
       "region": "中文技术深度",
-      "publishedAt": "2026-12-04T12:23:00+00:00",
+      "publishedAt": "2026-12-05T05:29:00+00:00",
+      "tags": [
+        "开发者",
+        "后端",
+        "中文深度",
+        "AI",
+        "软件工程"
+      ],
+      "analysisMethod": "article-text",
+      "sourceTextLength": 3708,
+      "summaryLength": 223,
+      "summaryQuality": "strong",
+      "readerTextZh": "【摘要】GORM 的官网 https://gorm.io/zh_CN/ 安装gorm这个包 和 安装mysql这个包 go get -u gorm.io/gorm 安装gorm这个包 go get -u gorm.io/driver/mysql 安装mysql这个包 在main中初始化数据库 package 阅读全文 GORM 的官网 https://gorm.io/zh_CN/ 安装gorm这个包 和 安装mysql这个包 go get -u gorm.io/gorm 安装gorm这个包 go get -u gorm.io/driver/mysql 安装mysql这个包 在main中初始化数据库 package GORM 的官网 https://gorm.io/zh_CN/ 安装gorm这个包 和 安装mysql这个包 go get -u gorm.io/gorm 安装gorm这个包 go get -u gorm.io/driver/mysql 安装mysql这个包 在main中初始化数据库 package go get -u gorm.io/gorm 安装gorm这个包 go get -u gorm.io/driver/mysql 安装mysql这个包 在main中初始化数据库 package main import ( \"go-serve-blog/conf\" \"go-serve-blog/dao\" // 引入这个包 \"go-serve-blog/router\" ) // @title go-serve-blog API // @version 1.0 // @description 博客服务接口文档 func main() { // 先加载配置，否则 viper.GetString 读不到 server.port conf.InitConfig() // 初始化数据库,一定要初始化数据库哈 dao.InitDB() // 初始化路由 router.InitRouter() } 连接数据库的配置 dao\\dao.go 文件 package dao impor...",
+      "isTranslated": false
+    },
+    {
+      "title": "[BI/数据分析/数据可视化/技术调研] 商业智能与数据分析软件的选型报告：DataEase、Apache Superset、Metabase、FineBI、Power BI、Evidence - 千千寰宇",
+      "titleZh": "[BI/数据分析/数据可视化/技术调研] 商业智能与数据分析软件的选型报告：DataEase、Apache Superset、Metabase、FineBI、Power BI、",
+      "summary": "【摘要】0 序 0.1 调研信息与结论 调研原因：从事数据领域已有数年，数据可视化分析，作为数据工程的最后一个环节、也是数据项目的价值自证、价值变现【最重要的环节】。为此，趁着闲暇时间，有必要再重点调研、总结一下 DataEase、Apache Superset、Metabase 这3款最主流的开源 BI 阅读全文。",
+      "originalSummary": "【摘要】0 序 0.1 调研信息与结论 调研原因：从事数据领域已有数年，数据可视化分析，作为数据工程的最后一个环节、也是数据项目的价值自证、价值变现【最重要的环节】。为此，趁着闲暇时间，有必要再重点调研、总结一下 DataEase、Apache Superset、Metabase 这3款最主流的开源 BI 阅读全文。",
+      "url": "https://www.cnblogs.com/johnnyzen/p/23879999",
+      "source": "博客园技术文章",
+      "region": "中文技术深度",
+      "publishedAt": "2026-12-05T02:57:00+00:00",
+      "tags": [
+        "开发者",
+        "后端",
+        "中文深度",
+        "开源"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 158,
+      "summaryLength": 133,
+      "summaryQuality": "weak",
+      "readerTextZh": "【摘要】0 序 0.1 调研信息与结论 调研原因：从事数据领域已有数年，数据可视化分析，作为数据工程的最后一个环节、也是数据项目的价值自证、价值变现【最重要的环节】 为此，趁着闲暇时间，有必要再重点调研、总结一下 DataEase、Apache Superset、Metabase 这3款最主流的开源 BI 阅读全文",
+      "isTranslated": false
+    },
+    {
+      "title": "大肥鱼项目实训平台_v2.1版 - mr_wKong",
+      "titleZh": "大肥鱼项目实训平台_v2.1版 - mr_wKong",
+      "summary": "【摘要】大肥鱼项目实训平台实现项目与教学解耦，通过镜像化项目、统一资源池与自动编排，支持每人一台或小组共用环境。平台具备多节点管理、容量预留、优先级排队与故障隔离能力，支持课程与项目实训双模式，全流程留痕，助力高校高效开展实训教学。",
+      "originalSummary": "【摘要】大肥鱼项目实训平台实现项目与教学解耦，通过镜像化项目、统一资源池与自动编排，支持每人一台或小组共用环境。平台具备多节点管理、容量预留、优先级排队与故障隔离能力，支持课程与项目实训双模式，全流程留痕，助力高校高效开展实训教学。",
+      "url": "https://www.cnblogs.com/Chillax-KUN/p/23879427",
+      "source": "博客园技术文章",
+      "region": "中文技术深度",
+      "publishedAt": "2026-12-05T01:20:00+00:00",
+      "tags": [
+        "开发者",
+        "后端",
+        "中文深度"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 121,
+      "summaryLength": 104,
+      "summaryQuality": "weak",
+      "readerTextZh": "【摘要】大肥鱼项目实训平台实现项目与教学解耦，通过镜像化项目、统一资源池与自动编排，支持每人一台或小组共用环境 平台具备多节点管理、容量预留、优先级排队与故障隔离能力，支持课程与项目实训双模式，全流程留痕，助力高校高效开展实训教学",
+      "isTranslated": false
+    },
+    {
+      "title": "人工智能的发展历史：从符号主义到生成式 AI - ReverieAI",
+      "titleZh": "人工智能的发展历史：从符号主义到生成式 AI - ReverieAI",
+      "summary": "【摘要】一、人工智能的发展脉络 人工智能（Artificial Intelligence，AI）并不是近几年才出现的技术。从 20 世纪 50 年代开始，人工智能经历了数十年的探索，先后出现了符号主义、连接主义、统计机器学习、深度学习和生成式人工智能等重要技术路线。每一次技术进步，都与计算能力、数据规模 阅读全文。",
+      "originalSummary": "【摘要】一、人工智能的发展脉络 人工智能（Artificial Intelligence，AI）并不是近几年才出现的技术。从 20 世纪 50 年代开始，人工智能经历了数十年的探索，先后出现了符号主义、连接主义、统计机器学习、深度学习和生成式人工智能等重要技术路线。每一次技术进步，都与计算能力、数据规模 阅读全文。",
+      "url": "https://www.cnblogs.com/ReverieAI/p/23879280",
+      "source": "博客园技术文章",
+      "region": "中文技术深度",
+      "publishedAt": "2026-12-05T00:43:00+00:00",
       "tags": [
         "开发者",
         "后端",
         "中文深度",
         "AI"
       ],
-      "analysisMethod": "article-text",
-      "sourceTextLength": 888,
-      "summaryLength": 133,
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 159,
+      "summaryLength": 135,
       "summaryQuality": "weak",
-      "readerTextZh": "人工智能（Artificial Intelligence，简称 AI）是计算机科学的一个重要研究领域，旨在使机器具备感知、理解、学习、推理、决策和生成等智能行为，从而完成通常需要人类智能参与的任务 从技术角度看，人工智能并不是某一种具体算法或模型，而是一系列算法、模型、数据、 阅读全文 一、什么是人工智能？ 从技术角度看，人工智能并不是某一种具体算法或模型，而是一系列算法、模型、数据、 一、什么是人工智能？ 从技术角度看，人工智能并不是某一种具体算法或模型，而是一系列算法、模型、数据、 人工智能（Artificial Intelligence，简称 AI）是计算机科学的一个重要研究领域，旨在使机器具备感知、理解、学习、推理、决策和生成等智能行为，从而完成通常需要人类智能参与的任务 从技术角度看，人工智能并不是某一种具体算法或模型，而是一系列算法、模型、数据、计算架构和工程技术共同构成的技术体系 这些任务看起来差异很大，但本质上都涉及机器如何从输入信息中提取规律、建立表示，并据此产生输出或采取行动 理解人工智能，不能只从产品功能出发，还需要理解它背后的计算本质 人类完成一项智能任务，通常涉及感知、认知、记忆、推理和决策等过程 传统计算机主要按照程序员预先编写的规则执行操作，而人工智能尝试通过算法和模型，使机器能够从数据中学习规律，并在一定程度上自主处理复杂问题 而机器学习方法可以通过大量已标注的垃圾邮件和正常邮件，学习两类邮件之间的统计规律，再对新邮件进行分类 从计算系统的角度，可以将人工智能抽象为一个输入、处理和输出的过程",
+      "readerTextZh": "【摘要】一、人工智能的发展脉络 人工智能（Artificial Intelligence，AI）并不是近几年才出现的技术 从 20 世纪 50 年代开始，人工智能经历了数十年的探索，先后出现了符号主义、连接主义、统计机器学习、深度学习和生成式人工智能等重要技术路线 每一次技术进步，都与计算能力、数据规模 阅读全文",
+      "isTranslated": false
+    },
+    {
+      "title": "【轻量化复刻大模型 / π0.5】（3）本项目总体架构 - 罗西的思考",
+      "titleZh": "【轻量化复刻大模型 / π0.5】（3）本项目总体架构 - 罗西的思考",
+      "summary": "【摘要】【轻量化复刻大模型 / π0.5】（3）本项目总体架构 目录【轻量化复刻大模型 / π0.5】（3）本项目总体架构0x00 概要0x01 前身1.1 π01.2 历史发展脉络（π0 → π0.5 → 后续）0x02 原理2.1 直觉类比视角2.2 专业...。",
+      "originalSummary": "【摘要】【轻量化复刻大模型 / π0.5】（3）本项目总体架构 目录【轻量化复刻大模型 / π0.5】（3）本项目总体架构0x00 概要0x01 前身1.1 π01.2 历史发展脉络（π0 → π0.5 → 后续）0x02 原理2.1 直觉类比视角2.2 专业...。",
+      "url": "https://www.cnblogs.com/rossiXYZ/p/23831348",
+      "source": "博客园技术文章",
+      "region": "中文技术深度",
+      "publishedAt": "2026-12-05T00:12:00+00:00",
+      "tags": [
+        "开发者",
+        "后端",
+        "中文深度",
+        "AI",
+        "软件工程"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 159,
+      "summaryLength": 86,
+      "summaryQuality": "weak",
+      "readerTextZh": "【摘要】【轻量化复刻大模型 / π0.5】（3）本项目总体架构 目录【轻量化复刻大模型 / π0.5】（3）本项目总体架构0x00 概要0x01 前身1.1 π01.2 历史发展脉络（π0 → π0.5 → 后续）0x02 原理2.1 直觉类比视角2.2 专业视角0x03 本项目总体架构3.1 基础架构（组 阅读全文",
       "isTranslated": false
     },
     {
@@ -475,72 +564,6 @@
       "isTranslated": false
     },
     {
-      "title": "AI 编程工具对比与开发经验分享 - 邹琼俊",
-      "titleZh": "AI 编程工具对比与开发经验分享 - 邹琼俊",
-      "summary": "【摘要】已经好几年没有写博客了，因为最近一直致力于颈椎病康复，四处求医问药，经过几次正骨针灸，终于暂时控制住了....... “工欲善其事必先利其器”，AI时代，善于利用各种工具，可以极大地提高生产力！。CodeBuddy 介绍 1.1 CodeBuddy是什么？。CodeBuddy 是腾讯云推出的 阅读全文。",
-      "originalSummary": "【摘要】已经好几年没有写博客了，因为最近一直致力于颈椎病康复，四处求医问药，经过几次正骨针灸，终于暂时控制住了....... “工欲善其事必先利其器”，AI时代，善于利用各种工具，可以极大地提高生产力！。CodeBuddy 介绍 1.1 CodeBuddy是什么？。CodeBuddy 是腾讯云推出的 阅读全文。",
-      "url": "https://www.cnblogs.com/jiekzou/p/23873899",
-      "source": "博客园技术文章",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-04T08:24:00+00:00",
-      "tags": [
-        "开发者",
-        "后端",
-        "中文深度",
-        "AI",
-        "云计算"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 158,
-      "summaryLength": 126,
-      "summaryQuality": "weak",
-      "readerTextZh": "【摘要】已经好几年没有写博客了，因为最近一直致力于颈椎病康复，四处求医问药，经过几次正骨针灸，终于暂时控制住了....... “工欲善其事必先利其器”，AI时代，善于利用各种工具，可以极大地提高生产力！ CodeBuddy 介绍 1.1 CodeBuddy是什么？ CodeBuddy 是腾讯云推出的 阅读全文",
-      "isTranslated": false
-    },
-    {
-      "title": "由上次WPF熄屏引发的探索 - dellbeat",
-      "titleZh": "由上次WPF熄屏引发的探索 - dellbeat",
-      "summary": "【摘要】1.背景 之前写了一篇WPF应用熄屏后内存暴涨问题解决记录，文章简单复原了在AI协助下的问题排查过程，当时文章最后定性是由于熄屏，WPF渲染线程陷入了等待状态。但由于当时AI分析的方向被procdump -ma产生的全量dump误导，导致后续关于WPF渲染线程陷入等待的相关因素没有被进一步深挖出来。",
-      "originalSummary": "【摘要】1.背景 之前写了一篇WPF应用熄屏后内存暴涨问题解决记录，文章简单复原了在AI协助下的问题排查过程，当时文章最后定性是由于熄屏，WPF渲染线程陷入了等待状态。但由于当时AI分析的方向被procdump -ma产生的全量dump误导，导致后续关于WPF渲染线程陷入等待的相关因素没有被进一步深挖出来。",
-      "url": "https://www.cnblogs.com/dellbeat/p/23640979",
-      "source": "博客园技术文章",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-04T08:20:00+00:00",
-      "tags": [
-        "开发者",
-        "后端",
-        "中文深度",
-        "AI"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 159,
-      "summaryLength": 142,
-      "summaryQuality": "weak",
-      "readerTextZh": "【摘要】1.背景 之前写了一篇WPF应用熄屏后内存暴涨问题解决记录，文章简单复原了在AI协助下的问题排查过程，当时文章最后定性是由于熄屏，WPF渲染线程陷入了等待状态 但由于当时AI分析的方向被procdump -ma产生的全量dump误导，导致后续关于WPF渲染线程陷入等待的相关因素没有被进一步深挖出来",
-      "isTranslated": false
-    },
-    {
-      "title": "一线大厂的Git规范 - 苏三说技术",
-      "titleZh": "一线大厂的Git规范 - 苏三说技术",
-      "summary": "【摘要】前言 最近有球友问：三哥，有没有好一点的Git规范，可以发我参考一下？。今天这篇文章，我就把一线大厂都在用的Git规范从头到尾给你拆解一遍。在聊具体规范之前，我们先理解一个根本问题——为什么大厂把Git规范看得这么重要？。",
-      "originalSummary": "【摘要】前言 最近有球友问：三哥，有没有好一点的Git规范，可以发我参考一下？。今天这篇文章，我就把一线大厂都在用的Git规范从头到尾给你拆解一遍。在聊具体规范之前，我们先理解一个根本问题——为什么大厂把Git规范看得这么重要？。",
-      "url": "https://www.cnblogs.com/12lisu/p/23873442",
-      "source": "博客园技术文章",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-04T07:53:00+00:00",
-      "tags": [
-        "开发者",
-        "后端",
-        "中文深度"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 159,
-      "summaryLength": 100,
-      "summaryQuality": "weak",
-      "readerTextZh": "【摘要】前言 最近有球友问：三哥，有没有好一点的Git规范，可以发我参考一下？ 今天这篇文章，我就把一线大厂都在用的Git规范从头到尾给你拆解一遍 在聊具体规范之前，我们先理解一个根本问题——为什么大厂把Git规范看得这么重要？",
-      "isTranslated": false
-    },
-    {
       "title": "qData 主数据平台（qData-mdm）开源版 v1.0.3 发布：新增主数据状态配置，升级批量导入审批与质量任务管控",
       "titleZh": "qData 主数据平台（qData-mdm）开源版 v1.0.3 发布：新增主数据状态配置，升级批量导入审批与质量任务管控",
       "summary": "qData 主数据平台开源版 v1.0.3 正式发布。本次更新新增主数据域与模型目录状态配置，同时围绕质量任务操作管控、批量导入审批及页面信息展示进行优化，进一步完善主数据管理流程与使用体验。开源地址： https://gitee.com/qiantongtech/qData-mdm 01 模型管理：新增主数据域与模型目录状态配置 v1.0.3 在「新增主数据域。",
@@ -581,29 +604,6 @@
       "summaryLength": 136,
       "summaryQuality": "weak",
       "readerTextZh": "轻量、开源、跨平台的 Orin 音乐播放器迎来了 v1.7.0 版本！ 这一版我们把精力集中在了音质与播放核心上——换上了全新的音频引擎，补齐了发烧友最关心的采样率与缓冲设置，让 Orin 离\"Hi-Fi 播放器\"又近了一步 一、播放引擎脱胎换骨 v1.7.0 最大的变化，是把底层播放引擎切换到了 miniaudio（malgo）",
-      "isTranslated": false
-    },
-    {
-      "title": "关上电脑，Bot 还在继续跑任务？一次交代，多次执行：Personal Agent 的持续运行机制 - 小七-七牛开发者",
-      "titleZh": "关上电脑，Bot 还在继续跑任务？一次交代，多次执行：Personal Agent 的持续运行机制 - 小七-七牛开发者",
-      "summary": "【摘要】我们把一项工作交给 Grok Bot、dots、Muse、Claude Duet 等 Personal Agent 产品后，即使关掉电脑或手机，它们仍能在后台继续处理。例如，Anthropic 在产品说明里提到，Duet 有一台配备浏览器的云端虚拟机。",
-      "originalSummary": "【摘要】我们把一项工作交给 Grok Bot、dots、Muse、Claude Duet 等 Personal Agent 产品后，即使关掉电脑或手机，它们仍能在后台继续处理。例如，Anthropic 在产品说明里提到，Duet 有一台配备浏览器的云端虚拟机。",
-      "url": "https://www.cnblogs.com/Qiniu-developer/p/23873201",
-      "source": "博客园技术文章",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-04T07:35:00+00:00",
-      "tags": [
-        "开发者",
-        "后端",
-        "中文深度",
-        "云计算",
-        "硬件"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 159,
-      "summaryLength": 110,
-      "summaryQuality": "weak",
-      "readerTextZh": "【摘要】我们把一项工作交给 Grok Bot、dots、Muse、Claude Duet 等 Personal Agent 产品后，即使关掉电脑或手机，它们仍能在后台继续处理 例如，Anthropic 在产品说明里提到，Duet 有一台配备浏览器的云端虚拟机",
       "isTranslated": false
     },
     {
