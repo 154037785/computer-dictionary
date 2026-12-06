@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-05T19:53:19.495234+00:00",
-  "nextUpdate": "2026-12-06T07:53:19.495234+00:00",
+  "updatedAt": "2026-12-06T05:44:35.633849+00:00",
+  "nextUpdate": "2026-12-06T17:44:35.633849+00:00",
   "sources": [
     {
       "name": "InfoQ 中文公众号候选源",
@@ -76,6 +76,29 @@
   "errors": [],
   "items": [
     {
+      "title": "DeepMind 推出 Gemini Robotics 2.5：打造更安全、更灵巧、学习速度更快的机器人",
+      "titleZh": "DeepMind 推出 Gemini Robotics 2.5：打造更安全、更灵巧、学习速度更快的机器人",
+      "summary": "模型已在 200 多项任务上进行了评估，成功率较之前的版本提升了 30% 至 100%，任务完成度提升 20% 至 30%。在该试验中，Gemini Robotics ER 具身推理模型让机器人能够跨多个步骤跟踪工作流并适应不断变化的条件，而 Gemini Robotics 2.5 负责控制机器人的手和手臂 Parada 强调的另一个重点是...。谷歌 DeepMind 推出 Gemini Robotics 2.5 VLA 模型，用以增强机器人的灵巧度、可靠性与学习效率，使其可在非结构化真实场景中更安全地工作 谷歌 DeepMind 推出 Ge...。",
+      "originalSummary": "模型已在 200 多项任务上进行了评估，成功率较之前的版本提升了 30% 至 100%，任务完成度提升 20% 至 30%。在该试验中，Gemini Robotics ER 具身推理模型让机器人能够跨多个步骤跟踪工作流并适应不断变化的条件，而 Gemini Robotics 2.5 负责控制机器人的手和手臂 Parada 强调的另一个重点是...。谷歌 DeepMind 推出 Gemini Robotics 2.5 VLA 模型，用以增强机器人的灵巧度、可靠性与学习效率，使其可在非结构化真实场景中更安全地工作 谷歌 DeepMind 推出 Ge...。",
+      "url": "https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文深度",
+      "region": "中文技术深度",
+      "publishedAt": "2026-12-06T11:00:00+00:00",
+      "tags": [
+        "架构",
+        "软件工程",
+        "中文深度",
+        "AI",
+        "安全"
+      ],
+      "analysisMethod": "article-text",
+      "sourceTextLength": 1729,
+      "summaryLength": 229,
+      "summaryQuality": "strong",
+      "readerTextZh": "谷歌 DeepMind 推出 Gemini Robotics 2.5 VLA 模型，用以增强机器人的灵巧度、可靠性与学习效率，使其可在非结构化真实场景中更安全地工作 谷歌 DeepMind 推出 Gemini Robotics 2.5 VLA 模型，用以增强机器人的灵巧度、可靠性与学习效率，使其可在非结构化真实场景中更安全地工作 谷歌 DeepMind 发布 Gemini Robotics 2.5 ，这是一个视觉-语言-动作（VLA）模型，旨在提升机器人的灵巧性、可靠性和学习速度，同时让机器人能够在非结构化的真实环境中更安全地运行 DeepMind 机器人副总裁兼负责人 Carolina Parada 表示，该模型“在三个关键领域实现了飞跃”：灵巧性、可靠性和安全性 模型已在 200 多项任务上进行了评估，成功率较之前的版本提升了 30% 至 100%，任务完成度提升 20% 至 30% 展示的能力包括用夹子盛取食物、在礼盒上系蝴蝶结，以及用移液管转移液体等 这些任务代表着迈向人类级灵巧性迈出的一大步，融合了多项技能，包括使用高级工具、对可变形物体进行复杂操控，以及精细处理易碎物品 该模型可原生适配不同类型的机器人，包括 Apptronik 的 Apollo 2 等人形平台，以及 Franka Duo 等桌面拾取放置系统 Parada 重点介绍了与奔驰合作开展的工业试验：Apollo 2 人形机器人被部署到现有的工业产线上，在汽车套件分拣和混合金属支架分类任务中达到 96% 的成功率 在该试验中，Gemini Robotics ER 具身推理模型让机器人能够跨多个步骤跟踪工作流并适应不断变化的条件，而 Gemini Robotics 2.5 负责控制机器人的手和手臂 Parada 强调的另一个重点是 Gemini Robotics 2.5 的安全功能，包括使用推理引导来识别和避开物理危险： 就像安全分类器为 Gemini 的文本响应增加了一个保护层一样，这种引导让机器人能够在复杂环境中安全穿行 评测显示，该能力让机器人的安全任务完成率在障碍物附近提升了 33%，在...",
+      "isTranslated": false
+    },
+    {
       "title": "MTFM：美团统一推荐基座大模型在外卖多业务场景的落地实践",
       "titleZh": "MTFM：美团统一推荐基座大模型在外卖多业务场景的落地实践",
       "summary": "美团外卖多个业务订单量提升 2.06%~6.68% 不等，推理成本降低 24%，相关工作已被 KDD 2026 收录。MTGR 将样本组织成单用户（UV）粒度，MTFM 进一步升级为外卖全业务的统一用户粒度样本，同一用户的外卖多业务曝光聚合成 1 条样本，共享模型中最耗费算力的长序列 Attention 部分计算。序列长度（图7）：在 400~2000 范围内序列长度 Scaling 现象明显，随着入图序列长度增长，模型能够建模更长期的用户偏好，模型离线 GAUC 稳定提升。",
@@ -83,7 +106,7 @@
       "url": "https://tech.meituan.com/2026/09/22/Meituan-Foundation-Model-for-Recommendation.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-05T19:52:34.612107+00:00",
+      "publishedAt": "2026-12-06T05:43:59.107329+00:00",
       "tags": [
         "后端",
         "工程",
@@ -106,7 +129,7 @@
       "url": "https://tech.meituan.com/2026/10/15/Small-Language-Model-in-meituan.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-05T19:52:33.975160+00:00",
+      "publishedAt": "2026-12-06T05:43:58.514688+00:00",
       "tags": [
         "后端",
         "工程",
@@ -128,7 +151,7 @@
       "url": "https://tech.meituan.com/2026/10/22/LOOP-AutoResearch.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-05T19:52:33.310291+00:00",
+      "publishedAt": "2026-12-06T05:43:57.899023+00:00",
       "tags": [
         "后端",
         "工程",
@@ -151,7 +174,7 @@
       "url": "https://tech.meituan.com/2026/10/29/AI-Coding-IN-Distributed-Storage-System.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-05T19:52:32.651412+00:00",
+      "publishedAt": "2026-12-06T05:43:57.274835+00:00",
       "tags": [
         "后端",
         "工程",
@@ -173,7 +196,7 @@
       "url": "https://tech.meituan.com/2026/11/02/Meituan-LongCat-2.5.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-05T19:52:31.951751+00:00",
+      "publishedAt": "2026-12-06T05:43:56.696692+00:00",
       "tags": [
         "后端",
         "工程",
@@ -196,7 +219,7 @@
       "url": "https://tech.meituan.com/2026/11/10/Meituan-LongCat-2.5-Open-Source.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-05T19:52:31.255832+00:00",
+      "publishedAt": "2026-12-06T05:43:56.105381+00:00",
       "tags": [
         "后端",
         "工程",
@@ -219,7 +242,7 @@
       "url": "https://tech.meituan.com/2026/11/17/Agent-Evaluation-White-Paper-02.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-05T19:52:30.628898+00:00",
+      "publishedAt": "2026-12-06T05:43:55.531538+00:00",
       "tags": [
         "后端",
         "工程",
@@ -241,7 +264,7 @@
       "url": "https://tech.meituan.com/2026/11/18/Papers-EMNLP-2026.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-05T19:52:29.881696+00:00",
+      "publishedAt": "2026-12-06T05:43:54.934813+00:00",
       "tags": [
         "后端",
         "工程",
@@ -255,32 +278,96 @@
       "isTranslated": false
     },
     {
-      "title": "WorkBuddy 医学科研全流程实战指南：从临床数据清洗、选题检索到审稿投稿的 AI Agent 工作流",
-      "titleZh": "WorkBuddy 医学科研全流程实战指南：从临床数据清洗、选题检索到审稿投稿的 AI Agent 工作流",
-      "summary": "用腾讯 WorkBuddy 跑通医学临床科研全流程：打通微信、ima 与 Zotero，涵盖数据脱敏清洗、分级选题、PubMed 检索、综述与 Meta 分析、六维审稿及一键换刊排版 适合人群 ：临床医生、医学硕博研究生、医院科研骨干与医学科普作者。核心目标 ：摆脱“把大模型当百度搜索框”的低效用法，用 WorkBuddy（搭配 QClaw、Zotero、ima 知识库）跑通 日常临床办公 + 数据清洗脱敏 + 科研选题 + 文献检索与综述 + Meta 分析 +...。本文将以腾讯推出的桌面端 AI 智能体 WorkBuddy （以及同源的“龙虾”系工具）为核心，手把手拆解一套临床医生“一看就会、拿来就能跑”的医学科研实战指南 一、先理清底层逻辑：为什么你的 AI 只发挥了不到 10%...。",
-      "originalSummary": "用腾讯 WorkBuddy 跑通医学临床科研全流程：打通微信、ima 与 Zotero，涵盖数据脱敏清洗、分级选题、PubMed 检索、综述与 Meta 分析、六维审稿及一键换刊排版 适合人群 ：临床医生、医学硕博研究生、医院科研骨干与医学科普作者。核心目标 ：摆脱“把大模型当百度搜索框”的低效用法，用 WorkBuddy（搭配 QClaw、Zotero、ima 知识库）跑通 日常临床办公 + 数据清洗脱敏 + 科研选题 + 文献检索与综述 + Meta 分析 +...。本文将以腾讯推出的桌面端 AI 智能体 WorkBuddy （以及同源的“龙虾”系工具）为核心，手把手拆解一套临床医生“一看就会、拿来就能跑”的医学科研实战指南 一、先理清底层逻辑：为什么你的 AI 只发挥了不到 10%...。",
-      "url": "https://juejin.cn/post/7715492239975383075",
-      "source": "掘金技术社区",
+      "title": "使用WOL与SSH实现局域网远程开关机 - suiseiseki",
+      "titleZh": "使用WOL与SSH实现局域网远程开关机 - suiseiseki",
+      "summary": "主机名和用户名都是jackalio 远程开机前置要求。*/ object SshShutdown { private const val SSH_PORT = 22 private const val CONNECT_TIMEOUT_MS = 10000 private c...。*/ object WolSender { /** * 构建 magic packet：6 个 0xFF + 目标 MAC 重复 16 次，共 102 字节。",
+      "originalSummary": "主机名和用户名都是jackalio 远程开机前置要求。*/ object SshShutdown { private const val SSH_PORT = 22 private const val CONNECT_TIMEOUT_MS = 10000 private c...。*/ object WolSender { /** * 构建 magic packet：6 个 0xFF + 目标 MAC 重复 16 次，共 102 字节。",
+      "url": "https://www.cnblogs.com/hexiaolei/p/23886178",
+      "source": "博客园技术文章",
       "region": "中文技术深度",
-      "publishedAt": "2026-12-05T18:05:01+00:00",
+      "publishedAt": "2026-12-06T05:21:00+00:00",
       "tags": [
-        "前端",
-        "后端",
         "开发者",
-        "AI"
+        "后端",
+        "中文深度"
       ],
       "analysisMethod": "article-text",
-      "sourceTextLength": 2491,
-      "summaryLength": 277,
-      "summaryQuality": "strong",
-      "readerTextZh": "用腾讯 WorkBuddy 跑通医学临床科研全流程：打通微信、ima 与 Zotero，涵盖数据脱敏清洗、分级选题、PubMed 检索、综述与 Meta 分析、六维审稿及一键换刊排版 用腾讯 WorkBuddy 跑通医学临床科研全流程：打通微信、ima 与 Zotero，涵盖数据脱敏清洗、分级选题、PubMed 检索、综述与 Meta 分析、六维审稿及一键换刊排版 适合人群 ：临床医生、医学硕博研究生、医院科研骨干与医学科普作者 核心目标 ：摆脱“把大模型当百度搜索框”的低效用法，用 WorkBuddy（搭配 QClaw、Zotero、ima 知识库）跑通 日常临床办公 + 数据清洗脱敏 + 科研选题 + 文献检索与综述 + Meta 分析 + 六维模拟审稿 + 一键换刊排版与作图 的完整闭环 在临床与科研双线高压的节奏里，很多医生和研究生都试用过不少 AI 工具，但常常踩坑无数、收效甚微——不是答案泛泛而谈，就是反复复制粘贴提示词、来回拖拽几十篇 PDF 累得够呛 其实，真正的分水岭并不在于“换了哪一家大模型”，而在于 工作方式从单句提问升级为了智能体（Agent）工作流 本文将以腾讯推出的桌面端 AI 智能体 WorkBuddy （以及同源的“龙虾”系工具）为核心，手把手拆解一套临床医生“一看就会、拿来就能跑”的医学科研实战指南 一、先理清底层逻辑：为什么你的 AI 只发挥了不到 10% 的威力？ 很多临床老师常有一个困惑：“为什么同样用大模型，别人能自动出选题、跑 Meta、改格式，我用起来却感觉和百度搜索框没太大区别？ ” 答案很简单： 如果你只发一句泛泛的提问，你就只用到了大模型不到 10% 的能力 可以把这套体系与大家熟悉的 Google 生态做个类比：单独用 Gemini 只是查资料，单独用 NotebookLM 只是当成 EndNote 存文献，单独用 Gems 只是零散小工具 只有把**「大脑（大模型）+ 知识库（本地 / ima / Zotero）+ 工具箱（Skill 技能包）」**串联起来，才构成真正高效的个人科研系统 市面上爆火的“小龙虾...",
+      "sourceTextLength": 10679,
+      "summaryLength": 160,
+      "summaryQuality": "weak",
+      "readerTextZh": "【摘要】使用系统:CachyOS,Archlinux下游 主机名和用户名都是jackalio 教程 远程开机前置要求 在电脑开机时，连续按Del按键打开BIOS，每个选项都看看，会出现在类似Resume On Lan或者Wake On Lan,将其设置为Enable,如下图 远程关机要求 ssh配置,将以下 阅读全文 使用系统:CachyOS,Archlinux下游 主机名和用户名都是jackalio 教程 远程开机前置要求 在电脑开机时，连续按Del按键打开BIOS，每个选项都看看，会出现在类似Resume On Lan或者Wake On Lan,将其设置为Enable,如下图 远程关机要求 ssh配置,将以下 使用系统:CachyOS,Archlinux下游 主机名和用户名都是jackalio 教程 远程开机前置要求 在电脑开机时，连续按Del按键打开BIOS，每个选项都看看，会出现在类似Resume On Lan或者Wake On Lan,将其设置为Enable,如下图 远程关机要求 ssh配置,将以下 使用系统: CachyOS ,Archlinux下游 主机名和用户名都是jackalio 远程开机前置要求 在电脑开机时，连续按Del按键打开BIOS，每个选项都看看，会出现在类似Resume On Lan或者Wake On Lan,将其设置为Enable,如下图 Port 22 ListenAddress 0.0.0.0 PermitRootLogin yes PasswordAuthentication yes 配置防火墙，我使用的ufw sudo ufw allow 22/tcp sudo ufw reload sudo ufw status verbose # 查看一下状态,可以看到22端口都是allow in的 # 当然如果不想这么细，可以直接把防火墙关闭 sudo ufw disable Status: active Logging: on (low) Default: deny (incoming), allow (outgoing), den...",
+      "isTranslated": false
+    },
+    {
+      "title": "Golang流媒体实战之三：转推和录制 - 程序员欣宸",
+      "titleZh": "Golang流媒体实战之三：转推和录制 - 程序员欣宸",
+      "summary": "【摘要】欢迎访问我的GitHub 这里分类和汇总了欣宸的全部原创(含配套源码)：https://github.com/zq2599/blog_demos 本篇概览 本文是《Golang流媒体实战》系列的第三篇，咱们不忙着写代码，继续熟悉开源流媒体服务器lal...。",
+      "originalSummary": "【摘要】欢迎访问我的GitHub 这里分类和汇总了欣宸的全部原创(含配套源码)：https://github.com/zq2599/blog_demos 本篇概览 本文是《Golang流媒体实战》系列的第三篇，咱们不忙着写代码，继续熟悉开源流媒体服务器lal...。",
+      "url": "https://www.cnblogs.com/bolingcavalry/p/23883190",
+      "source": "博客园技术文章",
+      "region": "中文技术深度",
+      "publishedAt": "2026-12-06T04:40:00+00:00",
+      "tags": [
+        "开发者",
+        "后端",
+        "中文深度",
+        "开源"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 159,
+      "summaryLength": 110,
+      "summaryQuality": "weak",
+      "readerTextZh": "【摘要】欢迎访问我的GitHub 这里分类和汇总了欣宸的全部原创(含配套源码)：https://github.com/zq2599/blog_demos 本篇概览 本文是《Golang流媒体实战》系列的第三篇，咱们不忙着写代码，继续熟悉开源流媒体服务器lal，今天练习的是流传输过程中两个重要功能：转推和录制 阅读全文",
+      "isTranslated": false
+    },
+    {
+      "title": "【轻量化复刻大模型 / π0.5】（4）处理输入 - 罗西的思考",
+      "titleZh": "【轻量化复刻大模型 / π0.5】（4）处理输入 - 罗西的思考",
+      "summary": "【摘要】【轻量化复刻大模型 / π0.5】（4）处理输入 目录【轻量化复刻大模型 / π0.5】（4）处理输入0x00 概要0.1 处理输入的重要性0.2 有效的世界表征0.3 数据流图0.4 注意0x01 模型的输入输出1.1 和PI0的对比输入对比输出对比...。",
+      "originalSummary": "【摘要】【轻量化复刻大模型 / π0.5】（4）处理输入 目录【轻量化复刻大模型 / π0.5】（4）处理输入0x00 概要0.1 处理输入的重要性0.2 有效的世界表征0.3 数据流图0.4 注意0x01 模型的输入输出1.1 和PI0的对比输入对比输出对比...。",
+      "url": "https://www.cnblogs.com/rossiXYZ/p/23831364",
+      "source": "博客园技术文章",
+      "region": "中文技术深度",
+      "publishedAt": "2026-12-06T03:54:00+00:00",
+      "tags": [
+        "开发者",
+        "后端",
+        "中文深度",
+        "AI"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 159,
+      "summaryLength": 97,
+      "summaryQuality": "weak",
+      "readerTextZh": "【摘要】【轻量化复刻大模型 / π0.5】（4）处理输入 目录【轻量化复刻大模型 / π0.5】（4）处理输入0x00 概要0.1 处理输入的重要性0.2 有效的世界表征0.3 数据流图0.4 注意0x01 模型的输入输出1.1 和PI0的对比输入对比输出对比1.2 数据集概况元数据一条真实样本task_i 阅读全文",
+      "isTranslated": false
+    },
+    {
+      "title": "RedisME - 极具特色的现代 RDM - 何亦冷",
+      "titleZh": "RedisME - 极具特色的现代 RDM - 何亦冷",
+      "summary": "【摘要】特色功能 RedisME 是立足开发与运维的真实场景与痛点，打造的一款极具特色的现代Redis桌面客户端。只读/可写模式动态切换 场景： 生产环境的数据查看或修改，操作失误可能导致严重后果 解决： 只读账号：使用ACL建立的只读账号接入是最保险的（服务器会拒绝写入） 标记颜色：给生产连接设成醒目的 阅读全文。",
+      "originalSummary": "【摘要】特色功能 RedisME 是立足开发与运维的真实场景与痛点，打造的一款极具特色的现代Redis桌面客户端。只读/可写模式动态切换 场景： 生产环境的数据查看或修改，操作失误可能导致严重后果 解决： 只读账号：使用ACL建立的只读账号接入是最保险的（服务器会拒绝写入） 标记颜色：给生产连接设成醒目的 阅读全文。",
+      "url": "https://www.cnblogs.com/hepengju/p/23885392",
+      "source": "博客园技术文章",
+      "region": "中文技术深度",
+      "publishedAt": "2026-12-06T01:25:00+00:00",
+      "tags": [
+        "开发者",
+        "后端",
+        "中文深度"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 159,
+      "summaryLength": 138,
+      "summaryQuality": "weak",
+      "readerTextZh": "【摘要】特色功能 RedisME 是立足开发与运维的真实场景与痛点，打造的一款极具特色的现代Redis桌面客户端 只读/可写模式动态切换 场景： 生产环境的数据查看或修改，操作失误可能导致严重后果 解决： 只读账号：使用ACL建立的只读账号接入是最保险的（服务器会拒绝写入） 标记颜色：给生产连接设成醒目的 阅读全文",
       "isTranslated": false
     },
     {
       "title": "倒计时不问“还剩几天”：七个问题和一次重写 - ucfar",
       "titleZh": "倒计时不问“还剩几天”：七个问题和一次重写 - ucfar",
-      "summary": "【摘要】倒计时不问“还剩几天”：七个问题和一次重写 第一版倒计时写得很老实：目标日期减当前时间，除 86400000，向下取整。跑通之后我拿几个日期试了一遍：生日已经过了，农历小月没有三十，2 月 29 日要等四年，用户还可能填一个三年后的项目上线日。倒计时的数据量很小，全量重拉比手工合并状态更不容易出错 首次使用时，如果数据库为空，并且 localStorage['uc-count-seeded-v1'] 不存在，前端会从元旦、春节、端午、中秋、国庆、圣诞六个固定节...。",
-      "originalSummary": "【摘要】倒计时不问“还剩几天”：七个问题和一次重写 第一版倒计时写得很老实：目标日期减当前时间，除 86400000，向下取整。跑通之后我拿几个日期试了一遍：生日已经过了，农历小月没有三十，2 月 29 日要等四年，用户还可能填一个三年后的项目上线日。倒计时的数据量很小，全量重拉比手工合并状态更不容易出错 首次使用时，如果数据库为空，并且 localStorage['uc-count-seeded-v1'] 不存在，前端会从元旦、春节、端午、中秋、国庆、圣诞六个固定节...。",
+      "summary": "【摘要】倒计时不问“还剩几天”：七个问题和一次重写 第一版倒计时写得很老实：目标日期减当前时间，除 86400000，向下取整。跑通之后我拿几个日期试了一遍：生日已经过了，农历小月没有三十，2 月 29 日要等四年，用户还可能填一个三年后的项目上线日。那天我才意识到，“还剩几天”不是核心问题。",
+      "originalSummary": "【摘要】倒计时不问“还剩几天”：七个问题和一次重写 第一版倒计时写得很老实：目标日期减当前时间，除 86400000，向下取整。跑通之后我拿几个日期试了一遍：生日已经过了，农历小月没有三十，2 月 29 日要等四年，用户还可能填一个三年后的项目上线日。那天我才意识到，“还剩几天”不是核心问题。",
       "url": "https://www.cnblogs.com/ucfar/p/23883131",
       "source": "博客园技术文章",
       "region": "中文技术深度",
@@ -288,14 +375,13 @@
       "tags": [
         "开发者",
         "后端",
-        "中文深度",
-        "软件工程"
+        "中文深度"
       ],
-      "analysisMethod": "article-text",
-      "sourceTextLength": 3784,
-      "summaryLength": 198,
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 159,
+      "summaryLength": 124,
       "summaryQuality": "weak",
-      "readerTextZh": "【摘要】倒计时不问“还剩几天”：七个问题和一次重写 第一版倒计时写得很老实：目标日期减当前时间，除 86400000，向下取整 跑通之后我拿几个日期试了一遍：生日已经过了，农历小月没有三十，2 月 29 日要等四年，用户还可能填一个三年后的项目上线日 那天我才意识到，“还剩几天”不是核心问题 核心问题是： 阅读全文 倒计时不问“还剩几天”：七个问题和一次重写 第一版倒计时写得很老实：目标日期减当前时间，除 86400000，向下取整 核心问题是： 倒计时不问“还剩几天”：七个问题和一次重写 第一版倒计时写得很老实：目标日期减当前时间，除 86400000，向下取整 核心问题是： 第一版倒计时写得很老实：目标日期减当前时间，除 86400000，向下取整 跑通之后我拿几个日期试了一遍：生日已经过了，农历小月没有三十，2 月 29 日要等四年，用户还可能填一个三年后的项目上线日 那天我才意识到，“还剩几天”不是核心问题 同一个目标日期，在今天、明天、明年会得到三个不同的“下一次”",
+      "readerTextZh": "【摘要】倒计时不问“还剩几天”：七个问题和一次重写 第一版倒计时写得很老实：目标日期减当前时间，除 86400000，向下取整 跑通之后我拿几个日期试了一遍：生日已经过了，农历小月没有三十，2 月 29 日要等四年，用户还可能填一个三年后的项目上线日 那天我才意识到，“还剩几天”不是核心问题",
       "isTranslated": false
     },
     {
@@ -364,51 +450,6 @@
       "isTranslated": false
     },
     {
-      "title": "09 · 两个真实项目走完：质量提高了，周期还略短 - lishen2",
-      "titleZh": "09 · 两个真实项目走完：质量提高了，周期还略短 - lishen2",
-      "summary": "【摘要】——实战：AI 流程怎样扩展工程师和团队的能力 这是《嵌入式 AI 落地手记》的第九篇。上一篇讲了用相同原始资料重放一个已完成项目，这篇讲新流程进入真实项目以后，实际带来了什么。一个有两年嵌入式经验的工程师，最近主导完成了一个要求不低的嵌入式项目。",
-      "originalSummary": "【摘要】——实战：AI 流程怎样扩展工程师和团队的能力 这是《嵌入式 AI 落地手记》的第九篇。上一篇讲了用相同原始资料重放一个已完成项目，这篇讲新流程进入真实项目以后，实际带来了什么。一个有两年嵌入式经验的工程师，最近主导完成了一个要求不低的嵌入式项目。",
-      "url": "https://www.cnblogs.com/lishen2/p/23882398",
-      "source": "博客园技术文章",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-05T12:48:00+00:00",
-      "tags": [
-        "开发者",
-        "后端",
-        "中文深度",
-        "AI"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 159,
-      "summaryLength": 111,
-      "summaryQuality": "weak",
-      "readerTextZh": "【摘要】——实战：AI 流程怎样扩展工程师和团队的能力 这是《嵌入式 AI 落地手记》的第九篇 上一篇讲了用相同原始资料重放一个已完成项目，这篇讲新流程进入真实项目以后，实际带来了什么 一个有两年嵌入式经验的工程师，最近主导完成了一个要求不低的嵌入式项目 按过去的经验，从会写程序到能独立承担这样的项目，通 阅读全文",
-      "isTranslated": false
-    },
-    {
-      "title": "再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
-      "titleZh": "再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
-      "summary": "大厂也已经将AI漏洞修复做成了对外产品，各家的切入点也不相同 大厂也已经将AI漏洞修复做成了对外产品，各家的切入点也不相同 一段没有使用任何 unsafe 关键字的 Rust 代码，竟然绕过了编译器检查，运行时访问了已经释放的内存 按照 Rust 的设计，这种...。但当 AI 开始批量挖出那些长期潜伏、经过多年维护和审查仍未被发现的问题，软件的安全承诺就需要重新审视了 Rust 一直以安全著称。这并不意味着 Rust 整体失去安全性，但它确实提醒开发者：再严格的语言安全机制，也无法保证实现它的编译器永远没有 Bug 今年 4 月，Rust Foundation 曾获得 Claude Mythos 的使用权限，并...。",
-      "originalSummary": "大厂也已经将AI漏洞修复做成了对外产品，各家的切入点也不相同 大厂也已经将AI漏洞修复做成了对外产品，各家的切入点也不相同 一段没有使用任何 unsafe 关键字的 Rust 代码，竟然绕过了编译器检查，运行时访问了已经释放的内存 按照 Rust 的设计，这种...。但当 AI 开始批量挖出那些长期潜伏、经过多年维护和审查仍未被发现的问题，软件的安全承诺就需要重新审视了 Rust 一直以安全著称。这并不意味着 Rust 整体失去安全性，但它确实提醒开发者：再严格的语言安全机制，也无法保证实现它的编译器永远没有 Bug 今年 4 月，Rust Foundation 曾获得 Claude Mythos 的使用权限，并...。",
-      "url": "https://www.infoq.cn/article/voNoklSOkqSvGuFmYDQq?utm_source=rss&utm_medium=article",
-      "source": "InfoQ 中文深度",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-05T11:09:13+00:00",
-      "tags": [
-        "架构",
-        "软件工程",
-        "中文深度",
-        "AI",
-        "安全"
-      ],
-      "analysisMethod": "article-text",
-      "sourceTextLength": 2500,
-      "summaryLength": 269,
-      "summaryQuality": "strong",
-      "readerTextZh": "大厂也已经将AI漏洞修复做成了对外产品，各家的切入点也不相同 大厂也已经将AI漏洞修复做成了对外产品，各家的切入点也不相同 一段没有使用任何 unsafe 关键字的 Rust 代码，竟然绕过了编译器检查，运行时访问了已经释放的内存 按照 Rust 的设计，这种情况本不应该发生 它之所以能够通过编译，是因为编译器自身的借用检查逻辑出现了漏洞 让人意外的是，这个 Bug 已经潜伏了 7 年，直到 Claude 帮助研究人员发现，才被提交给 Rust 社区 不仅在 Rust 编译器中发现了数十个类型安全问题，Anthropic 在 12 月 2 日公布的研究中还在 Linux 的 eBPF 验证器中发现了 100 多个健全性缺陷，并在 macOS 和开源芯片安全项目 Caliptra 中找到了此前未公开的安全漏洞 过去，一些软件厂商喜欢把安全作为产品卖点，Rust 甚至将内存安全作为语言的重要优势 但当 AI 开始批量挖出那些长期潜伏、经过多年维护和审查仍未被发现的问题，软件的安全承诺就需要重新审视了 Rust 一直以安全著称 通过所有权、借用和生命周期机制，Rust 能够在编译阶段阻止安全 Rust 代码中大量常见的内存安全问题，而不需要依赖垃圾回收机制 但这套机制有一个前提：编译器必须正确执行这些规则 Claude 发现的 Bug 就出在这里 Anthropic 展示的代码只有几行 程序创建了一个包含堆内存对象的二维数组，随后在计算数组索引的过程中，将数组中的对象转移给另一个变量，并通过 drop 释放其占用的内存 let alias = &mut arr[0][{ let [row] = arr // use-after-free of arr's dead stack slot 按照 Rust 的所有权规则，数组内部的对象被移动到 row 后，原来的位置就不再拥有有效值 随后 drop(row) 释放了 Box 及其指向的堆内存",
-      "isTranslated": false
-    },
-    {
       "title": "具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证",
       "titleZh": "具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证",
       "summary": "12 月 2 日，美国国家安全局（NSA）发布 安全公告 ，称 AI 实验室近期披露的研究成果对正在使用的部分密码系统构成重大威胁，要求与国家安全相关的系统立即加速向后量子密码学迁移。受此影响，亚马逊、苹果、Google、微软、OpenAI 等八家公司随即 发表联合声明 ，呼吁加快迁移 令人不安的是，NSA 并未透露上述声明具体涉及哪些算法、取得了什么程度的突破。目前而言，量子计算机距离破解实际使用的密码算法仍有很长的距离 为应对量子计算的威胁，美国国家标准与技术研究院（NIST）于 2016 年启动后量子密码学标准化工作，并于 2024 年 正式发布 首批三项标准：用于密钥封装...。",
@@ -429,73 +470,6 @@
       "summaryLength": 253,
       "summaryQuality": "strong",
       "readerTextZh": "查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可阅读全文 向后量子密码学的提前迁移@PlatyHsu：过去一周中，后量子密码学（post-quantumcryptography，PQC）成为技术界讨论的焦点 原本预计需要数年完成的密码算法迁移工作，可能不得不 向后量子密码学的提前迁移@PlatyHsu：过去一周中，后量子密码学（post-quantumcryptography，PQC）成为技术界讨论的焦点 原本预计需要数年完成的密码算法迁移工作，可能不得不 @PlatyHsu ：过去一周中，后量子密码学（post-quantum cryptography，PQC）成为技术界讨论的焦点 原本预计需要数年完成的密码算法迁移工作，可能不得不提前 作为背景，现代密码学使用的加密方式大致可以分为两类 第一类是对称加密，即通信双方使用同一把密钥对信息进行加密和解密 这种方式的效率很高，但有明显的风险，因为双方需要确保事先安全地交换密钥 第二类是公钥密码学：每个用户拥有一对在数学上相互关联的密钥，其中一把可以向任何人公开（公钥），另一把则由自己秘密保管（私钥） 任何人都可以用公钥锁上装有信息的「盒子」，但只有持有私钥的人能够打开盒子，这就是公钥加密 在实际应用中，HTTPS 等协议通常借助公钥密码学验证通信双方的身份、协商对称加密所需的密钥，再使用对称加密算法传输实际内容，兼顾安全性和效率 公钥密码学之所以可行，是因为数学中存在一些正向计算容易、反向求解却极其困难的问题",
-      "isTranslated": false
-    },
-    {
-      "title": "GitHub 3.1万 Star！这个开源项目，专治程序员不会设计的毛病 - 大数据技术派",
-      "titleZh": "GitHub 3.1万 Star！这个开源项目，专治程序员不会设计的毛病 - 大数据技术派",
-      "summary": "【摘要】AI写代码越来越厉害，做出来的页面却总是那熟悉的蓝紫色渐变。最近发现一个收获3.1万 Star的开源项目——Huashu Design（花叔设计），专门教AI做设计。01、给AI请了个设计老师 Huashu Design不是一个独立的软件 阅读全文。",
-      "originalSummary": "【摘要】AI写代码越来越厉害，做出来的页面却总是那熟悉的蓝紫色渐变。最近发现一个收获3.1万 Star的开源项目——Huashu Design（花叔设计），专门教AI做设计。01、给AI请了个设计老师 Huashu Design不是一个独立的软件 阅读全文。",
-      "url": "https://www.cnblogs.com/data-magnifier/p/23881436",
-      "source": "博客园技术文章",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-05T07:23:00+00:00",
-      "tags": [
-        "开发者",
-        "后端",
-        "中文深度",
-        "AI",
-        "开源"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 159,
-      "summaryLength": 111,
-      "summaryQuality": "weak",
-      "readerTextZh": "【摘要】AI写代码越来越厉害，做出来的页面却总是那熟悉的蓝紫色渐变 最近发现一个收获3.1万 Star的开源项目——Huashu Design（花叔设计），专门教AI做设计 网站、App、PPT、宣传动画都能做 01、给AI请了个设计老师 Huashu Design不是一个独立的软件 阅读全文",
-      "isTranslated": false
-    },
-    {
-      "title": "AI 学习笔记：基于现有项目的重构实验 - 凌杰",
-      "titleZh": "AI 学习笔记：基于现有项目的重构实验 - 凌杰",
-      "summary": "【摘要】title: 基于现有项目的重构实验 author: 凌杰 date: 2026-12-03 tags: [Vibe_Coding，项目实践，AI_Agent] categories: [基础理论学习, 人工智能] [!。NOTE] 笔记说明 这篇笔记对应的是《[[关于 AI 的学习路线图]]》一文中 阅读全文。",
-      "originalSummary": "【摘要】title: 基于现有项目的重构实验 author: 凌杰 date: 2026-12-03 tags: [Vibe_Coding，项目实践，AI_Agent] categories: [基础理论学习, 人工智能] [!。NOTE] 笔记说明 这篇笔记对应的是《[[关于 AI 的学习路线图]]》一文中 阅读全文。",
-      "url": "https://www.cnblogs.com/owlman/p/23881144",
-      "source": "博客园技术文章",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-05T06:41:00+00:00",
-      "tags": [
-        "开发者",
-        "后端",
-        "中文深度",
-        "AI"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 159,
-      "summaryLength": 116,
-      "summaryQuality": "weak",
-      "readerTextZh": "【摘要】title: 基于现有项目的重构实验 author: 凌杰 date: 2026-12-03 tags: [Vibe_Coding，项目实践，AI_Agent] categories: [基础理论学习, 人工智能] [! NOTE] 笔记说明 这篇笔记对应的是《[[关于 AI 的学习路线图]]》一文中 阅读全文",
-      "isTranslated": false
-    },
-    {
-      "title": "GORM连接数据库和Get请求 - 何人陪我共长生",
-      "titleZh": "GORM连接数据库和Get请求 - 何人陪我共长生",
-      "summary": "【摘要】GORM 的官网 https://gorm.io/zh_CN/ 安装gorm这个包 和 安装mysql这个包 go get -u gorm.io/gorm 安装gorm这个包 go get -u gorm.io/driver/mysql 安装mysql...。",
-      "originalSummary": "【摘要】GORM 的官网 https://gorm.io/zh_CN/ 安装gorm这个包 和 安装mysql这个包 go get -u gorm.io/gorm 安装gorm这个包 go get -u gorm.io/driver/mysql 安装mysql...。",
-      "url": "https://www.cnblogs.com/ishoulgodo/p/23880089",
-      "source": "博客园技术文章",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-05T05:29:00+00:00",
-      "tags": [
-        "开发者",
-        "后端",
-        "中文深度",
-        "软件工程"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 159,
-      "summaryLength": 99,
-      "summaryQuality": "weak",
-      "readerTextZh": "【摘要】GORM 的官网 https://gorm.io/zh_CN/ 安装gorm这个包 和 安装mysql这个包 go get -u gorm.io/gorm 安装gorm这个包 go get -u gorm.io/driver/mysql 安装mysql这个包 在main中初始化数据库 package 阅读全文",
       "isTranslated": false
     },
     {
@@ -698,6 +672,116 @@
       "isTranslated": false
     },
     {
+      "title": "如何实现孔洞 / 缝隙可通过性判定与穿行自检？",
+      "titleZh": "如何实现孔洞 / 缝隙可通过性判定与穿行自检？",
+      "summary": "同一缝隙，两类载体独立作答 机器狗与无人机分别完成。包络按各自机体取，形态不限于球体，通过姿态与判据随之不同。一问・几何判定（图一） 取自由空间最大内切圆（或矩形）与机体包络比较：通道净宽 2R 不小于 \"机体包络宽度 + 两侧安全 buffer\" 即判可通过，沿内切圆圆心连线（最小中线）穿过。",
+      "originalSummary": "同一缝隙，两类载体独立作答 机器狗与无人机分别完成。包络按各自机体取，形态不限于球体，通过姿态与判据随之不同。一问・几何判定（图一） 取自由空间最大内切圆（或矩形）与机体包络比较：通道净宽 2R 不小于 \"机体包络宽度 + 两侧安全 buffer\" 即判可通过，沿内切圆圆心连线（最小中线）穿过。",
+      "url": "https://segmentfault.com/q/1010000048442422",
+      "source": "SegmentFault 思否",
+      "region": "中文技术深度",
+      "publishedAt": "2026-12-03T09:17:21+00:00",
+      "tags": [
+        "开发者",
+        "前端",
+        "后端",
+        "安全"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 416,
+      "summaryLength": 121,
+      "summaryQuality": "weak",
+      "readerTextZh": "同一缝隙，两类载体独立作答 机器狗与无人机分别完成 包络按各自机体取，形态不限于球体，通过姿态与判据随之不同 一问・几何判定（图一） 取自由空间最大内切圆（或矩形）与机体包络比较：通道净宽 2R 不小于 \"机体包络宽度 + 两侧安全 buffer\" 即判可通过，沿内切圆圆心连线（最小中线）穿过 二问・过程判定（图二） 自抵近至穿出全程持续判定可通过性：远处整孔入画、航线持续校准 抵近后仅剩局部墙面纹理或洞后空间，不满足即调整姿态或航线后重判 画面不足判定整条缝时，锁定最后一次完整观测给出的航线，不再改线 至出口处以截面判定机体整体越出，方算通过 持续更新，多传感参与 穿越前与穿越中，自身位姿与可通过性持续更新",
+      "isTranslated": false
+    },
+    {
+      "title": "Python量化交易开发：如何利用AI辅助实现策略代码？",
+      "titleZh": "Python量化交易开发：如何利用AI辅助实现策略代码？",
+      "summary": "🚀 https://qmtai.cn/?。量化程序通常包含行情获取、指标计算、交易信号、订单执行及风险管理等模块。QMT AI是一款针对量化投资开发场景的AI代码助手，支持QMT、PTrade、聚宽、Supermind等平台。",
+      "originalSummary": "🚀 https://qmtai.cn/?。量化程序通常包含行情获取、指标计算、交易信号、订单执行及风险管理等模块。QMT AI是一款针对量化投资开发场景的AI代码助手，支持QMT、PTrade、聚宽、Supermind等平台。",
+      "url": "https://segmentfault.com/q/1010000048441874",
+      "source": "SegmentFault 思否",
+      "region": "中文技术深度",
+      "publishedAt": "2026-12-03T05:54:44+00:00",
+      "tags": [
+        "开发者",
+        "前端",
+        "后端",
+        "AI"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 201,
+      "summaryLength": 94,
+      "summaryQuality": "weak",
+      "readerTextZh": "Python量化交易开发：如何利用AI辅助实现策略代码？ 🚀 https://qmtai.cn/? 量化程序通常包含行情获取、指标计算、交易信号、订单执行及风险管理等模块 QMT AI是一款针对量化投资开发场景的AI代码助手，支持QMT、PTrade、聚宽、Supermind等平台 能够辅助生成策略程序，并支持已有代码的修改与优化",
+      "isTranslated": false
+    },
+    {
+      "title": "编程新手想做软件，想入门，求教？",
+      "titleZh": "编程新手想做软件，想入门，求教？",
+      "summary": "我想做一个基于AI的心理学的一站式集成推荐咨询师，陪护，陪伴，分析问题提供思路和医生的软件。我完全不知道该怎么写属于自己的数据库，所以想请教各位，教我一些入门的东西和方向，可以有偿，我主要想学习。我通过AI，用Smilte接通了Deepseek，我觉的还可以，也成功运行了，但是是AI写的我完全不知道啥意思。",
+      "originalSummary": "我想做一个基于AI的心理学的一站式集成推荐咨询师，陪护，陪伴，分析问题提供思路和医生的软件。我完全不知道该怎么写属于自己的数据库，所以想请教各位，教我一些入门的东西和方向，可以有偿，我主要想学习。我通过AI，用Smilte接通了Deepseek，我觉的还可以，也成功运行了，但是是AI写的我完全不知道啥意思。",
+      "url": "https://segmentfault.com/q/1010000048434755",
+      "source": "SegmentFault 思否",
+      "region": "中文技术深度",
+      "publishedAt": "2026-11-30T06:00:36+00:00",
+      "tags": [
+        "开发者",
+        "前端",
+        "后端",
+        "AI",
+        "软件工程"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 183,
+      "summaryLength": 140,
+      "summaryQuality": "weak",
+      "readerTextZh": "我想做一个基于AI的心理学的一站式集成推荐咨询师，陪护，陪伴，分析问题提供思路和医生的软件 我完全不知道该怎么写属于自己的数据库，所以想请教各位，教我一些入门的东西和方向，可以有偿，我主要想学习 我通过AI，用Smilte接通了Deepseek，我觉的还可以，也成功运行了，但是是AI写的我完全不知道啥意思",
+      "isTranslated": false
+    },
+    {
+      "title": "求助 博客园美化问题？",
+      "titleZh": "求助 博客园美化问题？",
+      "summary": "大佬们，最近我在用ai弄博客园的美化，代码都是我用ai和别人的教程合成的。但是我很喜欢这个别人的界面，我自己的界面都是光秃秃的，只有目录。我目前用的主题是SimpleMemory v2.1.7，然后我的博客地址是 https://www.cnblogs.com/Tide-HW。",
+      "originalSummary": "大佬们，最近我在用ai弄博客园的美化，代码都是我用ai和别人的教程合成的。但是我很喜欢这个别人的界面，我自己的界面都是光秃秃的，只有目录。我目前用的主题是SimpleMemory v2.1.7，然后我的博客地址是 https://www.cnblogs.com/Tide-HW。",
+      "url": "https://segmentfault.com/q/1010000048434162",
+      "source": "SegmentFault 思否",
+      "region": "中文技术深度",
+      "publishedAt": "2026-11-30T01:57:11+00:00",
+      "tags": [
+        "开发者",
+        "前端",
+        "后端",
+        "AI"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 226,
+      "summaryLength": 120,
+      "summaryQuality": "weak",
+      "readerTextZh": "大佬们，最近我在用ai弄博客园的美化，代码都是我用ai和别人的教程合成的 但是我很喜欢这个别人的界面，我自己的界面都是光秃秃的，只有目录 想问下别人这个界面怎么实现的啊，我看了好几个别人的博客都是这个界面 我目前用的主题是SimpleMemory v2.1.7，然后我的博客地址是 https://www.cnblogs.com/Tide-HW 想要实现的界面的博客是 https://www.cnblogs.com/token-ai",
+      "isTranslated": false
+    },
+    {
+      "title": "c语言中函数与函数之间利用全局变量这个“中间桥梁”形成链接关系？",
+      "titleZh": "c语言中函数与函数之间利用全局变量这个“中间桥梁”形成链接关系？",
+      "summary": "最近我在看正点原子的USMART源码，我发现里面定义了一个结构体全局变量：struct _m_usmart_dev usmart_dev，函数u8 usmart_cmd_rec(u8*str)的函数体内部对这个结构体全局变量的部分成员变量进行写操作，而在函数v...。这样我想到这2个函数之间关系，并不是子函数和父函数之间调用关系，而是另外一种关系通过全局变量这个“中间桥梁”形成的链接关系。这种通过全局变量“中间桥梁”形成的链接关系正好对应“函数的本质是一个数据处理器”。",
+      "originalSummary": "最近我在看正点原子的USMART源码，我发现里面定义了一个结构体全局变量：struct _m_usmart_dev usmart_dev，函数u8 usmart_cmd_rec(u8*str)的函数体内部对这个结构体全局变量的部分成员变量进行写操作，而在函数v...。这样我想到这2个函数之间关系，并不是子函数和父函数之间调用关系，而是另外一种关系通过全局变量这个“中间桥梁”形成的链接关系。这种通过全局变量“中间桥梁”形成的链接关系正好对应“函数的本质是一个数据处理器”。",
+      "url": "https://segmentfault.com/q/1010000048430487",
+      "source": "SegmentFault 思否",
+      "region": "中文技术深度",
+      "publishedAt": "2026-11-27T12:59:23+00:00",
+      "tags": [
+        "开发者",
+        "前端",
+        "后端"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 309,
+      "summaryLength": 207,
+      "summaryQuality": "medium",
+      "readerTextZh": "c语言中函数与函数之间利用全局变量这个“中间桥梁”形成链接关系 最近我在看正点原子的USMART源码，我发现里面定义了一个结构体全局变量：struct _m_usmart_dev usmart_dev，函数u8 usmart_cmd_rec(u8*str)的函数体内部对这个结构体全局变量的部分成员变量进行写操作，而在函数void usmart_exe(void)内部去读取这个结构体全局变量的部分成员变量 这样我想到这2个函数之间关系，并不是子函数和父函数之间调用关系，而是另外一种关系通过全局变量这个“中间桥梁”形成的链接关系 这种通过全局变量“中间桥梁”形成的链接关系正好对应“函数的本质是一个数据处理器”",
+      "isTranslated": false
+    },
+    {
       "title": "科技爱好者周刊（第 421 期）：AI 的疯狂造富",
       "titleZh": "科技爱好者周刊（第 421 期）：AI 的疯狂造富",
       "summary": "这里记录每周值得分享的科技内容，周五发布。国产模型排名最高的是 Qwen 4 Max（第10）、Kimi K3.1 Pro（第12）、Deepseek V.1 Flash（第14）。这种进展使得著名的量子算法研究者 Scott Aaronson 都感到震惊，博客的标题就是连续4个\"我的天啊\"。",
@@ -717,6 +801,71 @@
       "summaryLength": 120,
       "summaryQuality": "weak",
       "readerTextZh": "这里记录每周值得分享的科技内容，周五发布 另有 《谁在招人》 服务，发布程序员招聘信息 合作请 邮件联系 （yifeng.ruan@gmail.com） 上周，模型公司 Anthropic 公司上市，创造出巨额财富 它成立于2021年，当时规模很小，正式的大量对外招聘是2023年开始的 大家知道吗，这么短的成立时间，又有这么高的估值，意味着什么？ 说得庸俗一点，就是加入这家公司，很快就能发大财 根据 @AndrewBenson 的统计，截止今年9月底，它有约5300名员工，这些员工可以分到股票",
+      "isTranslated": false
+    },
+    {
+      "title": "求帮忙判断下这个前离职员工做恶可能性有多大？",
+      "titleZh": "求帮忙判断下这个前离职员工做恶可能性有多大？",
+      "summary": "我们遇到一起 EC2 服务器被异常登录、数据库数据被下载的事件，想请有 AWS 或 Linux 取证经验的同行帮忙判断一下，现有证据能在多大程度上指向原运维。1 月 19 日 ，我们通知原运维结束合作。1 月 23 日 ，原运维把 MFA 手机寄给接手的同事，交接记录中没有这把 root 密钥。",
+      "originalSummary": "我们遇到一起 EC2 服务器被异常登录、数据库数据被下载的事件，想请有 AWS 或 Linux 取证经验的同行帮忙判断一下，现有证据能在多大程度上指向原运维。1 月 19 日 ，我们通知原运维结束合作。1 月 23 日 ，原运维把 MFA 手机寄给接手的同事，交接记录中没有这把 root 密钥。",
+      "url": "https://segmentfault.com/q/1010000048424686",
+      "source": "SegmentFault 思否",
+      "region": "中文技术深度",
+      "publishedAt": "2026-11-25T04:58:32+00:00",
+      "tags": [
+        "开发者",
+        "前端",
+        "后端",
+        "开源",
+        "硬件"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 426,
+      "summaryLength": 121,
+      "summaryQuality": "weak",
+      "readerTextZh": "我们遇到一起 EC2 服务器被异常登录、数据库数据被下载的事件，想请有 AWS 或 Linux 取证经验的同行帮忙判断一下，现有证据能在多大程度上指向原运维 1 月 19 日 ，我们通知原运维结束合作 当时，绑定 AWS 账号 MFA 的手机仍由他保管 根据此前核对的记录，涉事的 Linux root SSH 密钥是在当天创建的 1 月 23 日 ，原运维把 MFA 手机寄给接手的同事，交接记录中没有这把 root 密钥 我们平时用 ec2-user 做运维，交接时轮换的也是 ec2-user 的 SSH 密钥 接手同事之后一直按这个流程维护，当时没有发现 root 用户还有一把能直接登录的密钥 11 月 21 日 ，有人用这把 root 私钥登录服务器，下载了全部数据库数据",
+      "isTranslated": false
+    },
+    {
+      "title": "Node.js 使用 Axios 请求时，如何配置 HTTP 代理并验证是否生效？",
+      "titleZh": "Node.js 使用 Axios 请求时，如何配置 HTTP 代理并验证是否生效？",
+      "summary": "使用 HTTP 代理地址：http://用户名:密码@代理IP:端口。我现在需要在 Node.js 里通过代理发送请求，想确认请求是否真的走了代理，而不是本地直连。const agent = new httpsProxyAgent.HttpsProxyAgent(proxyUrl)。",
+      "originalSummary": "使用 HTTP 代理地址：http://用户名:密码@代理IP:端口。我现在需要在 Node.js 里通过代理发送请求，想确认请求是否真的走了代理，而不是本地直连。const agent = new httpsProxyAgent.HttpsProxyAgent(proxyUrl)。",
+      "url": "https://segmentfault.com/q/1010000048424441",
+      "source": "SegmentFault 思否",
+      "region": "中文技术深度",
+      "publishedAt": "2026-11-25T02:55:00+00:00",
+      "tags": [
+        "开发者",
+        "前端",
+        "后端"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 822,
+      "summaryLength": 117,
+      "summaryQuality": "weak",
+      "readerTextZh": "使用 HTTP 代理地址：http://用户名:密码@代理IP:端口 我现在需要在 Node.js 里通过代理发送请求，想确认请求是否真的走了代理，而不是本地直连 const axios = require(\"axios\") const httpsProxyAgent = require(\"https-proxy-agent\") const proxyUrl = \"http://用户名:密码@代理IP:端口\" const agent = new httpsProxyAgent.HttpsProxyAgent(proxyUrl) async function testProxy() { const res = await axios.get(\"https://api.ipify.org?",
+      "isTranslated": false
+    },
+    {
+      "title": "一瞬即逝，如何锁定？",
+      "titleZh": "一瞬即逝，如何锁定？",
+      "summary": "闪现目标的抓拍与识别（边缘掠过/树荫间闪现）。难度 A｜边缘斜掠 目标自画面边缘斜向穿入，视场内仅停留 1~2 秒，随即出画。难度 B｜树荫闪现 视场覆盖树荫 A、B 两片区域，树冠下不可见，仅林间空隙可观测，窗口 1~2 秒。",
+      "originalSummary": "闪现目标的抓拍与识别（边缘掠过/树荫间闪现）。难度 A｜边缘斜掠 目标自画面边缘斜向穿入，视场内仅停留 1~2 秒，随即出画。难度 B｜树荫闪现 视场覆盖树荫 A、B 两片区域，树冠下不可见，仅林间空隙可观测，窗口 1~2 秒。",
+      "url": "https://segmentfault.com/q/1010000048424301",
+      "source": "SegmentFault 思否",
+      "region": "中文技术深度",
+      "publishedAt": "2026-11-25T02:21:35+00:00",
+      "tags": [
+        "开发者",
+        "前端",
+        "后端"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 233,
+      "summaryLength": 88,
+      "summaryQuality": "weak",
+      "readerTextZh": "闪现目标的抓拍与识别（边缘掠过/树荫间闪现） 难度 A｜边缘斜掠 目标自画面边缘斜向穿入，视场内仅停留 1~2 秒，随即出画 难度 B｜树荫闪现 视场覆盖树荫 A、B 两片区域，树冠下不可见，仅林间空隙可观测，窗口 1~2 秒 不限姿态・不限落点 不要求机体水平，不要求云台正对目标 目标落在边缘、中心或角部，均须完成抓拍识别 闪现目标抓拍与识别， 1~2 秒窗口，考验捕捉与识别",
       "isTranslated": false
     },
     {

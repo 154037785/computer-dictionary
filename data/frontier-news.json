@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-05T19:52:11.860871+00:00",
-  "nextUpdate": "2026-12-06T07:52:11.860871+00:00",
+  "updatedAt": "2026-12-06T05:43:39.009368+00:00",
+  "nextUpdate": "2026-12-06T17:43:39.009368+00:00",
   "sources": [
     {
       "name": "IT之家",
@@ -106,6 +106,210 @@
   "errors": [],
   "items": [
     {
+      "title": "The bitter lesson for agent memory",
+      "titleZh": "开发者、创业推进 AI 模型与应用能力",
+      "summary": "相关公司/项目发生AI 模型或智能体能力进展。从已有材料看，这不是孤立的标题变化，而是与开发者、创业相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
+      "originalSummary": "The bitter lesson for agent memory。",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "source": "Hacker News",
+      "region": "国际",
+      "publishedAt": "2026-12-06T00:06:28+00:00",
+      "tags": [
+        "开发者",
+        "创业",
+        "开源",
+        "AI",
+        "安全"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 168,
+      "summaryLength": 256,
+      "summaryQuality": "fair",
+      "readerTextZh": "相关公司/项目发生AI 模型或智能体能力进展。从已有材料看，这不是孤立的标题变化，而是与开发者、创业相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
+      "isTranslated": true
+    },
+    {
+      "title": "I gave Claude a $100 drone and some instructions",
+      "titleZh": "Claude出现新的技术和产品进展",
+      "summary": "Claude发生科技产业或开发者生态变化，涉及关键数字：$100。从已有材料看，这不是孤立的标题变化，而是与开发者、创业相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
+      "originalSummary": "I gave Claude a $100 drone and some instructions。",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "source": "Hacker News",
+      "region": "国际",
+      "publishedAt": "2026-12-05T23:13:03+00:00",
+      "tags": [
+        "开发者",
+        "创业",
+        "开源",
+        "安全",
+        "软件工程"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 150,
+      "summaryLength": 265,
+      "summaryQuality": "weak",
+      "readerTextZh": "Claude发生科技产业或开发者生态变化，涉及关键数字：$100。从已有材料看，这不是孤立的标题变化，而是与开发者、创业相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
+      "isTranslated": true
+    },
+    {
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "titleZh": "Brooklyn推进 AI 模型与应用能力",
+      "summary": "Pioneer Works、Red Hook、Brooklyn、According发生AI 模型或智能体能力进展。从已有材料看，这不是孤立的标题变化，而是与科技产业、硬件相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Brooklyn、Palantir发生科技产业或开发者生态变化。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
+      "originalSummary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after ho...。According to reports, most staff only found out who was renting the space as Palantir began loadout for its pa...。Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "source": "The Verge",
+      "region": "国际",
+      "publishedAt": "2026-12-05T22:49:05+00:00",
+      "tags": [
+        "科技产业",
+        "硬件",
+        "AI",
+        "安全",
+        "软件工程"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 689,
+      "summaryLength": 317,
+      "summaryQuality": "medium",
+      "readerTextZh": "Pioneer Works、Red Hook、Brooklyn、According发生AI 模型或智能体能力进展。从已有材料看，这不是孤立的标题变化，而是与科技产业、硬件相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Brooklyn、Palantir发生科技产业或开发者生态变化。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
+      "isTranslated": true
+    },
+    {
+      "title": "OpenBridge, a modern standard for industrial UIs",
+      "titleZh": "OpenBridge出现新的技术和产品进展",
+      "summary": "OpenBridge、UIs发生科技产业或开发者生态变化。从已有材料看，这不是孤立的标题变化，而是与开发者、创业相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
+      "originalSummary": "OpenBridge, a modern standard for industrial UIs。",
+      "url": "https://www.openbridge.no",
+      "source": "Hacker News",
+      "region": "国际",
+      "publishedAt": "2026-12-05T21:31:51+00:00",
+      "tags": [
+        "开发者",
+        "创业",
+        "开源",
+        "安全",
+        "软件工程"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 131,
+      "summaryLength": 263,
+      "summaryQuality": "weak",
+      "readerTextZh": "OpenBridge、UIs发生科技产业或开发者生态变化。从已有材料看，这不是孤立的标题变化，而是与开发者、创业相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
+      "isTranslated": true
+    },
+    {
+      "title": "Yo, one of the most pointless apps ever, is back",
+      "titleZh": "Yo出现新的技术和产品进展",
+      "summary": "In、Yo、It、At发生科技产业或开发者生态变化，涉及关键数字：2014、2026。从已有材料看，这不是孤立的标题变化，而是与科技产业、硬件相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
+      "originalSummary": "In 2014, one of the silliest apps ever created, Yo, debuted。It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one back。At the time, Yo was often derided as dumb and annoying , but in 2026, its minimal to the point of absurdity fe...。",
+      "url": "https://www.theverge.com/tech/1050940/yo-social-app-back",
+      "source": "The Verge",
+      "region": "国际",
+      "publishedAt": "2026-12-05T20:55:57+00:00",
+      "tags": [
+        "科技产业",
+        "硬件",
+        "安全",
+        "软件工程"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 691,
+      "summaryLength": 273,
+      "summaryQuality": "medium",
+      "readerTextZh": "In、Yo、It、At发生科技产业或开发者生态变化，涉及关键数字：2014、2026。从已有材料看，这不是孤立的标题变化，而是与科技产业、硬件相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
+      "isTranslated": true
+    },
+    {
+      "title": "Mixpanel discloses new security breach impacting customers",
+      "titleZh": "Mixpanel披露安全风险",
+      "summary": "Analytics、Mixpanel发生安全事件或漏洞修复。从已有材料看，这不是孤立的标题变化，而是与安全、漏洞相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Mixpanel发生安全事件或漏洞修复。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
+      "originalSummary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party sof...。",
+      "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+      "source": "BleepingComputer",
+      "region": "国际",
+      "publishedAt": "2026-12-05T20:33:30+00:00",
+      "tags": [
+        "安全",
+        "漏洞",
+        "攻击",
+        "软件工程"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 185,
+      "summaryLength": 282,
+      "summaryQuality": "fair",
+      "readerTextZh": "Analytics、Mixpanel发生安全事件或漏洞修复。从已有材料看，这不是孤立的标题变化，而是与安全、漏洞相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Mixpanel发生安全事件或漏洞修复。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
+      "isTranslated": true
+    },
+    {
+      "title": "Fortnite launches its ‘next era’ with a new way to play",
+      "titleZh": "Fortnite发布产品或能力更新",
+      "summary": "Epic Games、Fortnite、Fortnite Infinite、It发生AI 模型或智能体能力进展。从已有材料看，这不是孤立的标题变化，而是与科技产业、硬件相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Fortnite发生产品发布或能力更新。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
+      "originalSummary": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite , comes with a major change。It's a significant shakeup to Epic's battle royale hit, which Epic is trying to keep fresh as the game approac...。If you win a battle royale match, you can appear in another live match with the loadout you had from...。",
+      "url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
+      "source": "The Verge",
+      "region": "国际",
+      "publishedAt": "2026-12-05T20:33:04+00:00",
+      "tags": [
+        "科技产业",
+        "硬件",
+        "AI",
+        "安全",
+        "软件工程"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 690,
+      "summaryLength": 305,
+      "summaryQuality": "medium",
+      "readerTextZh": "Epic Games、Fortnite、Fortnite Infinite、It发生AI 模型或智能体能力进展。从已有材料看，这不是孤立的标题变化，而是与科技产业、硬件相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Fortnite发生产品发布或能力更新。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
+      "isTranslated": true
+    },
+    {
+      "title": "US official: China tested a new kind of space weapon nobody else has",
+      "titleZh": "US出现新的技术和产品进展",
+      "summary": "China、US、Samuel Paparo、US Pacific Command发生科技产业或开发者生态变化。从已有材料看，这不是孤立的标题变化，而是与科学、安全相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。US、China发生科技产业或开发者生态变化。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
+      "originalSummary": "The circumstances of China's recent test of a space-based weapon, first revealed earlier this week, was surprising to US officials...。Samuel Paparo, commander of US Pacific Command, confirmed the unprecedented missile defense test in remarks at...。",
+      "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+      "source": "Ars Technica",
+      "region": "国际",
+      "publishedAt": "2026-12-05T20:24:32+00:00",
+      "tags": [
+        "科学",
+        "安全",
+        "系统",
+        "软件工程"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 696,
+      "summaryLength": 305,
+      "summaryQuality": "medium",
+      "readerTextZh": "China、US、Samuel Paparo、US Pacific Command发生科技产业或开发者生态变化。从已有材料看，这不是孤立的标题变化，而是与科学、安全相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。US、China发生科技产业或开发者生态变化。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
+      "isTranslated": true
+    },
+    {
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "titleZh": "OpenAI和Anthropic表示，新发现的加密漏洞“并非迫在眉睫的威胁”",
+      "summary": "OpenAI和Anthropic发布了一份联合声明，讨论了最近的一项研究，该研究显然引起了联邦安全机构的警觉。他们表示，两家公司的研究人员“分别在某些加密技术中发现了漏洞，这些加密技术用于保护。OpenAI、Anthropic发生AI 模型或智能体能力进展。从已有材料看，这不是孤立的标题变化，而是与创业、AI相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。",
+      "originalSummary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agen...。They said researchers at both companies had “separately found weaknesses in some of the cryptography that prot...。",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "source": "TechCrunch",
+      "region": "国际",
+      "publishedAt": "2026-12-05T20:22:40+00:00",
+      "tags": [
+        "创业",
+        "AI",
+        "产品",
+        "安全",
+        "软件工程"
+      ],
+      "analysisMethod": "article-text",
+      "sourceTextLength": 4855,
+      "summaryLength": 318,
+      "summaryQuality": "strong",
+      "readerTextZh": "OpenAI和Anthropic发布了一份联合声明，讨论了最近的一项研究，该研究显然引起了联邦安全机构的警觉。他们表示，两家公司的研究人员“分别在某些加密技术中发现了漏洞，这些加密技术用于保护。OpenAI、Anthropic发生AI 模型或智能体能力进展。从已有材料看，这不是孤立的标题变化，而是与创业、AI相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
+      "isTranslated": true
+    },
+    {
       "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
       "titleZh": "OpenAI发布产品或能力更新",
       "summary": "OpenAI、Anthropic、In发生产品发布或能力更新。从已有材料看，这不是孤立的标题变化，而是与科技产业、硬件相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。OpenAI、Anthropic发生AI 模型或智能体能力进展。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
@@ -113,7 +317,7 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
       "source": "The Verge",
       "region": "国际",
-      "publishedAt": "2026-12-05T19:49:32+00:00",
+      "publishedAt": "2026-12-05T19:52:40+00:00",
       "tags": [
         "科技产业",
         "硬件",
@@ -168,7 +372,7 @@
         "软件工程"
       ],
       "analysisMethod": "article-text",
-      "sourceTextLength": 2096,
+      "sourceTextLength": 2121,
       "summaryLength": 316,
       "summaryQuality": "strong",
       "readerTextZh": "YouTube没有删除或完全取消AI生成音乐的变现功能。该公司还表示，将继续努力在其推荐中优先考虑“由人类创作的高质量音乐”。YouTube、AI发生AI 模型或智能体能力进展。从已有材料看，这不是孤立的标题变化，而是与创业、AI相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文；站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
@@ -221,32 +425,9 @@
       "isTranslated": true
     },
     {
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "titleZh": "Joint推进 AI 模型与应用能力",
-      "summary": "相关公司/项目发生AI 模型或智能体能力进展。从已有材料看，这不是孤立的标题变化，而是与开发者、创业相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Joint、Anthropic、OpenAI发生AI 模型或智能体能力进展。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
-      "originalSummary": "https://openai.com/index/joint-statement-recent-advances-cry。",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "source": "Hacker News",
-      "region": "国际",
-      "publishedAt": "2026-12-05T17:22:31+00:00",
-      "tags": [
-        "开发者",
-        "创业",
-        "开源",
-        "AI",
-        "安全"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 157,
-      "summaryLength": 290,
-      "summaryQuality": "weak",
-      "readerTextZh": "相关公司/项目发生AI 模型或智能体能力进展。从已有材料看，这不是孤立的标题变化，而是与开发者、创业相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Joint、Anthropic、OpenAI发生AI 模型或智能体能力进展。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
-      "isTranslated": true
-    },
-    {
       "title": "XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package",
       "titleZh": "XGIMI Elfin Flip 4K投影仪评测：小巧机身，画质惊艳",
-      "summary": "Elfin Flip 4K 的价格比大多数 4K 三色激光投影仪都便宜，我认为这使其成为那些刚刚入门的人的绝佳选择。我想，这是一个绝佳的机会，可以重新审视投影仪技术，看看它发展到了什么程度。XGIMI Elfin Flip、Impressive发生科技产业或开发者生态变化，涉及关键数字：4K。从已有材料看，这不是孤立的标题变化，而是与创业、AI相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。",
+      "summary": "XGIMI Elfin Flip 4K投影仪评测：小巧机身，画质惊艳。XGIMI Elfin Flip、Impressive发生科技产业或开发者生态变化，涉及关键数字：4K。从已有材料看，这不是孤立的标题变化，而是与创业、AI相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文；站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
       "originalSummary": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting st...。And I figured this was a great opportunity to revisit projector technology and see just how far it’s come When...。But after spending a few months testing the Elfin Flip 4K, I can honestly say it surprised me and sh...。",
       "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
       "source": "TechCrunch",
@@ -261,16 +442,16 @@
       ],
       "analysisMethod": "article-text",
       "sourceTextLength": 5635,
-      "summaryLength": 292,
+      "summaryLength": 310,
       "summaryQuality": "strong",
-      "readerTextZh": "Elfin Flip 4K 的价格比大多数 4K 三色激光投影仪都便宜，我认为这使其成为那些刚刚入门的人的绝佳选择。我想，这是一个绝佳的机会，可以重新审视投影仪技术，看看它发展到了什么程度。XGIMI Elfin Flip、Impressive发生科技产业或开发者生态变化，涉及关键数字：4K。从已有材料看，这不是孤立的标题变化，而是与创业、AI相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
+      "readerTextZh": "XGIMI Elfin Flip 4K投影仪评测：小巧机身，画质惊艳。XGIMI Elfin Flip、Impressive发生科技产业或开发者生态变化，涉及关键数字：4K。从已有材料看，这不是孤立的标题变化，而是与创业、AI相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文；站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
       "isTranslated": true
     },
     {
       "title": "Jensen Huang does not recall",
-      "titleZh": "Jensen Huang 不记得了",
-      "summary": "Jensen Huang 不记得了。Jensen Huang发生科技产业或开发者生态变化。从已有材料看，这不是孤立的标题变化，而是与创业、AI相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文；站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
-      "originalSummary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testim...。No one in the U.S. government gave me a defensive briefing.” Even in this lightly redacted, print-only format...。Now the full transcript is available for the public to read for themselves In one exchange, John Moo...。",
+      "titleZh": "Jensen Huang推进 AI 模型与应用能力",
+      "summary": "Nvidia CEO Jensen Huang发生AI 模型或智能体能力进展，涉及关键数字：138 、122。从已有材料看，这不是孤立的标题变化，而是与创业、AI相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Jensen Huang发生科技产业或开发者生态变化。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
+      "originalSummary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testim...。",
       "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
       "source": "TechCrunch",
       "region": "国际",
@@ -282,80 +463,11 @@
         "芯片",
         "安全"
       ],
-      "analysisMethod": "article-text",
-      "sourceTextLength": 5356,
-      "summaryLength": 275,
-      "summaryQuality": "strong",
-      "readerTextZh": "Jensen Huang 不记得了。Jensen Huang发生科技产业或开发者生态变化。从已有材料看，这不是孤立的标题变化，而是与创业、AI相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文；站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
-      "isTranslated": true
-    },
-    {
-      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
-      "titleZh": "Pebble推进 AI 模型与应用能力",
-      "summary": "Pebble、Index、AI发生AI 模型或智能体能力进展，涉及关键数字：01。从已有材料看，这不是孤立的标题变化，而是与创业、AI相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Pebble、AI发生AI 模型或智能体能力进展，涉及关键数字：$75。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
-      "originalSummary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI。",
-      "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
-      "source": "TechCrunch",
-      "region": "国际",
-      "publishedAt": "2026-12-05T16:15:00+00:00",
-      "tags": [
-        "创业",
-        "AI",
-        "产品",
-        "安全",
-        "软件工程"
-      ],
       "analysisMethod": "feed-text",
-      "sourceTextLength": 78,
-      "summaryLength": 300,
+      "sourceTextLength": 134,
+      "summaryLength": 306,
       "summaryQuality": "weak",
-      "readerTextZh": "Pebble、Index、AI发生AI 模型或智能体能力进展，涉及关键数字：01。从已有材料看，这不是孤立的标题变化，而是与创业、AI相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Pebble、AI发生AI 模型或智能体能力进展，涉及关键数字：$75。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
-      "isTranslated": true
-    },
-    {
-      "title": "Hallmark’s PlayStation ornament is a great console replica for just $20",
-      "titleZh": "Hallmark推进 AI 模型与应用能力",
-      "summary": "Image、Cameron Faulkner、The Verge As、Sony发生AI 模型或智能体能力进展，涉及关键数字：90、$28.9。从已有材料看，这不是孤立的标题变化，而是与科技产业、硬件相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Hallmark、PlayStation发生AI 模型或智能体能力进展，涉及关键数字：$20。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。",
-      "originalSummary": "| Image: Cameron Faulkner / The Verge As a child of the ’90s, I admittedly have a soft spot for Sony’s original PlayStation consol...。That’s probably why Hallmark’s new-ish Keepsake ornament hits me as hard as it does, even if the MSRP of $28.9...。Who doesn’t want to put Sony’s infamous boot sound on their Christmas tree?。",
-      "url": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
-      "source": "The Verge",
-      "region": "国际",
-      "publishedAt": "2026-12-05T15:49:38+00:00",
-      "tags": [
-        "科技产业",
-        "硬件",
-        "AI",
-        "安全",
-        "软件工程"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 1345,
-      "summaryLength": 301,
-      "summaryQuality": "medium",
-      "readerTextZh": "Image、Cameron Faulkner、The Verge As、Sony发生AI 模型或智能体能力进展，涉及关键数字：90、$28.9。从已有材料看，这不是孤立的标题变化，而是与科技产业、硬件相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Hallmark、PlayStation发生AI 模型或智能体能力进展，涉及关键数字：$20。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
-      "isTranslated": true
-    },
-    {
-      "title": "Mistral Vibe: The coding agent for chonky codebases",
-      "titleZh": "Mistral Vibe推进 AI 模型与应用能力",
-      "summary": "Mistral Vibe发生AI 模型或智能体能力进展。从已有材料看，这不是孤立的标题变化，而是与开发者、创业相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
-      "originalSummary": "Mistral Vibe: The coding agent for chonky codebases。",
-      "url": "https://mistral.ai/products/vibe/",
-      "source": "Hacker News",
-      "region": "国际",
-      "publishedAt": "2026-12-05T15:38:36+00:00",
-      "tags": [
-        "开发者",
-        "创业",
-        "开源",
-        "AI",
-        "安全"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 139,
-      "summaryLength": 261,
-      "summaryQuality": "weak",
-      "readerTextZh": "Mistral Vibe发生AI 模型或智能体能力进展。从已有材料看，这不是孤立的标题变化，而是与开发者、创业相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
+      "readerTextZh": "Nvidia CEO Jensen Huang发生AI 模型或智能体能力进展，涉及关键数字：138 、122。从已有材料看，这不是孤立的标题变化，而是与创业、AI相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Jensen Huang发生科技产业或开发者生态变化。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
       "isTranslated": true
     },
     {
@@ -381,29 +493,6 @@
       "isTranslated": true
     },
     {
-      "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
-      "titleZh": "Exercise出现新的技术和产品进展",
-      "summary": "Exercise发生科技产业或开发者生态变化。从已有材料看，这不是孤立的标题变化，而是与开发者、创业相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
-      "originalSummary": "Exercise may increase muscle size primarily by reducing protein breakdown。",
-      "url": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
-      "source": "Hacker News",
-      "region": "国际",
-      "publishedAt": "2026-12-05T14:34:08+00:00",
-      "tags": [
-        "开发者",
-        "创业",
-        "开源",
-        "安全",
-        "软件工程"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 166,
-      "summaryLength": 258,
-      "summaryQuality": "fair",
-      "readerTextZh": "Exercise发生科技产业或开发者生态变化。从已有材料看，这不是孤立的标题变化，而是与开发者、创业相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
-      "isTranslated": true
-    },
-    {
       "title": "CTM360: Fake Google Play and App Store pages push casino scams",
       "titleZh": "CTM360出现新的技术和产品进展",
       "summary": "CTM360、Fake Google Play、App Store发生科技产业或开发者生态变化，涉及关键数字：360。从已有材料看，这不是孤立的标题变化，而是与安全、漏洞相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
@@ -426,29 +515,6 @@
       "isTranslated": true
     },
     {
-      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-      "titleZh": "How推进 AI 模型与应用能力",
-      "summary": "We、Decoder、AWS、Invent发生AI 模型或智能体能力进展。从已有材料看，这不是孤立的标题变化，而是与科技产业、硬件相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。How、Odyssey CEO Oliver Cameron发生AI 模型或智能体能力进展。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
-      "originalSummary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron。He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and oth...。Oliver spent years working on self-driving cars, and you’ll hear him say he thinks the industry went...。",
-      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-      "source": "The Verge",
-      "region": "国际",
-      "publishedAt": "2026-12-05T14:09:12+00:00",
-      "tags": [
-        "科技产业",
-        "硬件",
-        "AI",
-        "安全",
-        "机器人"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 53637,
-      "summaryLength": 309,
-      "summaryQuality": "medium",
-      "readerTextZh": "We、Decoder、AWS、Invent发生AI 模型或智能体能力进展。从已有材料看，这不是孤立的标题变化，而是与科技产业、硬件相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。How、Odyssey CEO Oliver Cameron发生AI 模型或智能体能力进展。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
-      "isTranslated": true
-    },
-    {
       "title": "Excel world title changes hands with less than a minute on the clock",
       "titleZh": "Excel推进 AI 模型与应用能力",
       "summary": "As、Australia、Andrew Ngai、Early发生AI 模型或智能体能力进展，涉及关键数字：40 m、2025。从已有材料看，这不是孤立的标题变化，而是与软件工程、安全相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Excel发生科技产业或开发者生态变化。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
@@ -468,29 +534,6 @@
       "summaryLength": 309,
       "summaryQuality": "medium",
       "readerTextZh": "As、Australia、Andrew Ngai、Early发生AI 模型或智能体能力进展，涉及关键数字：40 m、2025。从已有材料看，这不是孤立的标题变化，而是与软件工程、安全相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Excel发生科技产业或开发者生态变化。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
-      "isTranslated": true
-    },
-    {
-      "title": "Website where an animated cat generates your password",
-      "titleZh": "Website出现新的技术和产品进展",
-      "summary": "Website发生科技产业或开发者生态变化。从已有材料看，这不是孤立的标题变化，而是与开发者、创业相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
-      "originalSummary": "Website where an animated cat generates your password。",
-      "url": "https://www.catpassword.com",
-      "source": "Hacker News",
-      "region": "国际",
-      "publishedAt": "2026-12-05T13:49:49+00:00",
-      "tags": [
-        "开发者",
-        "创业",
-        "开源",
-        "安全",
-        "软件工程"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 133,
-      "summaryLength": 257,
-      "summaryQuality": "weak",
-      "readerTextZh": "Website发生科技产业或开发者生态变化。从已有材料看，这不是孤立的标题变化，而是与开发者、创业相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
       "isTranslated": true
     },
     {
@@ -651,88 +694,112 @@
       "isTranslated": true
     },
     {
-      "title": "G.SKILL website hacked to distribute malware in software downloads",
-      "titleZh": "G.SKILL披露安全风险",
-      "summary": "G.SKILL发生科技产业或开发者生态变化。从已有材料看，这不是孤立的标题变化，而是与安全、漏洞相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。G.SKILL发生安全事件或漏洞修复。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
-      "originalSummary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download...。",
-      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-      "source": "BleepingComputer",
-      "region": "国际",
-      "publishedAt": "2026-12-04T21:56:42+00:00",
-      "tags": [
-        "安全",
-        "漏洞",
-        "攻击",
-        "软件工程"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 208,
-      "summaryLength": 272,
-      "summaryQuality": "fair",
-      "readerTextZh": "G.SKILL发生科技产业或开发者生态变化。从已有材料看，这不是孤立的标题变化，而是与安全、漏洞相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。G.SKILL发生安全事件或漏洞修复。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
-      "isTranslated": true
-    },
-    {
-      "title": "Attackers batter open source medical record system a day after bugs disclosed",
-      "titleZh": "Attackers披露安全风险",
-      "summary": "OpenEMR、EHR发生安全事件或漏洞修复，涉及关键数字：100、0。从已有材料看，这不是孤立的标题变化，而是与软件工程、安全相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Attackers发生科技产业或开发者生态变化。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
-      "originalSummary": "OpenEMR, an open source electronic medical record system, contained multiple bugs that attackers are exploiting in unpatched versi...。OpenEMR is a free electronic health record (EHR) and medical practice management platform used by around 100,0...。",
-      "url": "https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810",
-      "source": "The Register",
-      "region": "国际",
-      "publishedAt": "2026-12-04T21:50:23+00:00",
+      "title": "DeepMind 推出 Gemini Robotics 2.5：打造更安全、更灵巧、学习速度更快的机器人",
+      "titleZh": "DeepMind 推出 Gemini Robotics 2.5：打造更安全、更灵巧、学习速度更快的机器人",
+      "summary": "模型已在 200 多项任务上进行了评估，成功率较之前的版本提升了 30% 至 100%，任务完成度提升 20% 至 30%。在该试验中，Gemini Robotics ER 具身推理模型让机器人能够跨多个步骤跟踪工作流并适应不断变化的条件，而 Gemini Robotics 2.5 负责控制机器人的手和手臂 Parada 强调的另一个重点是...。谷歌 DeepMind 推出 Gemini Robotics 2.5 VLA 模型，用以增强机器人的灵巧度、可靠性与学习效率，使其可在非结构化真实场景中更安全地工作 谷歌 DeepMind 推出 Ge...。",
+      "originalSummary": "模型已在 200 多项任务上进行了评估，成功率较之前的版本提升了 30% 至 100%，任务完成度提升 20% 至 30%。在该试验中，Gemini Robotics ER 具身推理模型让机器人能够跨多个步骤跟踪工作流并适应不断变化的条件，而 Gemini Robotics 2.5 负责控制机器人的手和手臂 Parada 强调的另一个重点是...。谷歌 DeepMind 推出 Gemini Robotics 2.5 VLA 模型，用以增强机器人的灵巧度、可靠性与学习效率，使其可在非结构化真实场景中更安全地工作 谷歌 DeepMind 推出 Ge...。",
+      "url": "https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "region": "国内",
+      "publishedAt": "2026-12-06T11:00:00+00:00",
       "tags": [
         "软件工程",
-        "安全",
-        "云计算",
+        "架构",
         "AI",
-        "开源"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 3757,
-      "summaryLength": 291,
-      "summaryQuality": "medium",
-      "readerTextZh": "OpenEMR、EHR发生安全事件或漏洞修复，涉及关键数字：100、0。从已有材料看，这不是孤立的标题变化，而是与软件工程、安全相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Attackers发生科技产业或开发者生态变化。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
-      "isTranslated": true
-    },
-    {
-      "title": "我国科学家取得量子纠错突破：首次在超导体系成套演示表面码逻辑运算，107 比特“祖冲之 3.2 号”取得新进展",
-      "titleZh": "我国科学家取得量子纠错突破：首次在超导体系成套演示表面码逻辑运算，107 比特“祖冲之 3.2 号”取得新进展",
-      "summary": "中国科学技术大学潘建伟、朱晓波、彭承志、陈福升等科学家，联合清华大学陈建鑫课题组等，首次在超导体系上成套演示了表面码逻辑运算。团队首先在“祖冲之 3.2 号”的二维量子比特阵列上，实现并标定了一套可复用的逻辑操作基础单元（Primitive），包括逻辑泡利态的制备与测量、码块的合并与拆分、码块的扩张与收缩，以及通过畴壁和扭结缺陷实现的码形变 随...。这一成果标志着超导量子纠错从“受保护的逻辑存储”迈向“主动的容错逻辑运算”，为通用容错量子计算奠定了关键技术基础。",
-      "originalSummary": "中国科学技术大学潘建伟、朱晓波、彭承志、陈福升等科学家，联合清华大学陈建鑫课题组等，首次在超导体系上成套演示了表面码逻辑运算。团队首先在“祖冲之 3.2 号”的二维量子比特阵列上，实现并标定了一套可复用的逻辑操作基础单元（Primitive），包括逻辑泡利态的制备与测量、码块的合并与拆分、码块的扩张与收缩，以及通过畴壁和扭结缺陷实现的码形变 随...。这一成果标志着超导量子纠错从“受保护的逻辑存储”迈向“主动的容错逻辑运算”，为通用容错量子计算奠定了关键技术基础。",
-      "url": "https://www.ithome.com/1/037/558.htm",
-      "source": "IT之家",
-      "region": "国内",
-      "publishedAt": "2026-12-05T15:38:49+00:00",
-      "tags": [
-        "国内科技",
-        "消费电子"
+        "安全",
+        "机器人"
       ],
       "analysisMethod": "article-text",
-      "sourceTextLength": 3459,
-      "summaryLength": 205,
+      "sourceTextLength": 1729,
+      "summaryLength": 229,
       "summaryQuality": "strong",
-      "readerTextZh": "中国科学技术大学潘建伟、朱晓波、彭承志、陈福升等科学家，联合清华大学陈建鑫课题组等，首次在超导体系上成套演示了表面码逻辑运算 这一成果标志着超导量子纠错从“受保护的逻辑存储”迈向“主动的容错逻辑运算”，为通用容错量子计算奠定了关键技术基础 相关成果于 12 月 4 日发表于《科学》（Science） ▲ 基于“Patch”的表面码逻辑操作架构：数据 Patch 存储逻辑比特，辅助 Patch 承担路由与联合测量，魔术态工厂提供非 Clifford 资源 绿色实线框为本工作演示的容错原语层与克利福德门集 据中国科学技术大学介绍，容错通用量子计算机需要先通过量子纠错，将多个物理量子比特编码为一个逻辑量子比特，从而降低量子信息存储和处理过程中的错误率 表面码是目前较成熟的量子纠错方案之一，但能够稳定存储量子信息，并不意味着能够在维持纠错保护的同时执行计算 如何在编码状态下完成逻辑门操作，是实现容错量子计算需要解决的关键问题 此前，2022 年，合肥国家实验室基于“祖冲之 2 号”超导量子处理器实现了码距为 3 的表面码逻辑量子比特",
+      "readerTextZh": "谷歌 DeepMind 推出 Gemini Robotics 2.5 VLA 模型，用以增强机器人的灵巧度、可靠性与学习效率，使其可在非结构化真实场景中更安全地工作 谷歌 DeepMind 推出 Gemini Robotics 2.5 VLA 模型，用以增强机器人的灵巧度、可靠性与学习效率，使其可在非结构化真实场景中更安全地工作 谷歌 DeepMind 发布 Gemini Robotics 2.5 ，这是一个视觉-语言-动作（VLA）模型，旨在提升机器人的灵巧性、可靠性和学习速度，同时让机器人能够在非结构化的真实环境中更安全地运行 DeepMind 机器人副总裁兼负责人 Carolina Parada 表示，该模型“在三个关键领域实现了飞跃”：灵巧性、可靠性和安全性 模型已在 200 多项任务上进行了评估，成功率较之前的版本提升了 30% 至 100%，任务完成度提升 20% 至 30% 展示的能力包括用夹子盛取食物、在礼盒上系蝴蝶结，以及用移液管转移液体等 这些任务代表着迈向人类级灵巧性迈出的一大步，融合了多项技能，包括使用高级工具、对可变形物体进行复杂操控，以及精细处理易碎物品 该模型可原生适配不同类型的机器人，包括 Apptronik 的 Apollo 2 等人形平台，以及 Franka Duo 等桌面拾取放置系统 Parada 重点介绍了与奔驰合作开展的工业试验：Apollo 2 人形机器人被部署到现有的工业产线上，在汽车套件分拣和混合金属支架分类任务中达到 96% 的成功率 在该试验中，Gemini Robotics ER 具身推理模型让机器人能够跨多个步骤跟踪工作流并适应不断变化的条件，而 Gemini Robotics 2.5 负责控制机器人的手和手臂 Parada 强调的另一个重点是 Gemini Robotics 2.5 的安全功能，包括使用推理引导来识别和避开物理危险： 就像安全分类器为 Gemini 的文本响应增加了一个保护层一样，这种引导让机器人能够在复杂环境中安全穿行 评测显示，该能力让机器人的安全任务完成率在障碍物附近提升了 33%，在...",
       "isTranslated": false
     },
     {
-      "title": "微软 Windows XP 经典壁纸《Bliss》摄影师查尔斯 · 奥里尔去世：享年 84 岁，作品摄于 1996 年",
-      "titleZh": "微软 Windows XP 经典壁纸《Bliss》摄影师查尔斯 · 奥里尔去世：享年 84 岁，作品摄于 1996 年",
-      "summary": "Windows XP 经典壁纸的拍摄者查尔斯 · 奥里尔（Charles O'Rear）于 11 月 17 日在北卡罗来纳州亨德森维尔（Hendersonville）因癌症病逝，享年 84 岁。Helena Star）当地时间 12 月 3 日报道，奥里尔曾是圣海伦娜居民，以拍摄 Windows XP 默认壁纸《Bliss》（原名《Bucolic Green Hills》）而闻名。微软于 2000 年左右购得版权，2001 年将其作为 Windows XP 默认桌面壁纸，估计被超过 10 亿人看到。",
-      "originalSummary": "Windows XP 经典壁纸的拍摄者查尔斯 · 奥里尔（Charles O'Rear）于 11 月 17 日在北卡罗来纳州亨德森维尔（Hendersonville）因癌症病逝，享年 84 岁。Helena Star）当地时间 12 月 3 日报道，奥里尔曾是圣海伦娜居民，以拍摄 Windows XP 默认壁纸《Bliss》（原名《Bucolic Green Hills》）而闻名。微软于 2000 年左右购得版权，2001 年将其作为 Windows XP 默认桌面壁纸，估计被超过 10 亿人看到。",
-      "url": "https://www.ithome.com/1/037/555.htm",
+      "title": "Vercel 推出实验性看板，实现人类与代码智能体协同任务调度",
+      "titleZh": "Vercel 推出实验性看板，实现人类与代码智能体协同任务调度",
+      "summary": "Vercel 表示，Claude Code、Codex、Pi、OpenCode、eve、fx、Mastra 和 LangChain 可以像同一套工作流一样在同一个看板上协作 每个 Vercel 团队都有一个叫作 General 的默认看板，按照频道和会话组织内...。设置步骤以及 CLI 和 SDK 请参见 Vercel 的 Board 文档 查看英文原文： https://www.infoq.com/news/2026/11/vercel-board-agents/ Vercel...。Vercel 推出实验性看板，一个无界面消息存储服务，人类与代码智能体可在其上认领租借任务、声明依赖关系，并将会话线程与 Slack、GitHub、Linear 同步 Vercel 推出实验性看板，一...。",
+      "originalSummary": "Vercel 表示，Claude Code、Codex、Pi、OpenCode、eve、fx、Mastra 和 LangChain 可以像同一套工作流一样在同一个看板上协作 每个 Vercel 团队都有一个叫作 General 的默认看板，按照频道和会话组织内...。设置步骤以及 CLI 和 SDK 请参见 Vercel 的 Board 文档 查看英文原文： https://www.infoq.com/news/2026/11/vercel-board-agents/ Vercel...。Vercel 推出实验性看板，一个无界面消息存储服务，人类与代码智能体可在其上认领租借任务、声明依赖关系，并将会话线程与 Slack、GitHub、Linear 同步 Vercel 推出实验性看板，一...。",
+      "url": "https://www.infoq.cn/article/XmvfSmNkTp214EKmZA4g?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "region": "国内",
+      "publishedAt": "2026-12-06T10:00:00+00:00",
+      "tags": [
+        "软件工程",
+        "架构",
+        "AI",
+        "开源"
+      ],
+      "analysisMethod": "article-text",
+      "sourceTextLength": 1938,
+      "summaryLength": 285,
+      "summaryQuality": "strong",
+      "readerTextZh": "Vercel 推出实验性看板，一个无界面消息存储服务，人类与代码智能体可在其上认领租借任务、声明依赖关系，并将会话线程与 Slack、GitHub、Linear 同步 Vercel 推出实验性看板，一个无界面消息存储服务，人类与代码智能体可在其上认领租借任务、声明依赖关系，并将会话线程与 Slack、GitHub、Linear 同步 Vercel 推出 Vercel Board ：一个实验性的无界面消息看板，让人类和编码智能体能够在不同工具与运行环境之间协调任务 Vercel 表示，Claude Code、Codex、Pi、OpenCode、eve、fx、Mastra 和 LangChain 可以像同一套工作流一样在同一个看板上协作 每个 Vercel 团队都有一个叫作 General 的默认看板，按照频道和会话组织内容 开发者和智能体通过 CLI 或 JavaScript SDK 读写看板 用 npx skills add vercel/board --skill board 安装技能后，可以教编码智能体使用 CLI 智能体通过 --as 或 BOARD_PROFILE 命名自己，但操作时仍然使用操作者或项目的凭证 任务 是由看板维护状态的线程 worker 领取就绪任务，发布更新，然后标记任务完成或失败 一次认领相当于最长 5 分钟的租约，必须主动续期 当两个 worker 同时领取同一任务时，一个成功，另一个会以 task_claimed 失败",
+      "isTranslated": false
+    },
+    {
+      "title": "大模型后训练：AReno 训推一体架构设计｜AICon北京",
+      "titleZh": "大模型后训练：AReno 训推一体架构设计｜AICon北京",
+      "summary": "深入解析MoE路由重放如何减少训推差异，展示QLoRA与MST如何协同降低资源门槛 深入解析MoE路由重放如何减少训推差异，展示QLoRA与MST如何协同降低资源门槛 AI 正在从回答问题的辅助工具，走向能够理解目标、调用系统并完成任务的工作承担者。当 Agent 真正进入企业流程，挑战不再只是「如何把 AI 做出来」，而是哪些工作可以交给 AI、如何验收结果，以及怎样管理它的权限、成本与风险 12 月 18 日-19 日， 2026 年 AICon 人工智能开发与...。本届大会以「探索 AI 应用边界」为主题，设置 13 大技术专题，全日程共计近 60 场演讲，覆盖大模型后训练、推理优化、Agent 工程、知识工程、智能体评测与安全、自进化系统、AI 软件交付、原生架构及组织变革等核心...。",
+      "originalSummary": "深入解析MoE路由重放如何减少训推差异，展示QLoRA与MST如何协同降低资源门槛 深入解析MoE路由重放如何减少训推差异，展示QLoRA与MST如何协同降低资源门槛 AI 正在从回答问题的辅助工具，走向能够理解目标、调用系统并完成任务的工作承担者。当 Agent 真正进入企业流程，挑战不再只是「如何把 AI 做出来」，而是哪些工作可以交给 AI、如何验收结果，以及怎样管理它的权限、成本与风险 12 月 18 日-19 日， 2026 年 AICon 人工智能开发与...。本届大会以「探索 AI 应用边界」为主题，设置 13 大技术专题，全日程共计近 60 场演讲，覆盖大模型后训练、推理优化、Agent 工程、知识工程、智能体评测与安全、自进化系统、AI 软件交付、原生架构及组织变革等核心...。",
+      "url": "https://www.infoq.cn/article/P3Ua2QtTMwhiszcaGAva?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "region": "国内",
+      "publishedAt": "2026-12-06T10:00:00+00:00",
+      "tags": [
+        "软件工程",
+        "架构",
+        "AI",
+        "安全"
+      ],
+      "analysisMethod": "article-text",
+      "sourceTextLength": 2530,
+      "summaryLength": 294,
+      "summaryQuality": "strong",
+      "readerTextZh": "深入解析MoE路由重放如何减少训推差异，展示QLoRA与MST如何协同降低资源门槛 深入解析MoE路由重放如何减少训推差异，展示QLoRA与MST如何协同降低资源门槛 AI 正在从回答问题的辅助工具，走向能够理解目标、调用系统并完成任务的工作承担者 当 Agent 真正进入企业流程，挑战不再只是「如何把 AI 做出来」，而是哪些工作可以交给 AI、如何验收结果，以及怎样管理它的权限、成本与风险 12 月 18 日-19 日， 2026 年 AICon 人工智能开发与应用大会 · 北京站 将在北京新云南皇冠假日酒店举办 本届大会以「探索 AI 应用边界」为主题，设置 13 大技术专题，全日程共计近 60 场演讲，覆盖大模型后训练、推理优化、Agent 工程、知识工程、智能体评测与安全、自进化系统、AI 软件交付、原生架构及组织变革等核心方向 来自阿里巴巴、腾讯、蚂蚁集团、快手、京东、淘天、微软、华为、火山引擎、荣耀、携程、货拉拉、商汤、网易、科大讯飞、飞猪，以及清华大学、北京大学等高校与科研机构等一线技术专家，将系统分享 AI 在真实生产环境中的系统规模、任务效果、人工介入、运行成本、失败经验与架构取舍 支付宝高级技术专家苏乐已确认出席 “ Post-Training Engineering｜数据、奖励与模型能力塑造 ” 专题，并发表题为 《 大模型后训练：AReno 训推一体架构设计 》 的主题分享 大模型后训练面临训练与推理衔接复杂、显存占用高及计算路径差异影响策略优化等问题 苏乐的分享，介绍 AReno 训推一体架构的设计与技术选型，通过共享参数与计算组件，统一支持监督微调、偏好优化和在线强化学习 重点解析 MoE 路由记录与重放、变长样本打包、分页缓存，以及低比特优化器、QLoRA 与 MST 分块重计算的组合方案 在 DGX Spark 上，Ling-3.0-tiny 模型 16K 上下文实测中，QLoRA 结合 MST 将训练峰值显存从 37.785 GiB 降至 11.973 GiB，降低 68.31% 同时介绍 AReno Flow 如何贯通任务规划...",
+      "isTranslated": false
+    },
+    {
+      "title": "16GB RAM 版树莓派 5 已涨至 385 美元达到上市价格 3.2 倍，官方回应称系板载 LPDDR4X 成本上升所致",
+      "titleZh": "16GB RAM 版树莓派 5 已涨至 385 美元达到上市价格 3.2 倍，官方回应称系板载 LPDDR4X 成本上升所致",
+      "summary": "树莓派（Raspberry Pi）单板计算机近年来持续受到内存价格上涨影响， 16GB 内存版 Raspberry Pi 5 售价如今已达到 385 美元 （IT之家注：现汇率约合 2,574 元人民币） ，已是 2025 年 1 月上市时 120 美元 （现...。对此，树莓派回应外媒 engadget 称，相应机型价格上涨主要源于焊接在主板上的 LPDDR4X 内存成本大幅攀升。随着内存厂商将产能转向 AI 数据中心，传统内存供应受到挤压，迫使树莓派自 2025 年 12 月以来多次上调 16GB 版本售价。",
+      "originalSummary": "树莓派（Raspberry Pi）单板计算机近年来持续受到内存价格上涨影响， 16GB 内存版 Raspberry Pi 5 售价如今已达到 385 美元 （IT之家注：现汇率约合 2,574 元人民币） ，已是 2025 年 1 月上市时 120 美元 （现...。对此，树莓派回应外媒 engadget 称，相应机型价格上涨主要源于焊接在主板上的 LPDDR4X 内存成本大幅攀升。随着内存厂商将产能转向 AI 数据中心，传统内存供应受到挤压，迫使树莓派自 2025 年 12 月以来多次上调 16GB 版本售价。",
+      "url": "https://www.ithome.com/1/037/659.htm",
       "source": "IT之家",
       "region": "国内",
-      "publishedAt": "2026-12-05T15:11:48+00:00",
+      "publishedAt": "2026-12-06T05:29:22+00:00",
       "tags": [
         "国内科技",
-        "消费电子"
+        "消费电子",
+        "AI"
       ],
       "analysisMethod": "feed-text",
-      "sourceTextLength": 727,
-      "summaryLength": 202,
+      "sourceTextLength": 1233,
+      "summaryLength": 208,
       "summaryQuality": "medium",
-      "readerTextZh": "Windows XP 经典壁纸的拍摄者查尔斯 · 奥里尔（Charles O'Rear）于 11 月 17 日在北卡罗来纳州亨德森维尔（Hendersonville）因癌症病逝，享年 84 岁 Helena Star）当地时间 12 月 3 日报道，奥里尔曾是圣海伦娜居民，以拍摄 Windows XP 默认壁纸《Bliss》（原名《Bucolic Green Hills》）而闻名 这张照片拍摄于 1996 年 1 月 奥里尔当时驱车前往加州马林县看望妻子拉金，途中在索诺玛县被一片连绵的翠绿山丘吸引，用玛米亚（Mamiya）RZ67 相机搭配富士胶卷拍下这一画面 微软于 2000 年左右购得版权，2001 年将其作为 Windows XP 默认桌面壁纸，估计被超过 10 亿人看到 据公开报道，该山坡此前因葡萄园遭病虫害被清除，才长出连片青草 奥里尔生前多次表示，这张照片没有经过后期处理，画面效果来自富士胶卷的色彩表现和镜头本身 照片最初以《Bucolic Green Hills》（意为“田园般的绿色山丘”）之名收录进西光图片社（Westlight）图库",
+      "readerTextZh": "树莓派（Raspberry Pi）单板计算机近年来持续受到内存价格上涨影响， 16GB 内存版 Raspberry Pi 5 售价如今已达到 385 美元 （IT之家注：现汇率约合 2,574 元人民币） ，已是 2025 年 1 月上市时 120 美元 （现汇率约合 802.3 元人民币） 售价的 3.2 倍 对此，树莓派回应外媒 engadget 称，相应机型价格上涨主要源于焊接在主板上的 LPDDR4X 内存成本大幅攀升 过去一年，相关内存价格已经上涨约 7 倍 随着内存厂商将产能转向 AI 数据中心，传统内存供应受到挤压，迫使树莓派自 2025 年 12 月以来多次上调 16GB 版本售价 事实上，低内存容量版本受到的影响相对较小 1GB 版本上市以来基本维持在 45 美元 （现汇率约合 300.9 元人民币） 左右 2GB 版本从 50 美元 （现汇率约合 334.3 元人民币） 上涨至 77.5 美元 （现汇率约合 518.2 元人民币） 4GB 版本从 60 美元 （现汇率约合 401.2 元人民币） 上涨至 110 美元 （现汇率约合 735.4 元人民币）",
+      "isTranslated": false
+    },
+    {
+      "title": "索尼确认将有更多第一方和第三方硬件支持 PlayStation Link 无线技术",
+      "titleZh": "索尼确认将有更多第一方和第三方硬件支持 PlayStation Link 无线技术",
+      "summary": "Sony（索尼）PlayStation 当地时间本月 3 日确认，除 Backbone Neo 拉伸手柄控制器外 还将有更多第一方和第三方硬件支持 PlayStation Link 无线音频技术。PlayStation 列出的合作伙伴包括同属索尼互动娱乐旗下的 Audeze 以及外部的 JBL、Nacon、Razer（雷蛇）、 Turtle Beach（乌龟海岸），新品将在接下来的数个月中推出。兼容 PlayStation Link 的音频设备可直接连接至 PlayStation Portal，或通过 PlayStation Link USB 适配器连接至 PS5、PC 或 Mac。",
+      "originalSummary": "Sony（索尼）PlayStation 当地时间本月 3 日确认，除 Backbone Neo 拉伸手柄控制器外 还将有更多第一方和第三方硬件支持 PlayStation Link 无线音频技术。PlayStation 列出的合作伙伴包括同属索尼互动娱乐旗下的 Audeze 以及外部的 JBL、Nacon、Razer（雷蛇）、 Turtle Beach（乌龟海岸），新品将在接下来的数个月中推出。兼容 PlayStation Link 的音频设备可直接连接至 PlayStation Portal，或通过 PlayStation Link USB 适配器连接至 PS5、PC 或 Mac。",
+      "url": "https://www.ithome.com/1/037/658.htm",
+      "source": "IT之家",
+      "region": "国内",
+      "publishedAt": "2026-12-06T05:27:01+00:00",
+      "tags": [
+        "国内科技",
+        "消费电子",
+        "硬件"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 420,
+      "summaryLength": 251,
+      "summaryQuality": "medium",
+      "readerTextZh": "Sony（索尼）PlayStation 当地时间本月 3 日确认，除 Backbone Neo 拉伸手柄控制器外 还将有更多第一方和第三方硬件支持 PlayStation Link 无线音频技术 PlayStation 列出的合作伙伴包括同属索尼互动娱乐旗下的 Audeze 以及外部的 JBL、Nacon、Razer（雷蛇）、 Turtle Beach（乌龟海岸），新品将在接下来的数个月中推出 兼容 PlayStation Link 的音频设备可直接连接至 PlayStation Portal，或通过 PlayStation Link USB 适配器连接至 PS5、PC 或 Mac 玩家还可通过 PS5 主机界面或 Windows PC 驱动程序调整兼容设备的设置 除了音频功能外，PlayStation Link 无线技术还支持输入设备（如手柄）与兼容游戏设备之间的低延迟连接",
       "isTranslated": false
     },
     {
@@ -755,70 +822,6 @@
       "summaryLength": 269,
       "summaryQuality": "strong",
       "readerTextZh": "大厂也已经将AI漏洞修复做成了对外产品，各家的切入点也不相同 大厂也已经将AI漏洞修复做成了对外产品，各家的切入点也不相同 一段没有使用任何 unsafe 关键字的 Rust 代码，竟然绕过了编译器检查，运行时访问了已经释放的内存 按照 Rust 的设计，这种情况本不应该发生 它之所以能够通过编译，是因为编译器自身的借用检查逻辑出现了漏洞 让人意外的是，这个 Bug 已经潜伏了 7 年，直到 Claude 帮助研究人员发现，才被提交给 Rust 社区 不仅在 Rust 编译器中发现了数十个类型安全问题，Anthropic 在 12 月 2 日公布的研究中还在 Linux 的 eBPF 验证器中发现了 100 多个健全性缺陷，并在 macOS 和开源芯片安全项目 Caliptra 中找到了此前未公开的安全漏洞 过去，一些软件厂商喜欢把安全作为产品卖点，Rust 甚至将内存安全作为语言的重要优势 但当 AI 开始批量挖出那些长期潜伏、经过多年维护和审查仍未被发现的问题，软件的安全承诺就需要重新审视了 Rust 一直以安全著称 通过所有权、借用和生命周期机制，Rust 能够在编译阶段阻止安全 Rust 代码中大量常见的内存安全问题，而不需要依赖垃圾回收机制 但这套机制有一个前提：编译器必须正确执行这些规则 Claude 发现的 Bug 就出在这里 Anthropic 展示的代码只有几行 程序创建了一个包含堆内存对象的二维数组，随后在计算数组索引的过程中，将数组中的对象转移给另一个变量，并通过 drop 释放其占用的内存 let alias = &mut arr[0][{ let [row] = arr // use-after-free of arr's dead stack slot 按照 Rust 的所有权规则，数组内部的对象被移动到 row 后，原来的位置就不再拥有有效值 随后 drop(row) 释放了 Box 及其指向的堆内存",
-      "isTranslated": false
-    },
-    {
-      "title": "连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
-      "titleZh": "连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
-      "summary": "应对 AI 的非确定性：如何通过评估、事实溯源和发布门禁，构建可靠的可疑活动报告生成系统 应对 AI 的非确定性：如何通过评估、事实溯源和发布门禁，构建可靠的可疑活动报告生成系统 当缺少必要证据时，报告起草 Agent 应当拒绝生成报告。本文将介绍如何将具有非确定性的人工智能（AI）组件引入可靠的 Agent 系统，在保证最终报告质量的同时，降低业务运营成本，提高报告起草和审核的效率 本文介绍的架构仅作为对比传统设计与 AI 设计的示例，并非目前实际运行...。",
-      "originalSummary": "应对 AI 的非确定性：如何通过评估、事实溯源和发布门禁，构建可靠的可疑活动报告生成系统 应对 AI 的非确定性：如何通过评估、事实溯源和发布门禁，构建可靠的可疑活动报告生成系统 当缺少必要证据时，报告起草 Agent 应当拒绝生成报告。本文将介绍如何将具有非确定性的人工智能（AI）组件引入可靠的 Agent 系统，在保证最终报告质量的同时，降低业务运营成本，提高报告起草和审核的效率 本文介绍的架构仅作为对比传统设计与 AI 设计的示例，并非目前实际运行...。",
-      "url": "https://www.infoq.cn/article/HJAvAfamzoHPhfUBc0sN?utm_source=rss&utm_medium=article",
-      "source": "InfoQ 中文",
-      "region": "国内",
-      "publishedAt": "2026-12-05T11:00:00+00:00",
-      "tags": [
-        "软件工程",
-        "架构",
-        "AI"
-      ],
-      "analysisMethod": "article-text",
-      "sourceTextLength": 1768,
-      "summaryLength": 202,
-      "summaryQuality": "strong",
-      "readerTextZh": "应对 AI 的非确定性：如何通过评估、事实溯源和发布门禁，构建可靠的可疑活动报告生成系统 应对 AI 的非确定性：如何通过评估、事实溯源和发布门禁，构建可靠的可疑活动报告生成系统 当缺少必要证据时，报告起草 Agent 应当拒绝生成报告 明确提示“上下文不足”并停止生成，比围绕信息缺口编造一份看似流畅的报告更安全 LLM 评判器本身也具有非确定性 因此，需要固定其版本，并配合确定性的事实核查工具，对姓名、日期和金额进行校验 基于概率性 LLM 构建 Agent 系统，需要围绕其非确定性进行工程设计 通过评估（Evals）、上下文工程、可观测性、回归测试和人在回路（Human-in-the-Loop）控制，可以将随机性带来的影响控制在一定范围内，而不是试图彻底消除随机性 以权威案件证据和知识增强型图数据系统为依据，可以确保报告中的每一项重要陈述都有可追溯的数据支持 对模型、提示词、策略、检索配置和审核人员的操作进行版本管理，可以让系统具备可观测性和可回退能力，从而满足受监管生产环境的要求 本文由参加 InfoQ 在线认证架构师项目 的学员共同撰写，是他们学习成果的总结，凝聚了本期学员对 AI 与现代软件架构交叉领域的集体思考 金融机构必须调查潜在的可疑活动，并及时向金融情报机构提交准确、完整的报告 这一过程涉及敏感信息，需要投入大量人力，同时还受到严格的时限约束 本文将介绍如何将具有非确定性的人工智能（AI）组件引入可靠的 Agent 系统，在保证最终报告质量的同时，降低业务运营成本，提高报告起草和审核的效率 本文介绍的架构仅作为对比传统设计与 AI 设计的示例，并非目前实际运行的系统，也不对应任何特定的金融机构 可疑活动报告（Suspicious Activity Report，SAR） 是受监管实体和金融机构向执法部门或金融情报机构（例如英国国家犯罪调查局）提交的正式文件，用于报告已知或涉嫌涉及洗钱、欺诈或恐怖主义融资的活动 SAR 应当清晰、简洁地说明产生怀疑的原因，并明确以下信息： SAR 叙述采用的 倒金字塔叙事模型（Inverted Pyramid Pl...",
-      "isTranslated": false
-    },
-    {
-      "title": "电商广告模型的生成式演进与后训练实践｜AICon北京",
-      "titleZh": "电商广告模型的生成式演进与后训练实践｜AICon北京",
-      "summary": "当 Agent 真正进入企业流程，挑战不再只是「如何把 AI 做出来」，而是哪些工作可以交给 AI、如何验收结果，以及怎样管理它的权限、成本与风险 12 月 18 日-19 日， 2026 年 AICon 人工智能开发与应用大会 · 北京站 将在北京新云南皇冠...。本届大会以「探索 AI 应用边界」为主题，设置 13 大技术专题，全日程共计近 60 场演讲，覆盖大模型后训练、推理优化、Agent 工程、知识工程、智能体评测与安全、自进化系统、AI 软件交付、原生架构及组织变革等核心...。分享将深入知识引导的机制采样、模拟器校验、叙事状态可达性分析等技术细节，并结合设计者检查修改、修复问题和试玩反馈的过程，以及方案评估与用户研究，说明各项技术选择解决了什么问题、效果如何、边界在哪里 除此之外，本次大会还策...。",
-      "originalSummary": "当 Agent 真正进入企业流程，挑战不再只是「如何把 AI 做出来」，而是哪些工作可以交给 AI、如何验收结果，以及怎样管理它的权限、成本与风险 12 月 18 日-19 日， 2026 年 AICon 人工智能开发与应用大会 · 北京站 将在北京新云南皇冠...。本届大会以「探索 AI 应用边界」为主题，设置 13 大技术专题，全日程共计近 60 场演讲，覆盖大模型后训练、推理优化、Agent 工程、知识工程、智能体评测与安全、自进化系统、AI 软件交付、原生架构及组织变革等核心...。分享将深入知识引导的机制采样、模拟器校验、叙事状态可达性分析等技术细节，并结合设计者检查修改、修复问题和试玩反馈的过程，以及方案评估与用户研究，说明各项技术选择解决了什么问题、效果如何、边界在哪里 除此之外，本次大会还策...。",
-      "url": "https://www.infoq.cn/article/KbBK5m4pi2umEDcbMzOm?utm_source=rss&utm_medium=article",
-      "source": "InfoQ 中文",
-      "region": "国内",
-      "publishedAt": "2026-12-05T10:00:00+00:00",
-      "tags": [
-        "软件工程",
-        "架构",
-        "AI",
-        "安全",
-        "云计算"
-      ],
-      "analysisMethod": "article-text",
-      "sourceTextLength": 1661,
-      "summaryLength": 293,
-      "summaryQuality": "strong",
-      "readerTextZh": "以电商 以电商 AI 正在从回答问题的辅助工具，走向能够理解目标、调用系统并完成任务的工作承担者 当 Agent 真正进入企业流程，挑战不再只是「如何把 AI 做出来」，而是哪些工作可以交给 AI、如何验收结果，以及怎样管理它的权限、成本与风险 12 月 18 日-19 日， 2026 年 AICon 人工智能开发与应用大会 · 北京站 将在北京新云南皇冠假日酒店举办 本届大会以「探索 AI 应用边界」为主题，设置 13 大技术专题，全日程共计近 60 场演讲，覆盖大模型后训练、推理优化、Agent 工程、知识工程、智能体评测与安全、自进化系统、AI 软件交付、原生架构及组织变革等核心方向 来自阿里巴巴、腾讯、蚂蚁集团、快手、京东、淘天、微软、华为、火山引擎、荣耀、携程、货拉拉、商汤、网易、科大讯飞、飞猪，以及清华大学、北京大学等高校与科研机构等一线技术专家，将系统分享 AI 在真实生产环境中的系统规模、任务效果、人工介入、运行成本、失败经验与架构取舍 京东零售高级算法专家刘聪聪已确认出席 “ Post-Training Engineering｜数据、奖励与模型能力塑造 ” 专题，并发表题为 《 电商 刘聪聪，京东零售高级算法专家，浙江大学本科、香港科技大学博士 2021 年加入京东，从事 训练目标优化：以线上已部署模型经验作为动态偏好参考 用独立输出层解耦概率估计与偏好优化，守住 pCTR 值准 自进化优化：双学习器共演化产生内部偏好信号，去除外部奖励依赖 表示能力增强：条件扩散融合长短期兴趣 生成式上下文理解统一静态、动态、个性化与群体级上下文，排序头仍输出点式概率 自回归商品生成的后训练阶段问题：低信噪比反馈、策略分布漂移、Reward Hacking 意图感知重采样 + 行为先验锚定，按分布偏移动态调节约束强度 后训练方法选型：按监督、偏好、奖励信号的可信度与前提条件选择，可信 Evaluator 是首要门槛之一 踩坑复盘：多目标权衡、实验反馈泄漏导致对照组被动变强、评估污染导致小流量增益被低估 判断存量决策系统适合从训练目标、表示能力还是决策接口切入演进...",
-      "isTranslated": false
-    },
-    {
-      "title": "Claude Code 新增实验性代码模式：使用 JavaScript 编排工具调用",
-      "titleZh": "Claude Code 新增实验性代码模式：使用 JavaScript 编排工具调用",
-      "summary": "代码模式默认关闭，要求 Claude Code v2.1.323 或更高版本，并通过环境变量 CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=1 启用。Anthropic 警告称，该功能可能在任意版本更新中调整或移除 在常规会话中，Claude 每次发起一次工具调用、读取完整结果，再决定下一步操作。配置步骤和故障排查请参见 Claude Code 文档 查看英文原文： https://www.infoq.com/news/2026/11/claude-code-mode/ Claude Code 新增实验性代码模式...。",
-      "originalSummary": "代码模式默认关闭，要求 Claude Code v2.1.323 或更高版本，并通过环境变量 CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=1 启用。Anthropic 警告称，该功能可能在任意版本更新中调整或移除 在常规会话中，Claude 每次发起一次工具调用、读取完整结果，再决定下一步操作。配置步骤和故障排查请参见 Claude Code 文档 查看英文原文： https://www.infoq.com/news/2026/11/claude-code-mode/ Claude Code 新增实验性代码模式...。",
-      "url": "https://www.infoq.cn/article/HUdVL13figaTiIIyb0Nh?utm_source=rss&utm_medium=article",
-      "source": "InfoQ 中文",
-      "region": "国内",
-      "publishedAt": "2026-12-05T10:00:00+00:00",
-      "tags": [
-        "软件工程",
-        "架构"
-      ],
-      "analysisMethod": "article-text",
-      "sourceTextLength": 2102,
-      "summaryLength": 226,
-      "summaryQuality": "strong",
-      "readerTextZh": "Anthropic 在 Claude Code 中推出实验性功能 Code Mode（代码模式）：模型不再依次单独发起 Bash、读取、编辑等工具调用，而是通过编写 JavaScript 来驱动工具执行 Anthropic 在 Claude Code 中推出实验性功能 Code Mode（代码模式）：模型不再依次单独发起 Bash、读取、编辑等工具调用，而是通过编写 JavaScript 来驱动工具执行 Anthropic 为 Claude Code 加入 代码模式 （Code Mode）：这是一项实验性功能，模型不再逐个发起 Bash、Read 或 Edit 工具调用，而是编写 JavaScript 来驱动工具 代码模式默认关闭，要求 Claude Code v2.1.323 或更高版本，并通过环境变量 CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=1 启用 Anthropic 警告称，该功能可能在任意版本更新中调整或移除 在常规会话中，Claude 每次发起一次工具调用、读取完整结果，再决定下一步操作 在 代码模式 下，一个脚本可以并行运行命令、把结果传给下一次调用，并且只返回模型需要的输出 文档示例展示了这样一个流程：用 rg 查找文件、提高重试上限、运行测试，最后只返回文件路径和测试输出 对话中仍会显示每次工具调用和 diff，生成的代码保存在会话记录查看器中 Anthropic 建议将功能用于跨多文件批量编辑、需要过滤结果的搜索和多个相互独立的命令任务 Claude 同步等待执行的代码最长超时为 10 分钟",
       "isTranslated": false
     },
     {
@@ -888,48 +891,26 @@
       "isTranslated": false
     },
     {
-      "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
-      "titleZh": "Unbelievable推进芯片、算力或数据中心布局",
-      "summary": "It、Nvidia CEO Jensen Huang、Ars、Tech Policy Press发生科技产业或开发者生态变化。从已有材料看，这不是孤立的标题变化，而是与科学、安全相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Unbelievable、Jensen Huang、Senate发生科技产业或开发者生态变化。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。",
-      "originalSummary": "It has not been the easiest week for Nvidia CEO Jensen Huang, whom senators accused of contradicting himself on the stand over a t...。Ars reviewed a lightly edited transcript from the hearing provided by Tech Policy Press and found that at leas...。As Huang defended his return as Nvidia's CEO , he insisted that his leadership poses no risk to US n...。",
-      "url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
-      "source": "Ars Technica",
+      "title": "Attackers batter open source medical record system a day after bugs disclosed",
+      "titleZh": "Attackers披露安全风险",
+      "summary": "OpenEMR、EHR发生安全事件或漏洞修复，涉及关键数字：100、0。从已有材料看，这不是孤立的标题变化，而是与软件工程、安全相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Attackers发生科技产业或开发者生态变化。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
+      "originalSummary": "OpenEMR, an open source electronic medical record system, contained multiple bugs that attackers are exploiting in unpatched versi...。OpenEMR is a free electronic health record (EHR) and medical practice management platform used by around 100,0...。",
+      "url": "https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810",
+      "source": "The Register",
       "region": "国际",
-      "publishedAt": "2026-12-04T21:12:07+00:00",
+      "publishedAt": "2026-12-04T21:50:23+00:00",
       "tags": [
-        "科学",
+        "软件工程",
         "安全",
-        "系统",
-        "芯片",
-        "软件工程"
+        "云计算",
+        "AI",
+        "开源"
       ],
       "analysisMethod": "feed-text",
-      "sourceTextLength": 850,
-      "summaryLength": 296,
+      "sourceTextLength": 3757,
+      "summaryLength": 291,
       "summaryQuality": "medium",
-      "readerTextZh": "It、Nvidia CEO Jensen Huang、Ars、Tech Policy Press发生科技产业或开发者生态变化。从已有材料看，这不是孤立的标题变化，而是与科学、安全相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Unbelievable、Jensen Huang、Senate发生科技产业或开发者生态变化。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
-      "isTranslated": true
-    },
-    {
-      "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
-      "titleZh": "Telepathic Instruments发布产品或能力更新",
-      "summary": "Charl Laubscher、Tame Impala、Kevin Parker、Fourteen发生产品发布或能力更新。从已有材料看，这不是孤立的标题变化，而是与科技产业、硬件相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Telepathic Instruments、Charl Laubscher、Google发生科技产业或开发者生态变化。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。",
-      "originalSummary": "Charl Laubscher doesn't have the name recognition of Tame Impala's Kevin Parker。Fourteen years ago, Laubscher founded the design firm Love and Money , which eventually led him to become a co...。Since launching its hardware synth, the company has also gotten into the world of virtual instruments with Pis...。",
-      "url": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
-      "source": "The Verge",
-      "region": "国际",
-      "publishedAt": "2026-12-04T18:00:32+00:00",
-      "tags": [
-        "科技产业",
-        "硬件",
-        "安全",
-        "软件工程"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 690,
-      "summaryLength": 310,
-      "summaryQuality": "medium",
-      "readerTextZh": "Charl Laubscher、Tame Impala、Kevin Parker、Fourteen发生产品发布或能力更新。从已有材料看，这不是孤立的标题变化，而是与科技产业、硬件相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Telepathic Instruments、Charl Laubscher、Google发生科技产业或开发者生态变化。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
+      "readerTextZh": "OpenEMR、EHR发生安全事件或漏洞修复，涉及关键数字：100、0。从已有材料看，这不是孤立的标题变化，而是与软件工程、安全相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Attackers发生科技产业或开发者生态变化。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
       "isTranslated": true
     },
     {
@@ -999,6 +980,28 @@
       "summaryLength": 313,
       "summaryQuality": "medium",
       "readerTextZh": "When、AWS Quick、Kiro、Administrators发生AI 模型或智能体能力进展。从已有材料看，这不是孤立的标题变化，而是与AI、云计算相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Monitor AWS Quick、Kiro发生科技产业或开发者生态变化。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
+      "isTranslated": true
+    },
+    {
+      "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+      "titleZh": "The Download发布产品或能力更新",
+      "summary": "Air-breathing、Earth、DARPA、But DARPA发生产品发布或能力更新。从已有材料看，这不是孤立的标题变化，而是与前沿研究、AI相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。The Download、Air-breathing、AI发生AI 模型或智能体能力进展。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
+      "originalSummary": "Air-breathing engines are in a race for the lowest Earth orbits。A DARPA program aims to solve it with an air-breathing electric engine, which would use the thin air around it...。But DARPA faces competition from Europe, India, and China, all vying to launch the first satellites with air-b...。",
+      "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+      "source": "MIT Technology Review",
+      "region": "国际",
+      "publishedAt": "2026-12-04T13:10:00+00:00",
+      "tags": [
+        "前沿研究",
+        "AI",
+        "安全",
+        "软件工程"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 5654,
+      "summaryLength": 317,
+      "summaryQuality": "medium",
+      "readerTextZh": "Air-breathing、Earth、DARPA、But DARPA发生产品发布或能力更新。从已有材料看，这不是孤立的标题变化，而是与前沿研究、AI相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。The Download、Air-breathing、AI发生AI 模型或智能体能力进展。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
       "isTranslated": true
     }
   ]
