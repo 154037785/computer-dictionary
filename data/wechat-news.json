@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T17:24:06.176604+00:00",
-  "nextUpdate": "2026-12-19T05:24:06.176604+00:00",
+  "updatedAt": "2026-12-19T03:49:42.995231+00:00",
+  "nextUpdate": "2026-12-19T15:49:42.995231+00:00",
   "sources": [
     {
       "name": "InfoQ 中文公众号候选源",
@@ -76,6 +76,28 @@
   "errors": [],
   "items": [
     {
+      "title": "移动端 AI 的成本与延迟预算：哪些在本地运行，哪些需要付费调用",
+      "titleZh": "移动端 AI 的成本与延迟预算：哪些在本地运行，哪些需要付费调用",
+      "summary": "预先设定单次交互成本和响应等待上限，团队才能自主选型架构 多年以来，每天打开你应用 40 次的用户就算是你最好的用户。大多数团队要晚好几个季度才意识到这件事——此时架构早已定型 造成这种感知滞后的原因很简单：上线之初，重度用户很少，模型服务商的响应速度通常很快，所以看不出问题 团队最先关注的两个数字——总支出和平均延迟——会在数月内保持...。假设该功能每次交互成本为 0.004 美元，每月活跃用户变现收入为每人 0.90 美元 混合后的数字看起来没问题：成本约 0.42 美元，收入 0.90 美元。",
+      "originalSummary": "预先设定单次交互成本和响应等待上限，团队才能自主选型架构 多年以来，每天打开你应用 40 次的用户就算是你最好的用户。大多数团队要晚好几个季度才意识到这件事——此时架构早已定型 造成这种感知滞后的原因很简单：上线之初，重度用户很少，模型服务商的响应速度通常很快，所以看不出问题 团队最先关注的两个数字——总支出和平均延迟——会在数月内保持...。假设该功能每次交互成本为 0.004 美元，每月活跃用户变现收入为每人 0.90 美元 混合后的数字看起来没问题：成本约 0.42 美元，收入 0.90 美元。",
+      "url": "https://www.infoq.cn/article/OIzG06fr92lwmOs2L2lR?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文深度",
+      "region": "中文技术深度",
+      "publishedAt": "2026-12-19T11:00:00+00:00",
+      "tags": [
+        "架构",
+        "软件工程",
+        "中文深度",
+        "AI"
+      ],
+      "analysisMethod": "article-text",
+      "sourceTextLength": 3259,
+      "summaryLength": 214,
+      "summaryQuality": "strong",
+      "readerTextZh": "过去移动端优先看重用户活跃度、轻视服务成本 但按量计费的 AI 推理 API 让成本成为大头，延迟也难以把控 预先设定单次交互成本和响应等待上限，团队才能自主选型架构 过去移动端优先看重用户活跃度、轻视服务成本 预先设定单次交互成本和响应等待上限，团队才能自主选型架构 多年以来，每天打开你应用 40 次的用户就算是你最好的用户 加入一个按使用量计费的 AI 功能后，他们可能会变成你成本最高的用户 大多数团队要晚好几个季度才意识到这件事——此时架构早已定型 造成这种感知滞后的原因很简单：上线之初，重度用户很少，模型服务商的响应速度通常很快，所以看不出问题 团队最先关注的两个数字——总支出和平均延迟——会在数月内保持正常，因为成本集中在很小的一群用户身上，而平均值会掩盖这个问题 还没有人去关注单用户成本，也没有人在乎当响应迟迟不到时客户端会做什么 本文的核心观点：单次交互成本上限与延迟上限属于架构约束，它们必须在接入代码编写之前就确定下来，而不是上线后再调优 过去十年，消费级应用的盈利模式一直是同一个逻辑：花钱获取用户，花一小笔近乎固定的成本为他们提供服务，剩下的都是利润 由于服务成本几乎不随使用量发生变化，整个留存打法——连续签到、推送通知、每日奖励——都建立在一个假设之上：用户参与度越高带来的价值就越高 但按量计费的大模型推理悄然打破了这个假设",
+      "isTranslated": false
+    },
+    {
       "title": "SLM 生成式高并发推理引擎：延迟约束下的有效吞吐优化",
       "titleZh": "SLM 生成式高并发推理引擎：延迟约束下的有效吞吐优化",
       "summary": "搜索和推荐场景中想要使用语言模型提高在线效果，往往面临着在线极低延迟的约束，现有通用大模型推理引擎并非在这一延迟约束下设计，因此本文从「具有确定 decode 次数上界的请求」这一工作负载出发，重新设计在线执行路径：以静态 DAG 组织完整业务请求，结合 AO...。搜推场景下业界逐渐使用 SLM（Small Language Model， 小参数量语言模型0.5~1B），用于意图理解，相关性判断，生成式推荐等任务，这些模型保留 Decoder-only Transformer 和...。",
@@ -83,7 +105,7 @@
       "url": "https://tech.meituan.com/2026/10/15/Small-Language-Model-in-meituan.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-18T17:23:24.097466+00:00",
+      "publishedAt": "2026-12-19T03:49:00.486560+00:00",
       "tags": [
         "后端",
         "工程",
@@ -105,7 +127,7 @@
       "url": "https://tech.meituan.com/2026/10/22/LOOP-AutoResearch.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-18T17:23:23.450026+00:00",
+      "publishedAt": "2026-12-19T03:48:59.808147+00:00",
       "tags": [
         "后端",
         "工程",
@@ -128,7 +150,7 @@
       "url": "https://tech.meituan.com/2026/10/29/AI-Coding-IN-Distributed-Storage-System.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-18T17:23:22.825539+00:00",
+      "publishedAt": "2026-12-19T03:48:59.160375+00:00",
       "tags": [
         "后端",
         "工程",
@@ -150,7 +172,7 @@
       "url": "https://tech.meituan.com/2026/11/02/Meituan-LongCat-2.5.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-18T17:23:22.197382+00:00",
+      "publishedAt": "2026-12-19T03:48:58.496336+00:00",
       "tags": [
         "后端",
         "工程",
@@ -173,7 +195,7 @@
       "url": "https://tech.meituan.com/2026/11/10/Meituan-LongCat-2.5-Open-Source.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-18T17:23:21.568757+00:00",
+      "publishedAt": "2026-12-19T03:48:57.831020+00:00",
       "tags": [
         "后端",
         "工程",
@@ -196,7 +218,7 @@
       "url": "https://tech.meituan.com/2026/11/17/Agent-Evaluation-White-Paper-02.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-18T17:23:20.939649+00:00",
+      "publishedAt": "2026-12-19T03:48:57.169169+00:00",
       "tags": [
         "后端",
         "工程",
@@ -218,7 +240,7 @@
       "url": "https://tech.meituan.com/2026/11/18/Papers-EMNLP-2026.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-18T17:23:20.288880+00:00",
+      "publishedAt": "2026-12-19T03:48:56.520023+00:00",
       "tags": [
         "后端",
         "工程",
@@ -239,7 +261,7 @@
       "url": "https://tech.meituan.com/2026/11/26/Agent-RSI-practice-in-meituan.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-18T17:23:19.662934+00:00",
+      "publishedAt": "2026-12-19T03:48:55.810864+00:00",
       "tags": [
         "后端",
         "工程",
@@ -251,6 +273,160 @@
       "summaryLength": 189,
       "summaryQuality": "weak",
       "readerTextZh": "递归自我改进（RSI）的难点不在“学”，而在“判”：错没错、错在谁、按哪一版规则算错 团队的闭环是：上线服务 → 巡检找错 → 归因定责 → 构造修复 → 在线自蒸馏（OPSD）→ 评估上线，周而复始 归因把工具和 SOP 的问题剔出去，只让模型学自己的错 修复按事发时的 SOP 构造，训练混合多个 SOP 版本，让模型照着输入里的规则办事 OPSD 的特权信息则是巡检的归因信息 五轮迭代后，31B 模型的 Bad Case 率下降到了线上强模型的一半以下，在线上满意度小幅超过线上强模型 本文对应的论文原文： CARE: Grounded Recursive Self-Improvement for Production Customer-Service Agents 更详细的方法介绍和实验结果见原文，期待与大家继续交流",
+      "isTranslated": false
+    },
+    {
+      "title": "从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践",
+      "titleZh": "从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践",
+      "summary": "美团 AIDE 将跨多个系统的数据研发工作组织为面向 Agent 的流程，把平台工具、开发规范与业务知识用于需求澄清、方案设计、开发、测试和上线。本文根据QCon 全球软件开发大会分享内容《从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践》整理而成。代码生成之后，AIDE 增加 Agent 自检，再调用平台能力进行测试和验证，此过程自检的问题检出率约为 20%。",
+      "originalSummary": "美团 AIDE 将跨多个系统的数据研发工作组织为面向 Agent 的流程，把平台工具、开发规范与业务知识用于需求澄清、方案设计、开发、测试和上线。本文根据QCon 全球软件开发大会分享内容《从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践》整理而成。代码生成之后，AIDE 增加 Agent 自检，再调用平台能力进行测试和验证，此过程自检的问题检出率约为 20%。",
+      "url": "https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html",
+      "source": "美团技术团队",
+      "region": "技术团队",
+      "publishedAt": "2026-12-19T03:48:55.132272+00:00",
+      "tags": [
+        "后端",
+        "工程",
+        "技术团队",
+        "AI"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 4998,
+      "summaryLength": 162,
+      "summaryQuality": "weak",
+      "readerTextZh": "美团 AIDE 将跨多个系统的数据研发工作组织为面向 Agent 的流程，把平台工具、开发规范与业务知识用于需求澄清、方案设计、开发、测试和上线 知识库中的语义层按业务域组织术语、指标口径、实体关系和资产映射，为 Agent 理解业务、选择资产提供依据 数据开发人员的经验经过确认后沉淀，日常反馈与评测用于更新知识和召回策略 任务执行中，业务判断和关键变更保留人工确认，权限、安全与运行状态由平台校验 本文根据QCon 全球软件开发大会分享内容《从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践》整理而成 一、背景与问题：从面向人的复杂 GUI 流程到面向 Agent 的 AI Native 流程 美团的数据研发经历了逐步从平台化建设，演进到AI智能 SQL 辅助阶段，再进入面向完整研发流程的数据垂域 Agent 探索的过程，目前正逐步全面进入Agent全流程阶段 2014 年至 2022 年，平台化研发阶段",
+      "isTranslated": false
+    },
+    {
+      "title": "让 Agent “看懂”业务数据：本体（Ontology）在搜索运营中的探索与实践",
+      "titleZh": "让 Agent “看懂”业务数据：本体（Ontology）在搜索运营中的探索与实践",
+      "summary": "本文分享美团在服务零售搜索运营 Agent 中引入本体（Ontology）的探索与实践：通过实体、关系与指标口径建模，让 Agent 理解业务数据，能够自主完成取数、异动诊断、归因分析等任务。2023 年 Palantir 推出 Artificial Intelligence Platform（人工智能平台） [1] 后，本体进一步成为连接大语言模型与企业业务系统的重要基础：它为 AI 提供明确的业务概念、对...。Agent 按「摘要速查 → 意图匹配 → 按需加载」三级查找，每次只加载 1–2 个文件，即可沿关系网络生成正确的跨表 SQL——覆盖 90% 以上的高频问题，无需猜测表间关联。",
+      "originalSummary": "本文分享美团在服务零售搜索运营 Agent 中引入本体（Ontology）的探索与实践：通过实体、关系与指标口径建模，让 Agent 理解业务数据，能够自主完成取数、异动诊断、归因分析等任务。2023 年 Palantir 推出 Artificial Intelligence Platform（人工智能平台） [1] 后，本体进一步成为连接大语言模型与企业业务系统的重要基础：它为 AI 提供明确的业务概念、对...。Agent 按「摘要速查 → 意图匹配 → 按需加载」三级查找，每次只加载 1–2 个文件，即可沿关系网络生成正确的跨表 SQL——覆盖 90% 以上的高频问题，无需猜测表间关联。",
+      "url": "https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html",
+      "source": "美团技术团队",
+      "region": "技术团队",
+      "publishedAt": "2026-12-19T03:48:54.492243+00:00",
+      "tags": [
+        "后端",
+        "工程",
+        "技术团队",
+        "AI"
+      ],
+      "analysisMethod": "article-text",
+      "sourceTextLength": 10616,
+      "summaryLength": 244,
+      "summaryQuality": "strong",
+      "readerTextZh": "本文分享美团在服务零售搜索运营 Agent 中引入本体（Ontology）的探索与实践：通过实体、关系与指标口径建模，让 Agent 理解业务数据，能够自主完成取数、异动诊断、归因分析等任务 同时搭建面向长程任务的分层评测体系，以评测驱动本体持续优化 搜索运营是通过「识别机会 → 制定策略 → 闭环落地」实现搜索流量增长与转化的系统性工作 在服务零售业务中，搜索是主要的流量来源，搜索运营横跨匹配优化、热点承接、供给牵引、体验优化四大运营场景，闭环动作是否精准，几乎完全取决于对搜索数据的理解和反应速度 过去，从盯盘取数、异动分析到配置干预、效果回收，每个环节都要找人提需：日百万级长尾词只能盯百级 Top 词，异动分析靠手写 SQL、响应时效以周计，干预动作横跨多个职能、耗时数天 并且，服务零售存在「行业多、需求分散、供给非标、搜索长尾词多、数据量大」的特点——日均搜索量极大、搜索结果数据及链路日志日新增 TB 级、单表存储上百字段 数据分散 ：数据资产分散在多个数据域，各表归属、命名规范各异，取数前先靠口口相传定位「哪张表、哪个字段、什么粒度」，查找成本远超分析本身 口径不统一 ：同一指标在美团/服务零售/行业口径间过滤条件、计算逻辑各异，同一时间切片产出不一致，大量时间耗在「对数」核验上",
+      "isTranslated": false
+    },
+    {
+      "title": "一台能从太阳表面连续缩放到本星系群的真实比例三维地图 - 大卫小东（Sheldon）",
+      "titleZh": "一台能从太阳表面连续缩放到本星系群的真实比例三维地图 - 大卫小东（Sheldon）",
+      "summary": "【摘要】这是一个真实比例的太阳系三维地图：每一个半径、轨道要素和距离都来自真实数据，一台机器上只有一套内核（Rust + egui/eframe 0.38 + 自研 wgpu 渲染管线），桌面端跑原生窗口，浏览器端跑 WebAssembly + WebGPU...。轨道倾角与升交点大多没有实测值，画面上取的是 示例性朝向 ，只保证半长轴、周期、半径这些量是真实的（半径缺测时由质量–半径关系估计） 深空探测器的日心位置是 2026 年时间段的估计值，不是实时遥测 行星表面、星系盘面都...。",
+      "originalSummary": "【摘要】这是一个真实比例的太阳系三维地图：每一个半径、轨道要素和距离都来自真实数据，一台机器上只有一套内核（Rust + egui/eframe 0.38 + 自研 wgpu 渲染管线），桌面端跑原生窗口，浏览器端跑 WebAssembly + WebGPU...。轨道倾角与升交点大多没有实测值，画面上取的是 示例性朝向 ，只保证半长轴、周期、半径这些量是真实的（半径缺测时由质量–半径关系估计） 深空探测器的日心位置是 2026 年时间段的估计值，不是实时遥测 行星表面、星系盘面都...。",
+      "url": "https://www.cnblogs.com/somefuture/p/24021212",
+      "source": "博客园技术文章",
+      "region": "中文技术深度",
+      "publishedAt": "2026-12-19T03:43:00+00:00",
+      "tags": [
+        "开发者",
+        "后端",
+        "中文深度",
+        "芯片"
+      ],
+      "analysisMethod": "article-text",
+      "sourceTextLength": 2543,
+      "summaryLength": 200,
+      "summaryQuality": "strong",
+      "readerTextZh": "【摘要】这是一个真实比例的太阳系三维地图：每一个半径、轨道要素和距离都来自真实数据，一台机器上只有一套内核（Rust + egui/eframe 0.38 + 自研 wgpu 渲染管线），桌面端跑原生窗口，浏览器端跑 WebAssembly + WebGPU，两端逻辑同源 当前版本：v0.5.1 在线地址 阅读全文 这是一个真实比例的太阳系三维地图：每一个半径、轨道要素和距离都来自真实数据，一台机器上只有一套内核（Rust + egui/eframe 0.38 + 自研 wgpu 渲染管线），桌面端跑原生窗口，浏览器端跑 WebAssembly + WebGPU，两端逻辑同源 当前版本：v0.5.1 在线地址 这是一个真实比例的太阳系三维地图：每一个半径、轨道要素和距离都来自真实数据，一台机器上只有一套内核（Rust + egui/eframe 0.38 + 自研 wgpu 渲染管线），桌面端跑原生窗口，浏览器端跑 WebAssembly + WebGPU，两端逻辑同源 当前版本：v0.5.1 在线地址 这是一个 真实比例 的太阳系三维地图：每一个半径、轨道要素和距离都来自真实数据，一台机器上只有一套内核（Rust + egui/eframe 0.38 + 自研 wgpu 渲染管线），桌面端跑原生窗口，浏览器端跑 WebAssembly + WebGPU，两端逻辑同源 在线地址： https://davelet.github.io/fake-star-system/ 仓库地址： https://github.com/davelet/fake-star-system 浏览器直接打开，无需安装、无需账号 需要 WebGPU 支持：Chrome / Edge 113+、Firefox 141+、Safari 26+ 不支持 WebGPU 时不会白屏：页面会给出版本建议和一份排查清单，告诉你卡在哪一步，而不是给你一片黑 到 Releases 下载对应平台的包： fake-star-system-windows-x86_64.exe 、 fake-star-system-l...",
+      "isTranslated": false
+    },
+    {
+      "title": "OpenSkills 总索引：97 个 AI 工程 skill 的分类、链接与阅读路线 - 杨元超",
+      "titleZh": "OpenSkills 总索引：97 个 AI 工程 skill 的分类、链接与阅读路线 - 杨元超",
+      "summary": "【摘要】从真实项目里沉淀、去敏改写后公开的 97 个 AI 工程 skill，分 10 类，MIT 许可。每个 skill 都是一份「何时用 → 怎么用 → 判据 → 常见坑」的 SKILL.md，可直接拷进支持 skills 目录的编码智能体。",
+      "originalSummary": "【摘要】从真实项目里沉淀、去敏改写后公开的 97 个 AI 工程 skill，分 10 类，MIT 许可。每个 skill 都是一份「何时用 → 怎么用 → 判据 → 常见坑」的 SKILL.md，可直接拷进支持 skills 目录的编码智能体。",
+      "url": "https://www.cnblogs.com/chaogex/p/24021126",
+      "source": "博客园技术文章",
+      "region": "中文技术深度",
+      "publishedAt": "2026-12-19T03:32:00+00:00",
+      "tags": [
+        "开发者",
+        "后端",
+        "中文深度",
+        "AI"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 139,
+      "summaryLength": 90,
+      "summaryQuality": "weak",
+      "readerTextZh": "【摘要】从真实项目里沉淀、去敏改写后公开的 97 个 AI 工程 skill，分 10 类，MIT 许可 每个 skill 都是一份「何时用 → 怎么用 → 判据 → 常见坑」的 SKILL.md，可直接拷进支持 skills 目录的编码智能体",
+      "isTranslated": false
+    },
+    {
+      "title": "误差、残差、偏差与方差：模型评估里最容易被混用的四个词 - wang_yb",
+      "titleZh": "误差、残差、偏差与方差：模型评估里最容易被混用的四个词 - wang_yb",
+      "summary": "【摘要】做模型评估，有四个词总一起出现：误差、残差、偏差、方差。它们都描述\"预测得准不准\"，却不在同一个层面。本文按一条线把四个词拆开：先分清误差和残差谁看得见，再讲偏差和方差各指什么，最后看偏差-方差权衡怎么落到欠拟合和过拟合上。",
+      "originalSummary": "【摘要】做模型评估，有四个词总一起出现：误差、残差、偏差、方差。它们都描述\"预测得准不准\"，却不在同一个层面。本文按一条线把四个词拆开：先分清误差和残差谁看得见，再讲偏差和方差各指什么，最后看偏差-方差权衡怎么落到欠拟合和过拟合上。",
+      "url": "https://www.cnblogs.com/wang_yb/p/24020662",
+      "source": "博客园技术文章",
+      "region": "中文技术深度",
+      "publishedAt": "2026-12-19T02:26:00+00:00",
+      "tags": [
+        "开发者",
+        "后端",
+        "中文深度",
+        "AI"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 159,
+      "summaryLength": 99,
+      "summaryQuality": "weak",
+      "readerTextZh": "【摘要】做模型评估，有四个词总一起出现：误差、残差、偏差、方差 它们都描述\"预测得准不准\"，却不在同一个层面 有人拿训练残差当最终误差，有人把偏差大当成方差大，结论就打架 本文按一条线把四个词拆开：先分清误差和残差谁看得见，再讲偏差和方差各指什么，最后看偏差-方差权衡怎么落到欠拟合和过拟合上",
+      "isTranslated": false
+    },
+    {
+      "title": "Agent 记忆为什么总“失忆”？CogniviumDB 开源项目解析：证据优先、双时态与统一提交序列 - doiito",
+      "titleZh": "Agent 记忆为什么总“失忆”？CogniviumDB 开源项目解析：证据优先、双时态与统一提交序列 - doiito",
+      "summary": "【摘要】Agent 记忆为什么总“失忆”？。CogniviumDB 开源项目解析：证据优先、双时态与统一提交序列 你有没有遇到过这种情况：一个 AI Agent 跑了三个月，你问它“上个月我们为什么选了 A 方案而不是 B”，它自信满满地给了一个答案，但你翻遍聊天...。",
+      "originalSummary": "【摘要】Agent 记忆为什么总“失忆”？。CogniviumDB 开源项目解析：证据优先、双时态与统一提交序列 你有没有遇到过这种情况：一个 AI Agent 跑了三个月，你问它“上个月我们为什么选了 A 方案而不是 B”，它自信满满地给了一个答案，但你翻遍聊天...。",
+      "url": "https://www.cnblogs.com/doiito/p/24020178",
+      "source": "博客园技术文章",
+      "region": "中文技术深度",
+      "publishedAt": "2026-12-19T01:46:00+00:00",
+      "tags": [
+        "开发者",
+        "后端",
+        "中文深度",
+        "AI",
+        "开源"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 159,
+      "summaryLength": 109,
+      "summaryQuality": "weak",
+      "readerTextZh": "【摘要】Agent 记忆为什么总“失忆”？ CogniviumDB 开源项目解析：证据优先、双时态与统一提交序列 你有没有遇到过这种情况：一个 AI Agent 跑了三个月，你问它“上个月我们为什么选了 A 方案而不是 B”，它自信满满地给了一个答案，但你翻遍聊天记录和文档，根本找不到这个结论是从哪来的",
+      "isTranslated": false
+    },
+    {
+      "title": "从零构建 MAUI 通用 H5 壳 (九) 给应用添加本地提醒 - AlexChow",
+      "titleZh": "从零构建 MAUI 通用 H5 壳 (九) 给应用添加本地提醒 - AlexChow",
+      "summary": "【摘要】第 9 篇：给应用添加本地提醒 上一章通过系统语音提供即时提示。交班前检查设备，或者提醒操作员处理任务，则可以从本机提醒开始。本章使用 Plugin.LocalNotification，实现由用户在原生页面添加、查看和取消的一次性提醒。",
+      "originalSummary": "【摘要】第 9 篇：给应用添加本地提醒 上一章通过系统语音提供即时提示。交班前检查设备，或者提醒操作员处理任务，则可以从本机提醒开始。本章使用 Plugin.LocalNotification，实现由用户在原生页面添加、查看和取消的一次性提醒。",
+      "url": "https://www.cnblogs.com/densen2014/p/23922057",
+      "source": "博客园技术文章",
+      "region": "中文技术深度",
+      "publishedAt": "2026-12-18T22:31:00+00:00",
+      "tags": [
+        "开发者",
+        "后端",
+        "中文深度"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 159,
+      "summaryLength": 107,
+      "summaryQuality": "weak",
+      "readerTextZh": "【摘要】第 9 篇：给应用添加本地提醒 上一章通过系统语音提供即时提示 交班前检查设备，或者提醒操作员处理任务，则可以从本机提醒开始 本章使用 Plugin.LocalNotification，实现由用户在原生页面添加、查看和取消的一次性提醒 本章支持多条一次性提醒，并在 Android/iOS 提供需用 阅读全文",
       "isTranslated": false
     },
     {
@@ -267,11 +443,11 @@
         "后端",
         "中文深度"
       ],
-      "analysisMethod": "article-text",
-      "sourceTextLength": 681,
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 158,
       "summaryLength": 123,
       "summaryQuality": "weak",
-      "readerTextZh": "【摘要】上篇博客中，我介绍了神经网络的仿生学结构、激活函数、梯度下降法、参数初始化等内容 这篇博客紧接着上篇，继续介绍一些让神经网络训练稳定、加速收敛、抑制过拟合的重要思想 目录 Softmax 与多分类交叉熵 批次思想与批归一化 BN 优化器思想：从动量到 AdamW 正则化思想 1 Softmax 阅读全文 上篇博客中，我介绍了神经网络的仿生学结构、激活函数、梯度下降法、参数初始化等内容 Softmax 上篇博客中，我介绍了神经网络的仿生学结构、激活函数、梯度下降法、参数初始化等内容 这篇博客紧接着上篇，继续介绍一些让神经网络 训练稳定、加速收敛、抑制过拟合 的重要思想 神经网络的激活函数一般情况下是逐元素作用的，但有一种情况比较特殊：神经网络执行多分类任务时，输出层会使用 Softmax 函数 它不再逐元素作用，而是将输出层的线性变换结果整体映射成一个概率分布 每一个元素对应一个类别的概率，这些概率分布在 (0,1) 区间，总和为 1",
+      "readerTextZh": "【摘要】上篇博客中，我介绍了神经网络的仿生学结构、激活函数、梯度下降法、参数初始化等内容 这篇博客紧接着上篇，继续介绍一些让神经网络训练稳定、加速收敛、抑制过拟合的重要思想 目录 Softmax 与多分类交叉熵 批次思想与批归一化 BN 优化器思想：从动量到 AdamW 正则化思想 1",
       "isTranslated": false
     },
     {
@@ -295,50 +471,6 @@
       "summaryLength": 136,
       "summaryQuality": "weak",
       "readerTextZh": "【摘要】20261218-PlatON LAT 代币增发事件：链级别的记账漏洞 背景 12月17日晚间至18日凌晨，PlatON 链的原生代币 LAT 遭到了增发攻击 攻击者利用链层面中的记账漏洞，增发 90 亿枚 LAT 代币，通过转入交易所与跨链桥进行资金转移 攻击者：lat1956jc777u7cq 阅读全文",
-      "isTranslated": false
-    },
-    {
-      "title": "用 GPT 6.3 Astra 和 Three.js 做一个 3D 太阳系，带孩子们逛一圈",
-      "titleZh": "用 GPT 6.3 Astra 和 Three.js 做一个 3D 太阳系，带孩子们逛一圈",
-      "summary": "打开 土星 ，上下拖动，看能不能把那圈宽宽的光环转成一条细线 这个项目最初是我在 Codex 里用 GPT 6.3 Astra 复刻 VOYD 的一次尝试。function launchPan ( progress ) { return 0.74 * Math . sin (progress * 2 * Math。后来先把中文换成小米 MiMo 的「茉莉」音色，接着用同一个模型 mimo-v2.5-tts 重录了英文的 19 站 第一站开头，中文念「从这颗蓝色星球出发」，到第 2.90 秒接上「我们将越过月球」。",
-      "originalSummary": "打开 土星 ，上下拖动，看能不能把那圈宽宽的光环转成一条细线 这个项目最初是我在 Codex 里用 GPT 6.3 Astra 复刻 VOYD 的一次尝试。function launchPan ( progress ) { return 0.74 * Math . sin (progress * 2 * Math。后来先把中文换成小米 MiMo 的「茉莉」音色，接着用同一个模型 mimo-v2.5-tts 重录了英文的 19 站 第一站开头，中文念「从这颗蓝色星球出发」，到第 2.90 秒接上「我们将越过月球」。",
-      "url": "https://juejin.cn/post/7720476973432733736",
-      "source": "掘金技术社区",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-18T15:36:20+00:00",
-      "tags": [
-        "前端",
-        "后端",
-        "开发者",
-        "AI"
-      ],
-      "analysisMethod": "article-text",
-      "sourceTextLength": 2359,
-      "summaryLength": 195,
-      "summaryQuality": "weak",
-      "readerTextZh": "我用 Three.js 做了一趟可以随时停下来的太阳系导览 试着把土星环转成一条细线，听听风声怎么追着加载光点跑，再到小行星带猜一猜，飞船得躲开多少块石头 试着把土星环转成一条细线，听听风声怎么追着加载光点跑，再到小行星带猜一猜，飞船得躲开多少块石头 准备把太阳系导览分享给孩子们时，我已经录好了中英文两段开场视频 整理链接时想到这个问题，我又改了主意 视频停在哪一帧，大家就只能看那个角度 我想把镜头交给孩子们，让他们自己转一转 你也可以试试 打开 土星 ，上下拖动，看能不能把那圈宽宽的光环转成一条细线 这个项目最初是我在 Codex 里用 GPT 6.3 Astra 复刻 VOYD 的一次尝试 用 Vite 搭起网页，拿 Three.js 画天体和轨道，再加上中文，第一版就能搜到行星，飞到它跟前 后来我给自己出了个更具体的题目",
-      "isTranslated": false
-    },
-    {
-      "title": "InfoQ 2026 中国技术力量年度榜单正式揭晓，八大方向 120 项成果上榜",
-      "titleZh": "InfoQ 2026 中国技术力量年度榜单正式揭晓，八大方向 120 项成果上榜",
-      "summary": "通过这份以年为单位的技术观察样本，我们希望记录中国技术力量的发展轨迹，让更多有价值的技术创新、产品和实践被行业看见 通过这份以年为单位的技术观察样本，我们希望记录中国技术力量的发展轨迹，让更多有价值的技术创新、产品和实践被行业看见 12 月 18 日，Info...。通过这份以年为单位的技术观察样本，我们希望记录中国技术力量的发展轨迹，让更多有价值的技术创新、产品和实践被行业看见 2026 年，AI 产业正在进入一个新的发展阶段。过去六年间，随着技术与产业环境的变化，我们也在不断调整榜单的关注方向、征集范围与评选标准。",
-      "originalSummary": "通过这份以年为单位的技术观察样本，我们希望记录中国技术力量的发展轨迹，让更多有价值的技术创新、产品和实践被行业看见 通过这份以年为单位的技术观察样本，我们希望记录中国技术力量的发展轨迹，让更多有价值的技术创新、产品和实践被行业看见 12 月 18 日，Info...。通过这份以年为单位的技术观察样本，我们希望记录中国技术力量的发展轨迹，让更多有价值的技术创新、产品和实践被行业看见 2026 年，AI 产业正在进入一个新的发展阶段。过去六年间，随着技术与产业环境的变化，我们也在不断调整榜单的关注方向、征集范围与评选标准。",
-      "url": "https://www.infoq.cn/article/BBjKBqGSCQms4GKH83Hp?utm_source=rss&utm_medium=article",
-      "source": "InfoQ 中文深度",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-18T15:22:28+00:00",
-      "tags": [
-        "架构",
-        "软件工程",
-        "中文深度",
-        "AI"
-      ],
-      "analysisMethod": "article-text",
-      "sourceTextLength": 1970,
-      "summaryLength": 234,
-      "summaryQuality": "strong",
-      "readerTextZh": "通过这份以年为单位的技术观察样本，我们希望记录中国技术力量的发展轨迹，让更多有价值的技术创新、产品和实践被行业看见 通过这份以年为单位的技术观察样本，我们希望记录中国技术力量的发展轨迹，让更多有价值的技术创新、产品和实践被行业看见 12 月 18 日，InfoQ 2026 中国技术力量年度榜单评选结果在 AICon 全球人工智能开发与应用大会北京站正式揭晓 历经一个多月的项目征集与评审，最终共有 120 项技术与产品成果入选今年的八大年度榜单 这是 InfoQ 连续第六年开展中国技术力量年度榜单评选 过去六年间，随着技术与产业环境的变化，我们也在不断调整榜单的关注方向、征集范围与评选标准 通过这份以年为单位的技术观察样本，我们希望记录中国技术力量的发展轨迹，让更多有价值的技术创新、产品和实践被行业看见 2026 年，AI 产业正在进入一个新的发展阶段 模型能力仍在持续提升，但行业已经越来越关注如何将这些能力转化为稳定的产品、可持续的服务，以及实际的业务收益 这种变化发生在技术栈的各个环节 从异构算力、推理加速、数据与基础软件，到模型服务、智能体开发平台，再到企业内部的业务流程与软件系统改造，新的技术需求正在推动整个产业链的演进 与此同时，具身智能正在探索更广泛的真实物理任务，中国技术产品与开源项目也在不断拓展全球市场和开发者生态 今年，我们将 AI 生产力产品与 AI-Native 改造实践作为两个独立的评选方向，分别关注面向用户的生产力工具，以及 AI 对企业业务流程、软件系统和组织生产方式带来的实际改变 同时，进一步明确了计算技术、模型服务、数据与基础软件等底层技术方向的评选范围，并将全球化突破纳入年度评选 我们希望通过这样的设置，更完整地呈现技术创新与产业应用之间的联系，也让处于不同技术领域、不同发展阶段的产品与项目，都有机会展示其本年度取得的成果 值得一提的是，今年的榜单并不局限于新发布的产品与项目 对于已经历多年发展的成熟产品，我们同样关注其在 2026 年取得的技术突破、新增能力、应用进展与持续改进",
       "isTranslated": false
     },
     {
@@ -474,50 +606,6 @@
       "isTranslated": false
     },
     {
-      "title": "防火墙旁挂部署基于策略路由实现流量引流 - Johny_Zhao",
-      "titleZh": "防火墙旁挂部署基于策略路由实现流量引流 - Johny_Zhao",
-      "summary": "【摘要】防火墙三层旁挂配合 PBR 引流，改造量小，但“路径一致性”是成败关键——去程靠 PBR 牵引，回程靠防火墙的静态路由送回核心，任何一侧缺失或下一跳不可达，都会立刻形成环路或黑洞。下面给出的三阶段框架展开，配置以 H3C V7 风格为主，关键思路对其他厂商同样适用。拓扑与地址规划（参考） [ In 阅读全文。",
-      "originalSummary": "【摘要】防火墙三层旁挂配合 PBR 引流，改造量小，但“路径一致性”是成败关键——去程靠 PBR 牵引，回程靠防火墙的静态路由送回核心，任何一侧缺失或下一跳不可达，都会立刻形成环路或黑洞。下面给出的三阶段框架展开，配置以 H3C V7 风格为主，关键思路对其他厂商同样适用。拓扑与地址规划（参考） [ In 阅读全文。",
-      "url": "https://www.cnblogs.com/Johny-zhao/p/24015103",
-      "source": "博客园技术文章",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-18T09:03:00+00:00",
-      "tags": [
-        "开发者",
-        "后端",
-        "中文深度"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 159,
-      "summaryLength": 130,
-      "summaryQuality": "weak",
-      "readerTextZh": "【摘要】防火墙三层旁挂配合 PBR 引流，改造量小，但“路径一致性”是成败关键——去程靠 PBR 牵引，回程靠防火墙的静态路由送回核心，任何一侧缺失或下一跳不可达，都会立刻形成环路或黑洞 下面给出的三阶段框架展开，配置以 H3C V7 风格为主，关键思路对其他厂商同样适用 拓扑与地址规划（参考） [ In 阅读全文",
-      "isTranslated": false
-    },
-    {
-      "title": "老旧办公电脑安装Linux系统（2）——实战体验 - zwj365589",
-      "titleZh": "老旧办公电脑安装Linux系统（2）——实战体验 - zwj365589",
-      "summary": "【摘要】老旧电脑概况：配置大体是6-8代的i3、i5，4G内存，1T机械硬盘。使用以办公软件（WPS)为主，传输文件通信以微信为主。迁移原因：Windows系统广告泛滥，严重影响性能，寻求Linux解决方案。",
-      "originalSummary": "【摘要】老旧电脑概况：配置大体是6-8代的i3、i5，4G内存，1T机械硬盘。使用以办公软件（WPS)为主，传输文件通信以微信为主。迁移原因：Windows系统广告泛滥，严重影响性能，寻求Linux解决方案。",
-      "url": "https://www.cnblogs.com/zwj365589/p/23977588",
-      "source": "博客园技术文章",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-18T09:00:00+00:00",
-      "tags": [
-        "开发者",
-        "后端",
-        "中文深度",
-        "开源",
-        "硬件"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 159,
-      "summaryLength": 88,
-      "summaryQuality": "weak",
-      "readerTextZh": "【摘要】老旧电脑概况：配置大体是6-8代的i3、i5，4G内存，1T机械硬盘 使用以办公软件（WPS)为主，传输文件通信以微信为主 迁移原因：Windows系统广告泛滥，严重影响性能，寻求Linux解决方案 目标：“开箱即用”，经过简单配置即可投入使用",
-      "isTranslated": false
-    },
-    {
       "title": "【AI 智能运维平台】本周更新：AI 智能体支持通过自然语言管理监控策略",
       "titleZh": "【AI 智能运维平台】本周更新：AI 智能体支持通过自然语言管理监控策略",
       "summary": "Blueking Lite 是一个 AI First 的轻量版运维产品，具有部署资源要求低、使用成本低、渐进式体验等特点，为运维管理员提供日常运维中的必备工具。:hammer_and_wrench: 系统管理 • 企业微信等外部同步用户支持追加本地组织，后续同步时保留手动分配的组织 • 登录过期机制调整为空闲超时，避免持续操作期间因达到配置时。",
@@ -558,28 +646,6 @@
       "summaryLength": 126,
       "summaryQuality": "weak",
       "readerTextZh": "DeepSeek 已正式上线语音助手功能，支持陪聊、回答问题、查信息、帮写、帮分析，并提供四种音色，全部用海洋意象命名：贝壳、白浪、海星、暗潮 官方给的描述分别是百变活泼、明朗坚定、俏皮甜美、低沉浑厚——跟它那头鲸鱼标识是对得上的 2026 年 9 月 12 日就已经开了灰度测试，当时拿到资格的用户能",
-      "isTranslated": false
-    },
-    {
-      "title": "K8S 自定义控制器启动报错too old resource version - 月影缤纷",
-      "titleZh": "K8S 自定义控制器启动报错too old resource version - 月影缤纷",
-      "summary": "【摘要】I1217 20:38:49.223477 34 leaderelection.go:258] successfully acquired lease xxx/fed-metric I1217 20:38:49.223644 34 push_runna...。",
-      "originalSummary": "【摘要】I1217 20:38:49.223477 34 leaderelection.go:258] successfully acquired lease xxx/fed-metric I1217 20:38:49.223644 34 push_runna...。",
-      "url": "https://www.cnblogs.com/yennie/p/24013482",
-      "source": "博客园技术文章",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-18T08:27:00+00:00",
-      "tags": [
-        "开发者",
-        "后端",
-        "中文深度",
-        "云计算"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 159,
-      "summaryLength": 105,
-      "summaryQuality": "weak",
-      "readerTextZh": "【摘要】I1217 20:38:49.223477 34 leaderelection.go:258] successfully acquired lease xxx/fed-metric I1217 20:38:49.223644 34 push_runnable.go:27] starting Push 阅读全文",
       "isTranslated": false
     },
     {
@@ -691,6 +757,51 @@
       "summaryLength": 102,
       "summaryQuality": "weak",
       "readerTextZh": "12 月 17 日，苹果更新了《更改 Apple 账户国家或地区》的支持页面内容 里面关于中国大陆的两条新规则让“换区”这件事的性质变了 第一条从改动当天起生效：要把 Apple 账户改到中国大陆，账户必须关联一个 +86 电话号码，验证码会发到那个号码 改完之后，必须等 90 天才能再次更改所在地区",
+      "isTranslated": false
+    },
+    {
+      "title": "Mojo 编程语言 v1.3.0 发布，主打 GPU 编程、高性能计算和 AI 推理",
+      "titleZh": "Mojo 编程语言 v1.3.0 发布，主打 GPU 编程、高性能计算和 AI 推理",
+      "summary": "今年 8 月，Mojo 正式发布 1.0 稳定版。这门曾被宣传为\"Python 的超集，C 的速度\"的编程语言，在 AI 时代明确了自己的定位： GPU 编程、高性能计算和 AI 推理 —— 这些 Python 靠 C 扩展才能触及的领域。近日，Mojo 编程语言发布了 v1.3.0 更新，该版本里包含两项重要改动，放在一起看能看出这个语言的处境。",
+      "originalSummary": "今年 8 月，Mojo 正式发布 1.0 稳定版。这门曾被宣传为\"Python 的超集，C 的速度\"的编程语言，在 AI 时代明确了自己的定位： GPU 编程、高性能计算和 AI 推理 —— 这些 Python 靠 C 扩展才能触及的领域。近日，Mojo 编程语言发布了 v1.3.0 更新，该版本里包含两项重要改动，放在一起看能看出这个语言的处境。",
+      "url": "https://www.oschina.net/news/504388/mojolang-1-3-0",
+      "source": "开源中国资讯",
+      "region": "中文技术深度",
+      "publishedAt": "2026-12-18T06:54:42+00:00",
+      "tags": [
+        "开源",
+        "开发者",
+        "中文深度",
+        "AI",
+        "芯片"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 184,
+      "summaryLength": 135,
+      "summaryQuality": "weak",
+      "readerTextZh": "今年 8 月，Mojo 正式发布 1.0 稳定版 这门曾被宣传为\"Python 的超集，C 的速度\"的编程语言，在 AI 时代明确了自己的定位： GPU 编程、高性能计算和 AI 推理 —— 这些 Python 靠 C 扩展才能触及的领域 近日，Mojo 编程语言发布了 v1.3.0 更新，该版本里包含两项重要改动，放在一起看能看出这个语言的处境",
+      "isTranslated": false
+    },
+    {
+      "title": "Go 1.28 构建速度将提升 20%",
+      "titleZh": "Go 1.28 构建速度将提升 20%",
+      "summary": "Go 1.28 近日公开了发布说明，里面出现了一句在以往版本中不会出现的话：make Go faster, leaner, safer, and easier to use for humans and agents alike。最后那个词是 agents，一个语言编译器团队在发布公告里把 agent 列为用户之一，谷歌对 AI 可真是其心灼灼啊。言归正传，先说最实际的：根据发布说明 Go 1.28 构。",
+      "originalSummary": "Go 1.28 近日公开了发布说明，里面出现了一句在以往版本中不会出现的话：make Go faster, leaner, safer, and easier to use for humans and agents alike。最后那个词是 agents，一个语言编译器团队在发布公告里把 agent 列为用户之一，谷歌对 AI 可真是其心灼灼啊。言归正传，先说最实际的：根据发布说明 Go 1.28 构。",
+      "url": "https://www.oschina.net/news/504386/golang-1-28-release-notes",
+      "source": "开源中国资讯",
+      "region": "中文技术深度",
+      "publishedAt": "2026-12-18T04:10:54+00:00",
+      "tags": [
+        "开源",
+        "开发者",
+        "中文深度",
+        "AI"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 208,
+      "summaryLength": 167,
+      "summaryQuality": "weak",
+      "readerTextZh": "Go 1.28 近日公开了发布说明，里面出现了一句在以往版本中不会出现的话：make Go faster, leaner, safer, and easier to use for humans and agents alike 最后那个词是 agents，一个语言编译器团队在发布公告里把 agent 列为用户之一，谷歌对 AI 可真是其心灼灼啊 言归正传，先说最实际的：根据发布说明 Go 1.28 构",
       "isTranslated": false
     },
     {
