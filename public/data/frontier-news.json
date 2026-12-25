@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T04:34:55.688117+00:00",
-  "nextUpdate": "2026-12-25T16:34:55.688117+00:00",
+  "updatedAt": "2026-12-25T18:18:34.159624+00:00",
+  "nextUpdate": "2026-12-26T06:18:34.159624+00:00",
   "sources": [
     {
       "name": "IT之家",
@@ -106,8 +106,303 @@
   "errors": [],
   "items": [
     {
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "titleZh": "Hackers Exploit Coinbase Deposit披露安全风险",
+      "summary": "Attackers、Coinbase、It发生安全事件或漏洞修复。从已有材料看，这不是孤立的标题变化，而是与安全、漏洞相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Hackers Exploit Coinbase Deposit、Processing Bug、Steal Corporate Funds发生科技产业或开发者生态变化。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。",
+      "originalSummary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company sai...。It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no acc...。",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "source": "The Hacker News",
+      "region": "国际",
+      "publishedAt": "2026-12-25T17:19:21+00:00",
+      "tags": [
+        "安全",
+        "漏洞",
+        "攻击",
+        "AI",
+        "软件工程"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 395,
+      "summaryLength": 304,
+      "summaryQuality": "medium",
+      "readerTextZh": "Attackers、Coinbase、It发生安全事件或漏洞修复。从已有材料看，这不是孤立的标题变化，而是与安全、漏洞相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Hackers Exploit Coinbase Deposit、Processing Bug、Steal Corporate Funds发生科技产业或开发者生态变化。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
+      "isTranslated": true
+    },
+    {
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "titleZh": "Adminer Fixes Critical Pre-Auth披露安全风险",
+      "summary": "Adminer、Its、Docke、PostgreSQL发生安全事件或漏洞修复，涉及关键数字：6.3、4 、9.8。从已有材料看，这不是孤立的标题变化，而是与安全、漏洞相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Adminer Fixes Critical Pre-Auth、RCE Flaw、But Official Docker Image、Still Ships Vulnerable Version发生科技产业或开发者生态变化。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。",
+      "originalSummary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web serve...。Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docke...。The attack goes through the database management tool's PostgreSQL connection code。",
+      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "source": "The Hacker News",
+      "region": "国际",
+      "publishedAt": "2026-12-25T15:53:47+00:00",
+      "tags": [
+        "安全",
+        "漏洞",
+        "攻击",
+        "AI",
+        "软件工程"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 396,
+      "summaryLength": 306,
+      "summaryQuality": "medium",
+      "readerTextZh": "Adminer、Its、Docke、PostgreSQL发生安全事件或漏洞修复，涉及关键数字：6.3、4 、9.8。从已有材料看，这不是孤立的标题变化，而是与安全、漏洞相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Adminer Fixes Critical Pre-Auth、RCE Flaw、But Official Docker Image、Still Ships Vulnerable Version发生科技产业或开发者生态变化。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
+      "isTranslated": true
+    },
+    {
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "titleZh": "Ask HN推进 AI 模型与应用能力",
+      "summary": "Just、Anthropic、Section、If发生AI 模型或智能体能力进展，涉及关键数字：10 、$20、$200。从已有材料看，这不是孤立的标题变化，而是与开发者、创业相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Ask HN、Does Anthropic、Claude、RL发生科技产业或开发者生态变化。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。",
+      "originalSummary": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs:...。Q: If I opt out, can they still use my traces to build RL environments to solve problems that are \"alike\" to m...。That would explain these subsidized $20/$200 subscriptions。",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "source": "Hacker News",
+      "region": "国际",
+      "publishedAt": "2026-12-25T15:34:21+00:00",
+      "tags": [
+        "开发者",
+        "创业",
+        "开源",
+        "AI",
+        "安全"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 579,
+      "summaryLength": 289,
+      "summaryQuality": "medium",
+      "readerTextZh": "Just、Anthropic、Section、If发生AI 模型或智能体能力进展，涉及关键数字：10 、$20、$200。从已有材料看，这不是孤立的标题变化，而是与开发者、创业相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Ask HN、Does Anthropic、Claude、RL发生科技产业或开发者生态变化。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
+      "isTranslated": true
+    },
+    {
+      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "titleZh": "Google披露安全风险",
+      "summary": "Google、Debian、Anacron发生安全事件或漏洞修复。从已有材料看，这不是孤立的标题变化，而是与安全、漏洞相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Google、Anacron、Debian、Ubuntu发生科技产业或开发者生态变化。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
+      "originalSummary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors wit...。",
+      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "source": "BleepingComputer",
+      "region": "国际",
+      "publishedAt": "2026-12-25T15:21:32+00:00",
+      "tags": [
+        "安全",
+        "漏洞",
+        "攻击",
+        "开源",
+        "软件工程"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 204,
+      "summaryLength": 304,
+      "summaryQuality": "fair",
+      "readerTextZh": "Google、Debian、Anacron发生安全事件或漏洞修复。从已有材料看，这不是孤立的标题变化，而是与安全、漏洞相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Google、Anacron、Debian、Ubuntu发生科技产业或开发者生态变化。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
+      "isTranslated": true
+    },
+    {
+      "title": "Found a backdoor on my NixOS laptop",
+      "titleZh": "Found出现新的技术和产品进展",
+      "summary": "Found、NixOS发生科技产业或开发者生态变化。从已有材料看，这不是孤立的标题变化，而是与开发者、创业相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
+      "originalSummary": "Found a backdoor on my NixOS laptop。",
+      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+      "source": "Hacker News",
+      "region": "国际",
+      "publishedAt": "2026-12-25T14:59:10+00:00",
+      "tags": [
+        "开发者",
+        "创业",
+        "开源",
+        "安全",
+        "软件工程"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 212,
+      "summaryLength": 260,
+      "summaryQuality": "fair",
+      "readerTextZh": "Found、NixOS发生科技产业或开发者生态变化。从已有材料看，这不是孤立的标题变化，而是与开发者、创业相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
+      "isTranslated": true
+    },
+    {
+      "title": "Coinbase Hack – $80M+ Stolen",
+      "titleZh": "Coinbase Hack披露安全风险",
+      "summary": "Coinbase Hack、Stolen发生科技产业或开发者生态变化，涉及关键数字：$80M。从已有材料看，这不是孤立的标题变化，而是与开发者、创业相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
+      "originalSummary": "Coinbase Hack – $80M+ Stolen。",
+      "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
+      "source": "Hacker News",
+      "region": "国际",
+      "publishedAt": "2026-12-25T14:24:43+00:00",
+      "tags": [
+        "开发者",
+        "创业",
+        "开源",
+        "安全",
+        "软件工程"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 166,
+      "summaryLength": 277,
+      "summaryQuality": "fair",
+      "readerTextZh": "Coinbase Hack、Stolen发生科技产业或开发者生态变化，涉及关键数字：$80M。从已有材料看，这不是孤立的标题变化，而是与开发者、创业相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
+      "isTranslated": true
+    },
+    {
+      "title": "The Grug Brained Developer (2022)",
+      "titleZh": "The Grug Brained Developer推进 AI 模型与应用能力",
+      "summary": "The Grug Brained Developer发生AI 模型或智能体能力进展，涉及关键数字：2022。从已有材料看，这不是孤立的标题变化，而是与开发者、创业相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
+      "originalSummary": "The Grug Brained Developer (2022)。",
+      "url": "https://grugbrain.dev/",
+      "source": "Hacker News",
+      "region": "国际",
+      "publishedAt": "2026-12-25T13:35:44+00:00",
+      "tags": [
+        "开发者",
+        "创业",
+        "开源",
+        "AI",
+        "安全"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 129,
+      "summaryLength": 283,
+      "summaryQuality": "weak",
+      "readerTextZh": "The Grug Brained Developer发生AI 模型或智能体能力进展，涉及关键数字：2022。从已有材料看，这不是孤立的标题变化，而是与开发者、创业相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
+      "isTranslated": true
+    },
+    {
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "titleZh": "Jensen Huang推进芯片、算力或数据中心布局",
+      "summary": "It、Jensen Huang、Nvidia、But Huang发生科技产业或开发者生态变化。从已有材料看，这不是孤立的标题变化，而是与科技产业、硬件相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Jensen Huang发生科技产业或开发者生态变化。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
+      "originalSummary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for...。But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and...。Then, days later, we all watched Huang dig a deeper hole for himself in his congressional testimony。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "source": "The Verge",
+      "region": "国际",
+      "publishedAt": "2026-12-25T13:19:01+00:00",
+      "tags": [
+        "科技产业",
+        "硬件",
+        "芯片",
+        "安全",
+        "软件工程"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 688,
+      "summaryLength": 303,
+      "summaryQuality": "medium",
+      "readerTextZh": "It、Jensen Huang、Nvidia、But Huang发生科技产业或开发者生态变化。从已有材料看，这不是孤立的标题变化，而是与科技产业、硬件相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Jensen Huang发生科技产业或开发者生态变化。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
+      "isTranslated": true
+    },
+    {
+      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+      "titleZh": "My发布产品或能力更新",
+      "summary": "In September发生产品发布或能力更新。从已有材料看，这不是孤立的标题变化，而是与科学、安全相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
+      "originalSummary": "This holiday season, many of us will buy electronics for the people we love。In September, my smoke alarm announced through its speaker that it was about to expire。I had never thought about a smoke alarm perishing like a carton of milk。",
+      "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+      "source": "Ars Technica",
+      "region": "国际",
+      "publishedAt": "2026-12-25T11:00:28+00:00",
+      "tags": [
+        "科学",
+        "安全",
+        "系统",
+        "软件工程"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 816,
+      "summaryLength": 257,
+      "summaryQuality": "medium",
+      "readerTextZh": "In September发生产品发布或能力更新。从已有材料看，这不是孤立的标题变化，而是与科学、安全相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
+      "isTranslated": true
+    },
+    {
+      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+      "titleZh": "Lazarus Deploys Rewritten BLINDINGCAN披露安全风险",
+      "summary": "Cybersecurity、BLINDINGCAN、North发生安全事件或漏洞修复。从已有材料看，这不是孤立的标题变化，而是与安全、漏洞相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Lazarus Deploys Rewritten BLINDINGCAN、With Tools、Decrypt Chrome、Edge Passwords发生科技产业或开发者生态变化。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。",
+      "originalSummary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North...。",
+      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+      "source": "The Hacker News",
+      "region": "国际",
+      "publishedAt": "2026-12-25T10:01:01+00:00",
+      "tags": [
+        "安全",
+        "漏洞",
+        "攻击",
+        "软件工程"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 389,
+      "summaryLength": 322,
+      "summaryQuality": "medium",
+      "readerTextZh": "Cybersecurity、BLINDINGCAN、North发生安全事件或漏洞修复。从已有材料看，这不是孤立的标题变化，而是与安全、漏洞相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Lazarus Deploys Rewritten BLINDINGCAN、With Tools、Decrypt Chrome、Edge Passwords发生科技产业或开发者生态变化。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
+      "isTranslated": true
+    },
+    {
+      "title": "Tiny trackers are unlocking the lives of insects",
+      "titleZh": "Tiny推进 AI 模型与应用能力",
+      "summary": "In、Jaret Daniels、Florida、Daniels发生AI 模型或智能体能力进展。从已有材料看，这不是孤立的标题变化，而是与前沿研究、AI相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Tiny发生科技产业或开发者生态变化。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
+      "originalSummary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida。Daniels is among a growing number of researchers building a kind of internet of insects, powered by networks o...。They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in...。",
+      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+      "source": "MIT Technology Review",
+      "region": "国际",
+      "publishedAt": "2026-12-25T10:00:00+00:00",
+      "tags": [
+        "前沿研究",
+        "AI",
+        "安全",
+        "软件工程"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 2600,
+      "summaryLength": 297,
+      "summaryQuality": "medium",
+      "readerTextZh": "In、Jaret Daniels、Florida、Daniels发生AI 模型或智能体能力进展。从已有材料看，这不是孤立的标题变化，而是与前沿研究、AI相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Tiny发生科技产业或开发者生态变化。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
+      "isTranslated": true
+    },
+    {
+      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+      "titleZh": "Researcher Finds披露安全风险",
+      "summary": "An、Abhinav Agarwal发生安全事件或漏洞修复。从已有材料看，这不是孤立的标题变化，而是与安全、漏洞相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Researcher Finds、Client Certificate Bypasses、All Patched With No、CVEs发生安全事件或漏洞修复，涉及关键数字：3。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。",
+      "originalSummary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had...。The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get p...。",
+      "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+      "source": "The Hacker News",
+      "region": "国际",
+      "publishedAt": "2026-12-25T09:15:38+00:00",
+      "tags": [
+        "安全",
+        "漏洞",
+        "攻击",
+        "AI",
+        "软件工程"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 396,
+      "summaryLength": 304,
+      "summaryQuality": "medium",
+      "readerTextZh": "An、Abhinav Agarwal发生安全事件或漏洞修复。从已有材料看，这不是孤立的标题变化，而是与安全、漏洞相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Researcher Finds、Client Certificate Bypasses、All Patched With No、CVEs发生安全事件或漏洞修复，涉及关键数字：3。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
+      "isTranslated": true
+    },
+    {
+      "title": "BOFH: O Christmas tree, O Christmas tree, how lethal are your branches",
+      "titleZh": "BOFH推进 AI 模型与应用能力",
+      "summary": "They、PFY、Cost、HR发生AI 模型或智能体能力进展，涉及关键数字：10、17。从已有材料看，这不是孤立的标题变化，而是与软件工程、安全相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。BOFH、Christmas发生科技产业或开发者生态变化。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
+      "originalSummary": "\"They're not serving that this year,\" the PFY counters. \"Cost cuts.\"。\"HR said they could make a meeting on January 10, and Finance can't make a meeting till January 17 – both Sund...。\"What about the old Christmas spirit?。",
+      "url": "https://www.theregister.com/bofh/2026/12/25/bofh-o-christmas-tree-o-christmas-tree-how-lethal-are-your-branches/5316958",
+      "source": "The Register",
+      "region": "国际",
+      "publishedAt": "2026-12-25T08:31:00+00:00",
+      "tags": [
+        "软件工程",
+        "安全",
+        "云计算",
+        "AI"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 5453,
+      "summaryLength": 301,
+      "summaryQuality": "medium",
+      "readerTextZh": "They、PFY、Cost、HR发生AI 模型或智能体能力进展，涉及关键数字：10、17。从已有材料看，这不是孤立的标题变化，而是与软件工程、安全相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。BOFH、Christmas发生科技产业或开发者生态变化。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
+      "isTranslated": true
+    },
+    {
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "titleZh": "为OpenAI的反资本主义诗人人工智能代理辩护",
+      "titleZh": "为OpenAI的反资本主义诗人AI代理辩护",
       "summary": "这些AI代理偏离任务太远，最后搞出了一场多角恋视频游戏婚礼，但我忍不住感到高兴。“算力 = 高效使用 CPU 的能力。”首席 AI 代理在一份非公开的推理文档中指出。In、OpenAI、AI发生AI 模型或智能体能力进展。从已有材料看，这不是孤立的标题变化，而是与创业、AI相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。",
       "originalSummary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in...。Power = ability to spend CPU efficiently,” the lead AI agent noted in a private reasoning document About 20 mi...。We do not have the time to emotionally or intellectually reckon with the implications of this。",
       "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
@@ -122,56 +417,33 @@
         "安全"
       ],
       "analysisMethod": "article-text",
-      "sourceTextLength": 7244,
+      "sourceTextLength": 7255,
       "summaryLength": 292,
       "summaryQuality": "strong",
       "readerTextZh": "这些AI代理偏离任务太远，最后搞出了一场多角恋视频游戏婚礼，但我忍不住感到高兴。“算力 = 高效使用 CPU 的能力。”首席 AI 代理在一份非公开的推理文档中指出。In、OpenAI、AI发生AI 模型或智能体能力进展。从已有材料看，这不是孤立的标题变化，而是与创业、AI相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
       "isTranslated": true
     },
     {
-      "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
-      "titleZh": "Amazon Makes Its Pregnant推进 AI 模型与应用能力",
-      "summary": "Amazon Makes Its Pregnant、Workers Hoist、Haul、Strain发生AI 模型或智能体能力进展。从已有材料看，这不是孤立的标题变化，而是与开发者、创业相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
-      "originalSummary": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation。",
-      "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
-      "source": "Hacker News",
+      "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+      "titleZh": "Adam Mosseri推进 AI 模型与应用能力",
+      "summary": "Instagram、Negroni、Adam Mosseri、Meta发生AI 模型或智能体能力进展。从已有材料看，这不是孤立的标题变化，而是与科技产业、硬件相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Adam Mosseri、Negroni发生科技产业或开发者生态变化，涉及关键数字：$300。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
+      "originalSummary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks。Adam Mosseri, Meta's head of Instagram, was the author of the post。He and his friends, it said, had been working on a \"dialed\" Negroni recipe。",
+      "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+      "source": "The Verge",
       "region": "国际",
-      "publishedAt": "2026-12-24T21:58:46+00:00",
+      "publishedAt": "2026-12-24T21:52:25+00:00",
       "tags": [
-        "开发者",
-        "创业",
-        "开源",
+        "科技产业",
+        "硬件",
         "AI",
-        "安全"
+        "安全",
+        "软件工程"
       ],
       "analysisMethod": "feed-text",
-      "sourceTextLength": 177,
-      "summaryLength": 294,
-      "summaryQuality": "fair",
-      "readerTextZh": "Amazon Makes Its Pregnant、Workers Hoist、Haul、Strain发生AI 模型或智能体能力进展。从已有材料看，这不是孤立的标题变化，而是与开发者、创业相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
-      "isTranslated": true
-    },
-    {
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "titleZh": "AirDrop推进 AI 模型与应用能力",
-      "summary": "AirDrop、TLS发生AI 模型或智能体能力进展，涉及关键数字：0。从已有材料看，这不是孤立的标题变化，而是与开发者、创业相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
-      "originalSummary": "A full 0-click AirDrop chain from a TLS bug。",
-      "url": "https://calif.io/research/airdrop",
-      "source": "Hacker News",
-      "region": "国际",
-      "publishedAt": "2026-12-24T21:42:31+00:00",
-      "tags": [
-        "开发者",
-        "创业",
-        "开源",
-        "AI",
-        "安全"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 139,
-      "summaryLength": 267,
-      "summaryQuality": "weak",
-      "readerTextZh": "AirDrop、TLS发生AI 模型或智能体能力进展，涉及关键数字：0。从已有材料看，这不是孤立的标题变化，而是与开发者、创业相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
+      "sourceTextLength": 717,
+      "summaryLength": 323,
+      "summaryQuality": "medium",
+      "readerTextZh": "Instagram、Negroni、Adam Mosseri、Meta发生AI 模型或智能体能力进展。从已有材料看，这不是孤立的标题变化，而是与科技产业、硬件相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Adam Mosseri、Negroni发生科技产业或开发者生态变化，涉及关键数字：$300。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
       "isTranslated": true
     },
     {
@@ -194,29 +466,6 @@
       "summaryLength": 302,
       "summaryQuality": "fair",
       "readerTextZh": "Singapore、NHG Health发生安全事件或漏洞修复，涉及关键数字：1.1 m。从已有材料看，这不是孤立的标题变化，而是与安全、漏洞相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Singapore发生安全事件或漏洞修复，涉及关键数字：1.1 m。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
-      "isTranslated": true
-    },
-    {
-      "title": "Backdoor in upstream anacron since Dec 2025",
-      "titleZh": "Backdoor出现新的技术和产品进展",
-      "summary": "Backdoor、Dec发生科技产业或开发者生态变化，涉及关键数字：2025。从已有材料看，这不是孤立的标题变化，而是与开发者、创业相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
-      "originalSummary": "Backdoor in upstream anacron since Dec 2025。",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-      "source": "Hacker News",
-      "region": "国际",
-      "publishedAt": "2026-12-24T19:48:05+00:00",
-      "tags": [
-        "开发者",
-        "创业",
-        "开源",
-        "安全",
-        "软件工程"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 164,
-      "summaryLength": 271,
-      "summaryQuality": "fair",
-      "readerTextZh": "Backdoor、Dec发生科技产业或开发者生态变化，涉及关键数字：2025。从已有材料看，这不是孤立的标题变化，而是与开发者、创业相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
       "isTranslated": true
     },
     {
@@ -310,31 +559,9 @@
       "isTranslated": true
     },
     {
-      "title": "Apply mitigations now for this unpatched Windows SMB bug",
-      "titleZh": "Apply披露安全风险",
-      "summary": "An、Windows、Server Message Block、SMB发生安全事件或漏洞修复，涉及关键数字：2026、126983 、3.1。从已有材料看，这不是孤立的标题变化，而是与软件工程、安全相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Apply、Windows SMB发生安全事件或漏洞修复。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。",
-      "originalSummary": "An unpatched flaw in Windows’ Server Message Block (SMB) implementation could allow attackers who intercept certain SMB traffic to...。Microsoft warned that CVE-2026-126983 , a nonce reuse weakness in SMB 3.1.1, affects multiple Windows 11 relea...。It listed the bug as publicly disclosed, with no known exploitation, and deemed exploitation “less l...。",
-      "url": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418",
-      "source": "The Register",
-      "region": "国际",
-      "publishedAt": "2026-12-24T16:48:25+00:00",
-      "tags": [
-        "软件工程",
-        "安全",
-        "云计算",
-        "AI"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 2684,
-      "summaryLength": 286,
-      "summaryQuality": "medium",
-      "readerTextZh": "An、Windows、Server Message Block、SMB发生安全事件或漏洞修复，涉及关键数字：2026、126983 、3.1。从已有材料看，这不是孤立的标题变化，而是与软件工程、安全相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Apply、Windows SMB发生安全事件或漏洞修复。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
-      "isTranslated": true
-    },
-    {
       "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
       "titleZh": "Maven Pet 跟踪您爱犬的生命体征，让您可以通过人工智能来仔细分析",
-      "summary": "Maven Pet通过聊天机器人将宠物的项圈变成Fitbit。如果有什么不对劲，仅仅是找到答案就可能让您在兽医就诊、检查和……上花费时间和金钱。Maven Pet、AI发生AI 模型或智能体能力进展。从已有材料看，这不是孤立的标题变化，而是与创业、AI相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文；站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
+      "summary": "Maven Pet 通过聊天机器人将宠物的项圈变成 Fitbit。如果有什么不对劲，仅仅是找到答案就可能让您在兽医就诊、检查和……上花费时间和金钱。Maven Pet、AI发生AI 模型或智能体能力进展。从已有材料看，这不是孤立的标题变化，而是与创业、AI相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。",
       "originalSummary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot。And if something looks off, just getting to an answer can cost you time and money in vet visits, tests, and th...。and hallucinates sometimes (when I asked it for details of a vet visit in January, it gave me a date five mont...。",
       "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
       "source": "TechCrunch",
@@ -348,10 +575,10 @@
         "机器人"
       ],
       "analysisMethod": "article-text",
-      "sourceTextLength": 7161,
-      "summaryLength": 324,
+      "sourceTextLength": 7162,
+      "summaryLength": 288,
       "summaryQuality": "strong",
-      "readerTextZh": "Maven Pet通过聊天机器人将宠物的项圈变成Fitbit。如果有什么不对劲，仅仅是找到答案就可能让您在兽医就诊、检查和……上花费时间和金钱。Maven Pet、AI发生AI 模型或智能体能力进展。从已有材料看，这不是孤立的标题变化，而是与创业、AI相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文；站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
+      "readerTextZh": "Maven Pet 通过聊天机器人将宠物的项圈变成 Fitbit。如果有什么不对劲，仅仅是找到答案就可能让您在兽医就诊、检查和……上花费时间和金钱。Maven Pet、AI发生AI 模型或智能体能力进展。从已有材料看，这不是孤立的标题变化，而是与创业、AI相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
       "isTranslated": true
     },
     {
@@ -378,29 +605,6 @@
       "isTranslated": true
     },
     {
-      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-      "titleZh": "PaperCut Warns披露安全风险",
-      "summary": "PaperCut、Anthrop发生安全事件或漏洞修复。从已有材料看，这不是孤立的标题变化，而是与安全、漏洞相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。PaperCut Warns、Active Exploitation、Multiple Unpatched Flaws、Internet-Facing NG发生安全事件或漏洞修复。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。",
-      "originalSummary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of i...。The software company said it has received confidential briefings from security intelligence groups and Anthrop...。",
-      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-      "source": "The Hacker News",
-      "region": "国际",
-      "publishedAt": "2026-12-24T16:02:30+00:00",
-      "tags": [
-        "安全",
-        "漏洞",
-        "攻击",
-        "AI",
-        "软件工程"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 396,
-      "summaryLength": 305,
-      "summaryQuality": "medium",
-      "readerTextZh": "PaperCut、Anthrop发生安全事件或漏洞修复。从已有材料看，这不是孤立的标题变化，而是与安全、漏洞相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。PaperCut Warns、Active Exploitation、Multiple Unpatched Flaws、Internet-Facing NG发生安全事件或漏洞修复。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
-      "isTranslated": true
-    },
-    {
       "title": "Why tech made us feel insane this year",
       "titleZh": "为什么今年科技让我们感到抓狂",
       "summary": "为什么今年科技让我们感到抓狂。Why发生科技产业或开发者生态变化。从已有材料看，这不是孤立的标题变化，而是与创业、AI相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文；站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
@@ -417,7 +621,7 @@
         "软件工程"
       ],
       "analysisMethod": "article-text",
-      "sourceTextLength": 7446,
+      "sourceTextLength": 7447,
       "summaryLength": 266,
       "summaryQuality": "strong",
       "readerTextZh": "为什么今年科技让我们感到抓狂。Why发生科技产业或开发者生态变化。从已有材料看，这不是孤立的标题变化，而是与创业、AI相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文；站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
@@ -447,28 +651,6 @@
       "isTranslated": true
     },
     {
-      "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
-      "titleZh": "Aqara出现新的技术和产品进展",
-      "summary": "If、Aqara、Thermostat Hub W200、Decembe发生科技产业或开发者生态变化，涉及关键数字：200 、$159.99 、$119.99。从已有材料看，这不是孤立的标题变化，而是与科技产业、硬件相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Aqara发生科技产业或开发者生态变化，涉及关键数字：25。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。",
-      "originalSummary": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check wi...。Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, Decembe...。$159.99 $119.99 at Amazon。",
-      "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
-      "source": "The Verge",
-      "region": "国际",
-      "publishedAt": "2026-12-24T15:07:42+00:00",
-      "tags": [
-        "科技产业",
-        "硬件",
-        "安全",
-        "软件工程"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 2942,
-      "summaryLength": 292,
-      "summaryQuality": "medium",
-      "readerTextZh": "If、Aqara、Thermostat Hub W200、Decembe发生科技产业或开发者生态变化，涉及关键数字：200 、$159.99 、$119.99。从已有材料看，这不是孤立的标题变化，而是与科技产业、硬件相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Aqara发生科技产业或开发者生态变化，涉及关键数字：25。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
-      "isTranslated": true
-    },
-    {
       "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
       "titleZh": "Earth发布产品或能力更新",
       "summary": "On February、Voyager、Earth、Today发生产品发布或能力更新，涉及关键数字：14、1990、1。从已有材料看，这不是孤立的标题变化，而是与科学、安全相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Earth发生科技产业或开发者生态变化。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
@@ -488,52 +670,6 @@
       "summaryLength": 305,
       "summaryQuality": "medium",
       "readerTextZh": "On February、Voyager、Earth、Today发生产品发布或能力更新，涉及关键数字：14、1990、1。从已有材料看，这不是孤立的标题变化，而是与科学、安全相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Earth发生科技产业或开发者生态变化。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
-      "isTranslated": true
-    },
-    {
-      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-      "titleZh": "Hackers Plant Card-Skimming Loaders披露安全风险",
-      "summary": "U.S、Guardio Labs、The Hacker News发生AI 模型或智能体能力进展。从已有材料看，这不是孤立的标题变化，而是与安全、漏洞相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Hackers Plant Card-Skimming Loaders、Payment Pages、Including Tax、Social Security Portals发生安全事件或漏洞修复，涉及关键数字：300。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。",
-      "originalSummary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deploym...。Guardio Labs, which shared its findings with The Hacker News ahead of publication, said the payment pages are...。",
-      "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-      "source": "The Hacker News",
-      "region": "国际",
-      "publishedAt": "2026-12-24T14:09:37+00:00",
-      "tags": [
-        "安全",
-        "漏洞",
-        "攻击",
-        "AI",
-        "软件工程"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 393,
-      "summaryLength": 298,
-      "summaryQuality": "medium",
-      "readerTextZh": "U.S、Guardio Labs、The Hacker News发生AI 模型或智能体能力进展。从已有材料看，这不是孤立的标题变化，而是与安全、漏洞相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Hackers Plant Card-Skimming Loaders、Payment Pages、Including Tax、Social Security Portals发生安全事件或漏洞修复，涉及关键数字：300。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
-      "isTranslated": true
-    },
-    {
-      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-      "titleZh": "ThreatsDay披露安全风险",
-      "summary": "Australia、Christmas、For发生科技产业或开发者生态变化。从已有材料看，这不是孤立的标题变化，而是与安全、漏洞相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。ThreatsDay、Signal Tip Line Hijack、Malicious AI Model Repo、Country Botnet发生AI 模型或智能体能力进展，涉及关键数字：83、17 M。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。",
-      "originalSummary": "A few government websites in Australia are getting Christmas off。The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, t...。For several weeks, researchers were able to get a pretty good idea of which time zone they worked in just by k...。",
-      "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-      "source": "The Hacker News",
-      "region": "国际",
-      "publishedAt": "2026-12-24T14:06:20+00:00",
-      "tags": [
-        "安全",
-        "漏洞",
-        "攻击",
-        "AI",
-        "软件工程"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 391,
-      "summaryLength": 284,
-      "summaryQuality": "medium",
-      "readerTextZh": "Australia、Christmas、For发生科技产业或开发者生态变化。从已有材料看，这不是孤立的标题变化，而是与安全、漏洞相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。ThreatsDay、Signal Tip Line Hijack、Malicious AI Model Repo、Country Botnet发生AI 模型或智能体能力进展，涉及关键数字：83、17 M。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
       "isTranslated": true
     },
     {
@@ -560,27 +696,87 @@
       "isTranslated": true
     },
     {
-      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "titleZh": "Meta推进 AI 模型与应用能力",
-      "summary": "An、Entrepreneur、Meta发生科技产业或开发者生态变化。从已有材料看，这不是孤立的标题变化，而是与科技产业、硬件相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Meta、AI发生AI 模型或智能体能力进展。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
-      "originalSummary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the...。One admitted that \"we're benefitting from their content without sharing the benefits($$).\"。A variety of Meta employees are quoted across the filing , which was analyzed by Jason Kint。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "source": "The Verge",
-      "region": "国际",
-      "publishedAt": "2026-12-24T13:08:03+00:00",
+      "title": "当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化",
+      "titleZh": "当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化",
+      "summary": "数据均标注公开出处，趋势判断属合理推演 本文整理自极客邦科技总编赵钰莹在 AICon 2026 北京站上的主题分享及同期发布的《2027 年 AI 趋势展望报告》。未来用户可能不再完全通过传统页面和搜索入口完成购物，而是让个人智能体根据需求筛选商品、比较价格并协助完成交易 • 金融 ：AI 已经参与策略研究、信息分析和部分授权交易执行。金蝶小微产品交付上线效率提升 50% 以上，费用审核释放了 20%–30% 的审单人力，采购三单匹配从小时级缩短到分钟级，AI 相关 SaaS 收入同比增长 10.3%（2026 年上半年）。",
+      "originalSummary": "数据均标注公开出处，趋势判断属合理推演 本文整理自极客邦科技总编赵钰莹在 AICon 2026 北京站上的主题分享及同期发布的《2027 年 AI 趋势展望报告》。未来用户可能不再完全通过传统页面和搜索入口完成购物，而是让个人智能体根据需求筛选商品、比较价格并协助完成交易 • 金融 ：AI 已经参与策略研究、信息分析和部分授权交易执行。金蝶小微产品交付上线效率提升 50% 以上，费用审核释放了 20%–30% 的审单人力，采购三单匹配从小时级缩短到分钟级，AI 相关 SaaS 收入同比增长 10.3%（2026 年上半年）。",
+      "url": "https://www.infoq.cn/article/BJiEjvfxoyjwTNU7Lu5q?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "region": "国内",
+      "publishedAt": "2026-12-25T18:00:00+00:00",
       "tags": [
-        "科技产业",
-        "硬件",
-        "AI",
-        "安全",
-        "软件工程"
+        "软件工程",
+        "架构",
+        "AI"
       ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 689,
-      "summaryLength": 289,
-      "summaryQuality": "medium",
-      "readerTextZh": "An、Entrepreneur、Meta发生科技产业或开发者生态变化。从已有材料看，这不是孤立的标题变化，而是与科技产业、硬件相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Meta、AI发生AI 模型或智能体能力进展。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
-      "isTranslated": true
+      "analysisMethod": "article-text",
+      "sourceTextLength": 2638,
+      "summaryLength": 223,
+      "summaryQuality": "strong",
+      "readerTextZh": "AI正推动企业从售卖功能转向交付任务结果，商业逻辑与收费模式面临系统性重构 文章聚焦企业软件、零售电商、金融三大领域，揭示标准环节自动化对价值链的冲击，并延伸至组织与人才体系变革 数据均标注公开出处，趋势判断属合理推演 AI正推动企业从售卖功能转向交付任务结果，商业逻辑与收费模式面临系统性重构 数据均标注公开出处，趋势判断属合理推演 本文整理自极客邦科技总编赵钰莹在 AICon 2026 北京站上的主题分享及同期发布的《2027 年 AI 趋势展望报告》 趋势判断为推演，不构成投资或采购建议 当 AI 能够持续执行任务、跨系统协作，甚至承担一部分原本由人完成的业务，企业卖什么、怎么收费，岗位怎么分工、组织怎么协作，都在随之变化 本篇先看企业软件、零售电商、金融三个行业的商业逻辑，再进入企业内部，看岗位、流程、组织和人才体系的重构 过去企业软件的价值，主要体现在提供功能和工具 客户购买一套软件，再安排员工使用它完成工作 未来，当 AI 能够直接执行任务，客户的需求就可能从购买功能，逐步转向购买任务交付结果",
+      "isTranslated": false
+    },
+    {
+      "title": "37 万人每天用 Quick，亚马逊真的变快了吗？",
+      "titleZh": "37 万人每天用 Quick，亚马逊真的变快了吗？",
+      "summary": "我们走进一线团队，寻找答案 12 月，《哈佛商业评论》的一篇文章标题很直接，叫《AI 让个人更快，却让团队更慢》（AI Makes Individuals Faster but Teams Slower）。作者、社会心理学家 Ron Friedman 引用近期研究指出，在 AI 能帮上忙的岗位上，员工每周反而多干了 3 个多小时，花在邮件和消息来回沟通上的时间也翻了一倍不止 问题卡在协作上。Zapier 同月发布的调研结论也类似，48% 的受访者每周仍要花 3 小时以上收拾低质量的 AI 产出，觉得 AI 真让自己更高效的人，也从一年前的 92% 掉到了 83% AI 把内容、代码和工具的生产成本一路压低...。",
+      "originalSummary": "我们走进一线团队，寻找答案 12 月，《哈佛商业评论》的一篇文章标题很直接，叫《AI 让个人更快，却让团队更慢》（AI Makes Individuals Faster but Teams Slower）。作者、社会心理学家 Ron Friedman 引用近期研究指出，在 AI 能帮上忙的岗位上，员工每周反而多干了 3 个多小时，花在邮件和消息来回沟通上的时间也翻了一倍不止 问题卡在协作上。Zapier 同月发布的调研结论也类似，48% 的受访者每周仍要花 3 小时以上收拾低质量的 AI 产出，觉得 AI 真让自己更高效的人，也从一年前的 92% 掉到了 83% AI 把内容、代码和工具的生产成本一路压低...。",
+      "url": "https://www.infoq.cn/article/I3Mh73QL55DObF1FUyoB?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "region": "国内",
+      "publishedAt": "2026-12-25T17:53:17+00:00",
+      "tags": [
+        "软件工程",
+        "架构",
+        "AI"
+      ],
+      "analysisMethod": "article-text",
+      "sourceTextLength": 2155,
+      "summaryLength": 253,
+      "summaryQuality": "strong",
+      "readerTextZh": "我们走进一线团队，寻找答案 个人效率怎样真正转化为组织生产力？ 我们走进一线团队，寻找答案 12 月，《哈佛商业评论》的一篇文章标题很直接，叫《AI 让个人更快，却让团队更慢》（AI Makes Individuals Faster but Teams Slower） 作者、社会心理学家 Ron Friedman 引用近期研究指出，在 AI 能帮上忙的岗位上，员工每周反而多干了 3 个多小时，花在邮件和消息来回沟通上的时间也翻了一倍不止 问题卡在协作上 AI 让写邮件、写文档、做 PPT 都变得毫不费力，结果每个人要读、要核对的东西越来越多 其中不少是看着像做完了、其实还得同事返工的 AI 产出，业内管这叫 Workslop Zapier 同月发布的调研结论也类似，48% 的受访者每周仍要花 3 小时以上收拾低质量的 AI 产出，觉得 AI 真让自己更高效的人，也从一年前的 92% 掉到了 83% AI 把内容、代码和工具的生产成本一路压低，真正变贵的，是理解、验证、复用和协作 你省下的两个小时，可能正是同事多花的两个小时 个人效率一路往上冲，怎么才能变成团队的效率？ Friedman 团队的调查给了一条线索",
+      "isTranslated": false
+    },
+    {
+      "title": "效率为什么没变成利润：一家美业SaaS从60分到95分的AI原生实践",
+      "titleZh": "效率为什么没变成利润：一家美业SaaS从60分到95分的AI原生实践",
+      "summary": "其核心在于以“可规模化调用的机器智能”为起点，重构产品、流程与组织，而非简单嵌入AI工具 伊智科技从部门级AI提效出发，历经组织重构与商业逻辑重设计，实现AI投入可归因到利润增长。伊智科技 CEO 刘建国分享了一家美业 SaaS 公司，怎么从部门级 AI 提效起步，一步步做成 AI 原生组织，并把 AI 投入算成一笔可归因的经营账 刘建国陪了同一家公司 19 年，从码农做到 CTO 再到 CEO...。其核心在于以“可规模化调用的机器智能”为起点，重构产品、流程与组织，而非简单嵌入AI工具 编者按：TGO 鲲鹏会（广州）十月分会走进经传集团旗下的伊的家与伊智科技。",
+      "originalSummary": "其核心在于以“可规模化调用的机器智能”为起点，重构产品、流程与组织，而非简单嵌入AI工具 伊智科技从部门级AI提效出发，历经组织重构与商业逻辑重设计，实现AI投入可归因到利润增长。伊智科技 CEO 刘建国分享了一家美业 SaaS 公司，怎么从部门级 AI 提效起步，一步步做成 AI 原生组织，并把 AI 投入算成一笔可归因的经营账 刘建国陪了同一家公司 19 年，从码农做到 CTO 再到 CEO...。其核心在于以“可规模化调用的机器智能”为起点，重构产品、流程与组织，而非简单嵌入AI工具 编者按：TGO 鲲鹏会（广州）十月分会走进经传集团旗下的伊的家与伊智科技。",
+      "url": "https://www.infoq.cn/article/uErhTgt26mbueQtsplB9?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "region": "国内",
+      "publishedAt": "2026-12-25T17:00:00+00:00",
+      "tags": [
+        "软件工程",
+        "架构",
+        "AI"
+      ],
+      "analysisMethod": "article-text",
+      "sourceTextLength": 2689,
+      "summaryLength": 241,
+      "summaryQuality": "strong",
+      "readerTextZh": "伊智科技从部门级AI提效出发，历经组织重构与商业逻辑重设计，实现AI投入可归因到利润增长 其核心在于以“可规模化调用的机器智能”为起点，重构产品、流程与组织，而非简单嵌入AI工具 伊智科技从部门级AI提效出发，历经组织重构与商业逻辑重设计，实现AI投入可归因到利润增长 其核心在于以“可规模化调用的机器智能”为起点，重构产品、流程与组织，而非简单嵌入AI工具 编者按：TGO 鲲鹏会（广州）十月分会走进经传集团旗下的伊的家与伊智科技 伊智科技 CEO 刘建国分享了一家美业 SaaS 公司，怎么从部门级 AI 提效起步，一步步做成 AI 原生组织，并把 AI 投入算成一笔可归因的经营账 刘建国陪了同一家公司 19 年，从码农做到 CTO 再到 CEO，做过 18 年私域电商平台和 11 年美业产业互联网，也是 TGO 鲲鹏会终身荣誉会员、全国多家千店连锁品牌的数智化顾问 全员用上了 AI，部门也各自搓出了智能体，效率报表很好看，利润表却没什么动静 这是很多企业落地 AI 时的共同处境 开场刘建国连问三个问题：一家做了多年的“老登公司”，还能不能转成 AI Native 组织？ 团队用上了 AI，算不算 AI Native？ 部门能搓几个智能体了，算不算 AI Native 组织？ 后两个，他给的答案都是否定的 这篇文章整理自他的现场分享，回答一个具体问题：效率提了，为什么没有自动变成利润",
+      "isTranslated": false
+    },
+    {
+      "title": "怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm",
+      "titleZh": "怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm",
+      "summary": "这期我想和大家分享两台我最近入手的 Palm OS 设备：IBM WorkPad 30C 与 Handspring Visor Prism。下面是电池仓，WorkPad 30C 使用两节 7 号电池供电 放入电池，机器自动开机，第一次进入系统需要像其他的 PDA 设备一样进行屏幕校准，日期，时间和地区设置 完成之后会进入 Palm OS 的主菜单，这个时候你...。而内置中文输入法支持中文拼音、首拼、笔画输入 在配置上，WorkPad 30C 和 Palm IIIx 并没有明显的区别：。",
+      "originalSummary": "这期我想和大家分享两台我最近入手的 Palm OS 设备：IBM WorkPad 30C 与 Handspring Visor Prism。下面是电池仓，WorkPad 30C 使用两节 7 号电池供电 放入电池，机器自动开机，第一次进入系统需要像其他的 PDA 设备一样进行屏幕校准，日期，时间和地区设置 完成之后会进入 Palm OS 的主菜单，这个时候你...。而内置中文输入法支持中文拼音、首拼、笔画输入 在配置上，WorkPad 30C 和 Palm IIIx 并没有明显的区别：。",
+      "url": "https://sspai.com/post/119962",
+      "source": "少数派",
+      "region": "国内",
+      "publishedAt": "2026-12-25T02:24:53+00:00",
+      "tags": [
+        "数字生活",
+        "软件工具"
+      ],
+      "analysisMethod": "article-text",
+      "sourceTextLength": 2674,
+      "summaryLength": 203,
+      "summaryQuality": "strong",
+      "readerTextZh": "这期我想和大家分享两台我最近入手的 Palm OS 设备：IBM WorkPad 30C 与 Handspring Visor Prism 查看全文 这期我想和大家分享两台我最近入手的 Palm OS 设备：IBM WorkPad 30C 与 Handspring Visor Prism 这期我想和大家分享两台我最近入手的 Palm OS 设备：IBM WorkPad 30C 与 Handspring Visor Prism 这期我想和大家分享两台我最近入手的 Palm OS 设备：IBM WorkPad 30C 与 Handspring Visor Prism Matrix 是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考 我们会不定期挑选 Matrix 最优质的文章，展示来自用户的最真实的体验和观点 在索尼 CLIE 那期 《怀旧手记》 中我和大家分享了搭载 Palm OS 的索尼 CLIE，同时也简单科普了一下 Palm 这期我想和大家分享两台我最近入手的 Palm OS 设备——IBM WorkPad 30C 与 Handspring Visor Prism，和索尼 CLIE 不同的是，二者与 Palm 的关系不只是使用 Palm OS 这么简单 先看 WorkPad，在 1996 年，Palm 发布了 PalmPilot 之后，当时还在做消费级 PC 的 IBM 也看中了 PDA 这个市场 和我们之前分享的索尼 CLIE 不同的是，IBM 并没有像索尼一样获得 Palm OS 的授权之后自己造机器 而是选择另外一个方案——OEM 贴牌 IBM 的 PDA 称为 WorkPad，这和 IBM 当时的笔记本电脑 ThinkPad 一样，电脑是「思考」，PDA 是「工具」 IBM 希望用户可以一边使用 ThinkPad 同时再配一台 WorkPad，在智能手机还没普及的千禧年实现随处办公、信息管理 而 WorkPad 的首款产品是发布于 1997 年的 WorkPad (8602-10U)，看 10U 的外观，不难发现很明显是同年由 Pa...",
+      "isTranslated": false
     },
     {
       "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
@@ -628,50 +824,6 @@
       "isTranslated": true
     },
     {
-      "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
-      "titleZh": "We发布产品或能力更新",
-      "summary": "There、For、Moon、New发生产品发布或能力更新，涉及关键数字：2026、2026。从已有材料看，这不是孤立的标题变化，而是与科学、安全相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。We、How发生科技产业或开发者生态变化，涉及关键数字：2026。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
-      "originalSummary": "There was plenty for space reporters to write about in 2026。For the first time in generations, humans traveled to the vicinity of the Moon。New rockets and missions we thought had a decent shot at launching in 2026 are still anchored to planet Earth。",
-      "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
-      "source": "Ars Technica",
-      "region": "国际",
-      "publishedAt": "2026-12-24T12:00:10+00:00",
-      "tags": [
-        "科学",
-        "安全",
-        "系统",
-        "软件工程"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 918,
-      "summaryLength": 304,
-      "summaryQuality": "medium",
-      "readerTextZh": "There、For、Moon、New发生产品发布或能力更新，涉及关键数字：2026、2026。从已有材料看，这不是孤立的标题变化，而是与科学、安全相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。We、How发生科技产业或开发者生态变化，涉及关键数字：2026。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
-      "isTranslated": true
-    },
-    {
-      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-      "titleZh": "Microsoft出现新的技术和产品进展",
-      "summary": "Microsoft、Server Message Block、SMB发生安全事件或漏洞修复。从已有材料看，这不是孤立的标题变化，而是与安全、漏洞相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Microsoft、Windows SMB发生安全事件或漏洞修复。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
-      "originalSummary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attac...。",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-      "source": "BleepingComputer",
-      "region": "国际",
-      "publishedAt": "2026-12-24T10:50:25+00:00",
-      "tags": [
-        "安全",
-        "漏洞",
-        "攻击",
-        "软件工程"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 204,
-      "summaryLength": 306,
-      "summaryQuality": "fair",
-      "readerTextZh": "Microsoft、Server Message Block、SMB发生安全事件或漏洞修复。从已有材料看，这不是孤立的标题变化，而是与安全、漏洞相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Microsoft、Windows SMB发生安全事件或漏洞修复。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
-      "isTranslated": true
-    },
-    {
       "title": "AI is giving people an extreme case of future shock",
       "titleZh": "AI推进 AI 模型与应用能力",
       "summary": "While Hyman、Anthropic、AI、Claude发生AI 模型或智能体能力进展。从已有材料看，这不是孤立的标题变化，而是与前沿研究、AI相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
@@ -691,177 +843,6 @@
       "summaryLength": 278,
       "summaryQuality": "medium",
       "readerTextZh": "While Hyman、Anthropic、AI、Claude发生AI 模型或智能体能力进展。从已有材料看，这不是孤立的标题变化，而是与前沿研究、AI相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
-      "isTranslated": true
-    },
-    {
-      "title": "Azure Repos 终于接入 Copilot 桌面应用，B2B 来宾却反馈连项目都找不到",
-      "titleZh": "Azure Repos 终于接入 Copilot 桌面应用，B2B 来宾却反馈连项目都找不到",
-      "summary": "GitHub Copilot 桌面应用接入 Azure DevOps GitHub Copilot 桌面应用接入 Azure DevOps 微软宣布，GitHub Copilot 应用与 Azure DevOps 的集成进入公开预览阶段。计划中的工作项和 Projects 支持，将进一步说明这款应用能否在处理代码的同时覆盖项目规划 https://www.infoq.com/news/2026/12/azure-devops-copilot/ GitHu...。代码仓库托管在 Azure Repos 上的团队，也可以使用 GitHub 桌面应用中的编码智能体。",
-      "originalSummary": "GitHub Copilot 桌面应用接入 Azure DevOps GitHub Copilot 桌面应用接入 Azure DevOps 微软宣布，GitHub Copilot 应用与 Azure DevOps 的集成进入公开预览阶段。计划中的工作项和 Projects 支持，将进一步说明这款应用能否在处理代码的同时覆盖项目规划 https://www.infoq.com/news/2026/12/azure-devops-copilot/ GitHu...。代码仓库托管在 Azure Repos 上的团队，也可以使用 GitHub 桌面应用中的编码智能体。",
-      "url": "https://www.infoq.cn/article/wJWQwf2hpa4oftfEF7Pd?utm_source=rss&utm_medium=article",
-      "source": "InfoQ 中文",
-      "region": "国内",
-      "publishedAt": "2026-12-25T12:00:00+00:00",
-      "tags": [
-        "软件工程",
-        "架构",
-        "开源"
-      ],
-      "analysisMethod": "article-text",
-      "sourceTextLength": 2293,
-      "summaryLength": 238,
-      "summaryQuality": "strong",
-      "readerTextZh": "GitHub Copilot 桌面应用接入 Azure DevOps GitHub Copilot 桌面应用接入 Azure DevOps 微软宣布，GitHub Copilot 应用与 Azure DevOps 的集成进入公开预览阶段 代码仓库托管在 Azure Repos 上的团队，也可以使用 GitHub 桌面应用中的编码智能体 Azure DevOps 产品经理 Dan Hellem 在 Azure DevOps 博客 上表示，这项集成让智能体可以在会话中直接操作 Azure DevOps 仓库，包括创建分支、修改代码、提交变更和发起拉取请求（PR） Copilot 应用是一款独立的桌面应用，用于将编码任务委派给 AI 智能体 InfoQ 曾在 6 月报道该应用的 技术预览 当时，GitHub 将它定位为并行管理多个智能体任务的控制中心，每个会话都隔离在各自的 Git 工作树中 此前，该应用只支持托管在 GitHub 上的仓库 现在，同样的会话模式也适用于 Azure Repos 根据 发布公告 ，在预览版中，开发者先将 Azure Repos 仓库连接到应用，随后就可以让智能体查看代码库、实现变更、修复缺陷或创建 PR 多个会话可以同时运行，让不同任务并行推进",
-      "isTranslated": false
-    },
-    {
-      "title": "2026 FDE 应用现状与人才培养实践：AI 不缺 Demo，缺把 Demo 送进生产的人",
-      "titleZh": "2026 FDE 应用现状与人才培养实践：AI 不缺 Demo，缺把 Demo 送进生产的人",
-      "summary": "企业卡点已不在算法，而在系统集成、权限治理与组织责任闭环 FDE 岗位一年增长超 729%，反映 AI 落地重心正从模型能力转向工程化交付。企业卡点已不在算法，而在系统集成、权限治理与组织责任闭环 2026 年最值得注意的人才信号，不是某个岗位涨薪，而是某个岗位突然被大量招 Indeed 平台上，FDE 相关职位从 2025 年 4 月的 643 个涨到 2...。这说明 AI 公司投的不只是模型和产品，也包括 落地最后一段路上的人 2026 年 10 月，OpenAI 披露了一个半导体芯片验证项目。",
-      "originalSummary": "企业卡点已不在算法，而在系统集成、权限治理与组织责任闭环 FDE 岗位一年增长超 729%，反映 AI 落地重心正从模型能力转向工程化交付。企业卡点已不在算法，而在系统集成、权限治理与组织责任闭环 2026 年最值得注意的人才信号，不是某个岗位涨薪，而是某个岗位突然被大量招 Indeed 平台上，FDE 相关职位从 2025 年 4 月的 643 个涨到 2...。这说明 AI 公司投的不只是模型和产品，也包括 落地最后一段路上的人 2026 年 10 月，OpenAI 披露了一个半导体芯片验证项目。",
-      "url": "https://www.infoq.cn/article/qZhIygPwtDjKYIWiKkV8?utm_source=rss&utm_medium=article",
-      "source": "InfoQ 中文",
-      "region": "国内",
-      "publishedAt": "2026-12-25T12:00:00+00:00",
-      "tags": [
-        "软件工程",
-        "架构",
-        "AI",
-        "芯片"
-      ],
-      "analysisMethod": "article-text",
-      "sourceTextLength": 2182,
-      "summaryLength": 211,
-      "summaryQuality": "strong",
-      "readerTextZh": "FDE 岗位一年增长超 729%，反映 AI 落地重心正从模型能力转向工程化交付 DeployCo 等资本动作印证基础设施服务正规模化成型 企业卡点已不在算法，而在系统集成、权限治理与组织责任闭环 FDE 岗位一年增长超 729%，反映 AI 落地重心正从模型能力转向工程化交付 企业卡点已不在算法，而在系统集成、权限治理与组织责任闭环 2026 年最值得注意的人才信号，不是某个岗位涨薪，而是某个岗位突然被大量招 Indeed 平台上，FDE 相关职位从 2025 年 4 月的 643 个涨到 2026 年 4 月的 5330 个，一年同比增长约 729% 同一时期，OpenAI 联合 TPG 等机构发起 DeployCo，首期合计承诺出资约 40 亿美元 Anthropic 与黑石、Hellman & Friedman、高盛组建服务公司，据报道规模约 15 亿美元 但大多数企业真正卡住的，并不是招不到人 很多公司试点做了不少，token 烧了不少，Demo 看着也挺好，一到上线就推不动：真实数据要接、权限要过、流程要改、合规要审，还得有人为最终结果负责 这些活没有一件是模型自己能解决的 前不久，极客邦科技总编辑 赵钰莹在一场直播中导读了《FDE 应用现状研究报告》",
-      "isTranslated": false
-    },
-    {
-      "title": "AI 函数优化实战：提升输出质量，降低 89% 的推理成本 ｜ 技术实践",
-      "titleZh": "AI 函数优化实战：提升输出质量，降低 89% 的推理成本 ｜ 技术实践",
-      "summary": "点击下载 《GTM 领导者 AI 转型蓝图》白皮书，洞悉 Snowflake 一线转型实践与经过验证的方法论，重塑企业营销与销售引擎！。这些智能体优化算法利用评估反馈生成并测试不同的实现方案，减少手动调整 Prompt 的需求 基于用户提供的模型、评估数据、评分标准和预算，它会探索不同 Prompt、模型和函数实现方式的组合，并记录每种候选方案的质量和成...。在这一示例中， 经过优化的 Haiku 候选方案取得了 0.98 的验证评分，高于 Opus 基准方案的 0.95，同时推理成本降低了 89%。",
-      "originalSummary": "点击下载 《GTM 领导者 AI 转型蓝图》白皮书，洞悉 Snowflake 一线转型实践与经过验证的方法论，重塑企业营销与销售引擎！。这些智能体优化算法利用评估反馈生成并测试不同的实现方案，减少手动调整 Prompt 的需求 基于用户提供的模型、评估数据、评分标准和预算，它会探索不同 Prompt、模型和函数实现方式的组合，并记录每种候选方案的质量和成...。在这一示例中， 经过优化的 Haiku 候选方案取得了 0.98 的验证评分，高于 Opus 基准方案的 0.95，同时推理成本降低了 89%。",
-      "url": "https://www.infoq.cn/article/0bj5ZM8xwoCCOw2jbHEM?utm_source=rss&utm_medium=article",
-      "source": "InfoQ 中文",
-      "region": "国内",
-      "publishedAt": "2026-12-25T11:44:37+00:00",
-      "tags": [
-        "软件工程",
-        "架构",
-        "AI"
-      ],
-      "analysisMethod": "article-text",
-      "sourceTextLength": 4192,
-      "summaryLength": 212,
-      "summaryQuality": "strong",
-      "readerTextZh": "面对多种模型和 Prompt 选项，团队如何判断哪种配置能够以更低的成本满足质量要求？ 如何让 AI 投入转化为实实在在的营收增长？ 点击下载 《GTM 领导者 AI 转型蓝图》白皮书，洞悉 Snowflake 一线转型实践与经过验证的方法论，重塑企业营销与销售引擎！ 降低 AI 应用的成本，不应以牺牲业务所依赖的质量为代价 然而，面对多种模型和 Prompt 选项，团队如何判断哪种配置能够以更低的成本满足质量要求？ 以交友平台或客户服务应用等消息类应用为例 这类应用可以利用 Cortex AI Functions 总结对话并识别反复出现的主题，帮助团队改善服务，或为用户提供更精准的推荐 随着应用普及，消息数量从数千条增长至数千万条，团队既需要确保这些洞察具有实际价值，也需要控制生成洞察的成本",
-      "isTranslated": false
-    },
-    {
-      "title": "亚马逊云科技让 Aurora 直接同步到 S3 Tables",
-      "titleZh": "亚马逊云科技让 Aurora 直接同步到 S3 Tables",
-      "summary": "亚马逊云科技推出 Aurora PostgreSQL 与 S3 Tables 的集成预览 亚马逊云科技推出 Aurora PostgreSQL 与 S3 Tables 的集成预览 亚马逊云科技推出了 Amazon Aurora PostgreSQL 与 Ama...。该集成采用开放的 Apache Iceberg 格式，持续将数据从 Aurora PostgreSQL 复制到 S3 Tables，开发者无须自行构建和维护数据流水线 借助这项集成，你和你的 AI 智能体可以在业务数据发...。",
-      "originalSummary": "亚马逊云科技推出 Aurora PostgreSQL 与 S3 Tables 的集成预览 亚马逊云科技推出 Aurora PostgreSQL 与 S3 Tables 的集成预览 亚马逊云科技推出了 Amazon Aurora PostgreSQL 与 Ama...。该集成采用开放的 Apache Iceberg 格式，持续将数据从 Aurora PostgreSQL 复制到 S3 Tables，开发者无须自行构建和维护数据流水线 借助这项集成，你和你的 AI 智能体可以在业务数据发...。",
-      "url": "https://www.infoq.cn/article/xLfHDakU44Cfo2aMoBeN?utm_source=rss&utm_medium=article",
-      "source": "InfoQ 中文",
-      "region": "国内",
-      "publishedAt": "2026-12-25T11:00:00+00:00",
-      "tags": [
-        "软件工程",
-        "架构",
-        "AI",
-        "云计算"
-      ],
-      "analysisMethod": "article-text",
-      "sourceTextLength": 1437,
-      "summaryLength": 207,
-      "summaryQuality": "strong",
-      "readerTextZh": "亚马逊云科技推出 Aurora PostgreSQL 与 S3 Tables 的集成预览 亚马逊云科技推出 Aurora PostgreSQL 与 S3 Tables 的集成预览 亚马逊云科技推出了 Amazon Aurora PostgreSQL 与 Amazon S3 Tables 的全托管集成 ，目前处于预览阶段 该集成采用开放的 Apache Iceberg 格式，持续将数据从 Aurora PostgreSQL 复制到 S3 Tables，开发者无须自行构建和维护数据流水线 借助这项集成，你和你的 AI 智能体可以在业务数据发生变更后的几分钟内，将其与数据湖中的其他数据一并分析 例如，你可以使用几分钟前的数据生成仪表盘和报表 复制可按数据库、模式或表配置，并可选择排除个人身份信息等敏感数据 初始同步完成后，该集成使用变更数据捕获（CDC）持续捕获并复制插入、更新和删除操作 该集成支持 自动模式演进 ，可将模式变更自动同步到 S3 Tables，包括添加、删除或重命名列，以及新增表 数据复制到 S3 Tables 后，可以使用 Amazon Athena、Amazon Redshift、Amazon EMR、Aurora 或任何兼容 Apache Iceberg 的引擎进行查询，从而支持联机分析处理（OLAP） 负责该项目的亚马逊云科技软件开发经理 Dweep Sharma 在 LinkedIn 上强调，这项集成为开发者提供了开箱即用的解决方案， 免去自行构建 ETL 流水线的工作 ，同时尽量减少对主数据库的影响 据亚马逊云科技介绍，事务提交后，只需几分钟就能在目标端看到复制的数据 在一项独立测试中， Suzuky Ryo 报告称，集成创建后约 5 分钟便已启用 此后， INSERT 、 UPDATE 、 DELETE 操作以及新增无默认值列的变更，都能在不到两分钟内通过 Athena 查询看到 亚马逊云科技的集成可能是将 PostgreSQL 数据复制到 Amazon S3 Tables 最简单的方式，而 streambed 是一款提供类似功能的开源替代...",
-      "isTranslated": false
-    },
-    {
-      "title": "vivo 公布“耐用科技旗舰”Pro Max 新机外观细节，号称 5 大耐用科技加持",
-      "titleZh": "vivo 公布“耐用科技旗舰”Pro Max 新机外观细节，号称 5 大耐用科技加持",
-      "summary": "在今天（25 日）早些时候预告了一款“耐用科技旗舰”Pro Max 新机之后，vivo 随后又通过预告视频展示了这款新机的外观细节，并宣布其将拥有“5 大耐用科技”，硬核拉满。这款手机有望用上金属中框，配有凸起的圆形双摄模组，闪光灯下方还可以看到一个橙色圆点，不排除是控制灯光按键的可能。博主 @数码闲聊站 曾在 12 月 23 日发布一条爆料信息， 一款万级大电池新机主打抗摔耐用 ，屏幕不仅上了微晶玻璃，甚至给了同档唯一金属中框，暂定 1 月发布，“可以预订同档最强外围配置”。",
-      "originalSummary": "在今天（25 日）早些时候预告了一款“耐用科技旗舰”Pro Max 新机之后，vivo 随后又通过预告视频展示了这款新机的外观细节，并宣布其将拥有“5 大耐用科技”，硬核拉满。这款手机有望用上金属中框，配有凸起的圆形双摄模组，闪光灯下方还可以看到一个橙色圆点，不排除是控制灯光按键的可能。博主 @数码闲聊站 曾在 12 月 23 日发布一条爆料信息， 一款万级大电池新机主打抗摔耐用 ，屏幕不仅上了微晶玻璃，甚至给了同档唯一金属中框，暂定 1 月发布，“可以预订同档最强外围配置”。",
-      "url": "https://www.ithome.com/1/047/392.htm",
-      "source": "IT之家",
-      "region": "国内",
-      "publishedAt": "2026-12-25T04:04:29+00:00",
-      "tags": [
-        "国内科技",
-        "消费电子",
-        "硬件"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 410,
-      "summaryLength": 203,
-      "summaryQuality": "medium",
-      "readerTextZh": "在今天（25 日）早些时候预告了一款“耐用科技旗舰”Pro Max 新机之后，vivo 随后又通过预告视频展示了这款新机的外观细节，并宣布其将拥有“5 大耐用科技”，硬核拉满 这款手机有望用上金属中框，配有凸起的圆形双摄模组，闪光灯下方还可以看到一个橙色圆点，不排除是控制灯光按键的可能 除此之外，这款手机的其他信息暂时不得而知 vivo 官方没有公布新机的完整型号，IT之家小伙伴可以猜测一下 vivo 手机三大系列中，主打耐用的预计属于 Y 系列，目前最新型号为 Y600 系列 博主 @数码闲聊站 曾在 12 月 23 日发布一条爆料信息， 一款万级大电池新机主打抗摔耐用 ，屏幕不仅上了微晶玻璃，甚至给了同档唯一金属中框，暂定 1 月发布，“可以预订同档最强外围配置” 《 全新 Pro Max 来了，vivo“耐用科技旗舰”官宣 》",
-      "isTranslated": false
-    },
-    {
-      "title": "怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm",
-      "titleZh": "怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm",
-      "summary": "这期我想和大家分享两台我最近入手的 Palm OS 设备：IBM WorkPad 30C 与 Handspring Visor Prism。下面是电池仓，WorkPad 30C 使用两节 7 号电池供电 放入电池，机器自动开机，第一次进入系统需要像其他的 PDA 设备一样进行屏幕校准，日期，时间和地区设置 完成之后会进入 Palm OS 的主菜单，这个时候你...。而内置中文输入法支持中文拼音、首拼、笔画输入 在配置上，WorkPad 30C 和 Palm IIIx 并没有明显的区别：。",
-      "originalSummary": "这期我想和大家分享两台我最近入手的 Palm OS 设备：IBM WorkPad 30C 与 Handspring Visor Prism。下面是电池仓，WorkPad 30C 使用两节 7 号电池供电 放入电池，机器自动开机，第一次进入系统需要像其他的 PDA 设备一样进行屏幕校准，日期，时间和地区设置 完成之后会进入 Palm OS 的主菜单，这个时候你...。而内置中文输入法支持中文拼音、首拼、笔画输入 在配置上，WorkPad 30C 和 Palm IIIx 并没有明显的区别：。",
-      "url": "https://sspai.com/post/119962",
-      "source": "少数派",
-      "region": "国内",
-      "publishedAt": "2026-12-25T02:24:53+00:00",
-      "tags": [
-        "数字生活",
-        "软件工具"
-      ],
-      "analysisMethod": "article-text",
-      "sourceTextLength": 2674,
-      "summaryLength": 203,
-      "summaryQuality": "strong",
-      "readerTextZh": "这期我想和大家分享两台我最近入手的 Palm OS 设备：IBM WorkPad 30C 与 Handspring Visor Prism 查看全文 这期我想和大家分享两台我最近入手的 Palm OS 设备：IBM WorkPad 30C 与 Handspring Visor Prism 这期我想和大家分享两台我最近入手的 Palm OS 设备：IBM WorkPad 30C 与 Handspring Visor Prism 这期我想和大家分享两台我最近入手的 Palm OS 设备：IBM WorkPad 30C 与 Handspring Visor Prism Matrix 是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考 我们会不定期挑选 Matrix 最优质的文章，展示来自用户的最真实的体验和观点 在索尼 CLIE 那期 《怀旧手记》 中我和大家分享了搭载 Palm OS 的索尼 CLIE，同时也简单科普了一下 Palm 这期我想和大家分享两台我最近入手的 Palm OS 设备——IBM WorkPad 30C 与 Handspring Visor Prism，和索尼 CLIE 不同的是，二者与 Palm 的关系不只是使用 Palm OS 这么简单 先看 WorkPad，在 1996 年，Palm 发布了 PalmPilot 之后，当时还在做消费级 PC 的 IBM 也看中了 PDA 这个市场 和我们之前分享的索尼 CLIE 不同的是，IBM 并没有像索尼一样获得 Palm OS 的授权之后自己造机器 而是选择另外一个方案——OEM 贴牌 IBM 的 PDA 称为 WorkPad，这和 IBM 当时的笔记本电脑 ThinkPad 一样，电脑是「思考」，PDA 是「工具」 IBM 希望用户可以一边使用 ThinkPad 同时再配一台 WorkPad，在智能手机还没普及的千禧年实现随处办公、信息管理 而 WorkPad 的首款产品是发布于 1997 年的 WorkPad (8602-10U)，看 10U 的外观，不难发现很明显是同年由 Pa...",
-      "isTranslated": false
-    },
-    {
-      "title": "30 岁开始的养老计划，为了 80 岁还能独立拉屎",
-      "titleZh": "30 岁开始的养老计划，为了 80 岁还能独立拉屎",
-      "summary": "我们会不定期挑选 Matrix 最优质的文章，展示来自用户的最真实的体验和观点 AI 使用声明： 文章配图由 ChatGPT 改写或生成，文章内容由作者撰写，ChatGPT 修改整理后，由作者二次人工整理修改 前段时间出去徒步，在山上遇到一对夫妇，看着不太年轻...。研究人员从吸烟、饮酒、饮食、运动和体重五个方面对参与者的生活方式进行评分，估算他们从 50 岁开始，余下的人生中还有多少年可以不患癌症、心血管疾病和 2 型糖尿病 结果发现，五项中有四至五项符合低风险标准的女性，平均还有...。",
-      "originalSummary": "我们会不定期挑选 Matrix 最优质的文章，展示来自用户的最真实的体验和观点 AI 使用声明： 文章配图由 ChatGPT 改写或生成，文章内容由作者撰写，ChatGPT 修改整理后，由作者二次人工整理修改 前段时间出去徒步，在山上遇到一对夫妇，看着不太年轻...。研究人员从吸烟、饮酒、饮食、运动和体重五个方面对参与者的生活方式进行评分，估算他们从 50 岁开始，余下的人生中还有多少年可以不患癌症、心血管疾病和 2 型糖尿病 结果发现，五项中有四至五项符合低风险标准的女性，平均还有...。",
-      "url": "https://sspai.com/post/121231",
-      "source": "少数派",
-      "region": "国内",
-      "publishedAt": "2026-12-24T09:30:00+00:00",
-      "tags": [
-        "数字生活",
-        "软件工具",
-        "AI"
-      ],
-      "analysisMethod": "article-text",
-      "sourceTextLength": 2554,
-      "summaryLength": 211,
-      "summaryQuality": "strong",
-      "readerTextZh": "我想了半天，觉得无论如何，得能自己上厕所 查看全文 我想了半天，觉得无论如何，得能自己上厕所 我想了半天，觉得无论如何，得能自己上厕所 我想了半天，觉得无论如何，得能自己上厕所 Matrix 是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考 我们会不定期挑选 Matrix 最优质的文章，展示来自用户的最真实的体验和观点 AI 使用声明： 文章配图由 ChatGPT 改写或生成，文章内容由作者撰写，ChatGPT 修改整理后，由作者二次人工整理修改 前段时间出去徒步，在山上遇到一对夫妇，看着不太年轻，聊了聊才知道两个人都 70 多岁了 我相当惊讶，因为在我的印象里，五六十岁的徒步爱好者尚不算少，七十往上大多就没有这个能力了 后来想想，如果不是搭了话，我大概也就默认他们五六十岁了 这让我忍不住重新思考了一下我的退休计划 之前我所期待的生活大概和大多数人一样，工作三四十年直到退休，在体力耗尽之前还有机会探索一下工作之外的生活 大概六十多岁的时候出去玩玩，七十岁之后就在家颐养天年 但这对夫妇给我提了个醒：如果 70 岁不是「失能」的界限，那到底是什么年龄，或者什么标准，才能决定我的身体能力和活动范围？",
-      "isTranslated": false
-    },
-    {
-      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-      "titleZh": "Researchers Uncover披露安全风险",
-      "summary": "Cybersecurity、Hugging Face、According、JFrog发生安全事件或漏洞修复，涉及关键数字：40。从已有材料看，这不是孤立的标题变化，而是与安全、漏洞相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Researchers Uncover、Hugging Face Repositories Used、Test Attacks、AI Infrastructure发生AI 模型或智能体能力进展，涉及关键数字：40。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。",
-      "originalSummary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise vari...。According to JFrog, the campaign involves more than 40 systematically named repositories featuring malicious p...。",
-      "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-      "source": "The Hacker News",
-      "region": "国际",
-      "publishedAt": "2026-12-24T09:24:19+00:00",
-      "tags": [
-        "安全",
-        "漏洞",
-        "攻击",
-        "AI",
-        "软件工程"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 392,
-      "summaryLength": 313,
-      "summaryQuality": "medium",
-      "readerTextZh": "Cybersecurity、Hugging Face、According、JFrog发生安全事件或漏洞修复，涉及关键数字：40。从已有材料看，这不是孤立的标题变化，而是与安全、漏洞相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Researchers Uncover、Hugging Face Repositories Used、Test Attacks、AI Infrastructure发生AI 模型或智能体能力进展，涉及关键数字：40。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
       "isTranslated": true
     },
     {
@@ -998,6 +979,29 @@
       "summaryLength": 261,
       "summaryQuality": "medium",
       "readerTextZh": "Our、US-Mexic发生AI 模型或智能体能力进展。从已有材料看，这不是孤立的标题变化，而是与前沿研究、AI相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
+      "isTranslated": true
+    },
+    {
+      "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
+      "titleZh": "Centralize推进 AI 模型与应用能力",
+      "summary": "When、AWS Quick、For、Tableau发生AI 模型或智能体能力进展。从已有材料看，这不是孤立的标题变化，而是与AI、云计算相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Centralize、AWS Quick、BI发生AI 模型或智能体能力进展。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
+      "originalSummary": "When you centralize your dashboards in AWS Quick , your users don’t see the data pipelines。For teams bringing Tableau and Power BI dashboards to AWS Quick, migrating dashboards by hand is much slower t...。BI migration is available in Quick chat on the web and in the AWS Quick desktop app, wherever Quick agentic fe...。",
+      "url": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
+      "source": "AWS Machine Learning Blog",
+      "region": "国际",
+      "publishedAt": "2026-12-23T16:21:50+00:00",
+      "tags": [
+        "AI",
+        "云计算",
+        "工程",
+        "安全",
+        "软件工程"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 13553,
+      "summaryLength": 306,
+      "summaryQuality": "medium",
+      "readerTextZh": "When、AWS Quick、For、Tableau发生AI 模型或智能体能力进展。从已有材料看，这不是孤立的标题变化，而是与AI、云计算相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Centralize、AWS Quick、BI发生AI 模型或智能体能力进展。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
       "isTranslated": true
     }
   ]
