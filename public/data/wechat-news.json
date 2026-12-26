@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T18:19:46.087320+00:00",
-  "nextUpdate": "2026-12-26T06:19:46.087320+00:00",
+  "updatedAt": "2026-12-26T04:33:09.031154+00:00",
+  "nextUpdate": "2026-12-26T16:33:09.031154+00:00",
   "sources": [
     {
       "name": "InfoQ 中文公众号候选源",
@@ -76,6 +76,28 @@
   "errors": [],
   "items": [
     {
+      "title": "Pixel：一款用于开发可在终端内运行的像素级精准图形化应用的 React 工具包",
+      "titleZh": "Pixel：一款用于开发可在终端内运行的像素级精准图形化应用的 React 工具包",
+      "summary": "近日，zenbu-labs 公司发布了 Pixel，这是一个用于构建可直接在终端内运行的图形化应用程序的开源工具包 近日，zenbu-labs 公司发布了 Pixel，这是一个用于构建可直接在终端内运行的图形化应用程序的开源工具包 zenbu-labs 是一家...。该库已经在 npm 上以 @zenbu-labs/pixel 为包名发布，相关文档详见 pixelgui.com ，其定位是打破“终端只能渲染字符”这一长期以来的固有观念 Pixel 提供了一个由原生 Rust 渲染引擎...。",
+      "originalSummary": "近日，zenbu-labs 公司发布了 Pixel，这是一个用于构建可直接在终端内运行的图形化应用程序的开源工具包 近日，zenbu-labs 公司发布了 Pixel，这是一个用于构建可直接在终端内运行的图形化应用程序的开源工具包 zenbu-labs 是一家...。该库已经在 npm 上以 @zenbu-labs/pixel 为包名发布，相关文档详见 pixelgui.com ，其定位是打破“终端只能渲染字符”这一长期以来的固有观念 Pixel 提供了一个由原生 Rust 渲染引擎...。",
+      "url": "https://www.infoq.cn/article/ULVwZZPfiRdGxxHRyAru?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文深度",
+      "region": "中文技术深度",
+      "publishedAt": "2026-12-26T11:00:00+00:00",
+      "tags": [
+        "架构",
+        "软件工程",
+        "中文深度",
+        "开源"
+      ],
+      "analysisMethod": "article-text",
+      "sourceTextLength": 2182,
+      "summaryLength": 208,
+      "summaryQuality": "strong",
+      "readerTextZh": "近日，zenbu-labs 公司发布了 Pixel，这是一个用于构建可直接在终端内运行的图形化应用程序的开源工具包 近日，zenbu-labs 公司发布了 Pixel，这是一个用于构建可直接在终端内运行的图形化应用程序的开源工具包 zenbu-labs 是一家位于旧金山的开发者工具初创公司，也是终端浏览器项目的幕后推动者 近日，该公司发布了 Pixel，这是一个用于构建可直接在终端内运行的图形化应用程序的开源工具包 该库已经在 npm 上以 @zenbu-labs/pixel 为包名发布，相关文档详见 pixelgui.com ，其定位是打破“终端只能渲染字符”这一长期以来的固有观念 Pixel 提供了一个由原生 Rust 渲染引擎支持的 TypeScript React API 该引擎基于 kitty 图形协议 ，允许在终端中运行的程序显示真实的像素，而非 ASCII 近似图 它自带一个内置的 Chromium WebView 组件，因此，应用程序可以在其自身 UI 旁边嵌入真实的 Web 界面 该网站宣称，该工具可以实现 120 fps 的像素级精准渲染 该网站还宣传了 zenbu-labs 所称的“代理友好型”开发工具 这些工具是专为将终端作为控制界面的编码助手而设计的 项目可以通过单条命令快速搭建，支持的包管理器包括 npm、pnpm 和 bun： npm create @zenbu-labs/pixel@latest 该工具包支持基于 Apple Silicon 和英特尔处理器的 macOS，以及基于 arm64 和 x64 架构的 Linux",
+      "isTranslated": false
+    },
+    {
       "title": "SLM 生成式高并发推理引擎：延迟约束下的有效吞吐优化",
       "titleZh": "SLM 生成式高并发推理引擎：延迟约束下的有效吞吐优化",
       "summary": "搜索和推荐场景中想要使用语言模型提高在线效果，往往面临着在线极低延迟的约束，现有通用大模型推理引擎并非在这一延迟约束下设计，因此本文从「具有确定 decode 次数上界的请求」这一工作负载出发，重新设计在线执行路径：以静态 DAG 组织完整业务请求，结合 AO...。搜推场景下业界逐渐使用 SLM（Small Language Model， 小参数量语言模型0.5~1B），用于意图理解，相关性判断，生成式推荐等任务，这些模型保留 Decoder-only Transformer 和...。",
@@ -83,7 +105,7 @@
       "url": "https://tech.meituan.com/2026/10/15/Small-Language-Model-in-meituan.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-25T18:18:57.665007+00:00",
+      "publishedAt": "2026-12-26T04:32:23.951577+00:00",
       "tags": [
         "后端",
         "工程",
@@ -105,7 +127,7 @@
       "url": "https://tech.meituan.com/2026/10/22/LOOP-AutoResearch.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-25T18:18:56.997535+00:00",
+      "publishedAt": "2026-12-26T04:32:23.303067+00:00",
       "tags": [
         "后端",
         "工程",
@@ -128,7 +150,7 @@
       "url": "https://tech.meituan.com/2026/10/29/AI-Coding-IN-Distributed-Storage-System.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-25T18:18:56.353771+00:00",
+      "publishedAt": "2026-12-26T04:32:22.584946+00:00",
       "tags": [
         "后端",
         "工程",
@@ -150,7 +172,7 @@
       "url": "https://tech.meituan.com/2026/11/02/Meituan-LongCat-2.5.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-25T18:18:55.699007+00:00",
+      "publishedAt": "2026-12-26T04:32:21.942801+00:00",
       "tags": [
         "后端",
         "工程",
@@ -173,7 +195,7 @@
       "url": "https://tech.meituan.com/2026/11/10/Meituan-LongCat-2.5-Open-Source.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-25T18:18:55.046101+00:00",
+      "publishedAt": "2026-12-26T04:32:21.308862+00:00",
       "tags": [
         "后端",
         "工程",
@@ -196,7 +218,7 @@
       "url": "https://tech.meituan.com/2026/11/17/Agent-Evaluation-White-Paper-02.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-25T18:18:54.401864+00:00",
+      "publishedAt": "2026-12-26T04:32:20.674853+00:00",
       "tags": [
         "后端",
         "工程",
@@ -218,7 +240,7 @@
       "url": "https://tech.meituan.com/2026/11/18/Papers-EMNLP-2026.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-25T18:18:53.742319+00:00",
+      "publishedAt": "2026-12-26T04:32:20.028986+00:00",
       "tags": [
         "后端",
         "工程",
@@ -239,7 +261,7 @@
       "url": "https://tech.meituan.com/2026/11/26/Agent-RSI-practice-in-meituan.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-25T18:18:53.094578+00:00",
+      "publishedAt": "2026-12-26T04:32:19.392176+00:00",
       "tags": [
         "后端",
         "工程",
@@ -254,68 +276,112 @@
       "isTranslated": false
     },
     {
-      "title": "当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化",
-      "titleZh": "当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化",
-      "summary": "数据均标注公开出处，趋势判断属合理推演 本文整理自极客邦科技总编赵钰莹在 AICon 2026 北京站上的主题分享及同期发布的《2027 年 AI 趋势展望报告》。未来用户可能不再完全通过传统页面和搜索入口完成购物，而是让个人智能体根据需求筛选商品、比较价格并协助完成交易 • 金融 ：AI 已经参与策略研究、信息分析和部分授权交易执行。金蝶小微产品交付上线效率提升 50% 以上，费用审核释放了 20%–30% 的审单人力，采购三单匹配从小时级缩短到分钟级，AI 相关 SaaS 收入同比增长 10.3%（2026 年上半年）。",
-      "originalSummary": "数据均标注公开出处，趋势判断属合理推演 本文整理自极客邦科技总编赵钰莹在 AICon 2026 北京站上的主题分享及同期发布的《2027 年 AI 趋势展望报告》。未来用户可能不再完全通过传统页面和搜索入口完成购物，而是让个人智能体根据需求筛选商品、比较价格并协助完成交易 • 金融 ：AI 已经参与策略研究、信息分析和部分授权交易执行。金蝶小微产品交付上线效率提升 50% 以上，费用审核释放了 20%–30% 的审单人力，采购三单匹配从小时级缩短到分钟级，AI 相关 SaaS 收入同比增长 10.3%（2026 年上半年）。",
-      "url": "https://www.infoq.cn/article/BJiEjvfxoyjwTNU7Lu5q?utm_source=rss&utm_medium=article",
-      "source": "InfoQ 中文深度",
+      "title": "抵制A/ 从Git Repo做起 - 东风微鸣",
+      "titleZh": "抵制A/ 从Git Repo做起 - 东风微鸣",
+      "summary": "抵制A/ 从Git Repo做起，我的deClaude 实战：42 个 GitHub 仓库批量加盾 阅读全文 A/ 真是不做人，反人类，丧心病狂。代码库数小时内获得超过1700颗星，9000星项目llm.asm也改用该许可证 Sam McCandlish称，限制涵盖LLM预训练数据、分词器、模型架构、优化器和扩展，目的是减缓能力提升并降低危险模型扩散等风险。他表示内部研究模型不受限 Anthropic承认曾在不告知用户时削弱Claude响应，此次还伴随预训练推迟至少六周。",
+      "originalSummary": "抵制A/ 从Git Repo做起，我的deClaude 实战：42 个 GitHub 仓库批量加盾 阅读全文 A/ 真是不做人，反人类，丧心病狂。代码库数小时内获得超过1700颗星，9000星项目llm.asm也改用该许可证 Sam McCandlish称，限制涵盖LLM预训练数据、分词器、模型架构、优化器和扩展，目的是减缓能力提升并降低危险模型扩散等风险。他表示内部研究模型不受限 Anthropic承认曾在不告知用户时削弱Claude响应，此次还伴随预训练推迟至少六周。",
+      "url": "https://www.cnblogs.com/east4ming/p/24084168",
+      "source": "博客园技术文章",
       "region": "中文技术深度",
-      "publishedAt": "2026-12-25T18:00:00+00:00",
+      "publishedAt": "2026-12-26T04:20:00+00:00",
       "tags": [
-        "架构",
-        "软件工程",
+        "开发者",
+        "后端",
         "中文深度",
-        "AI"
+        "AI",
+        "开源"
       ],
       "analysisMethod": "article-text",
-      "sourceTextLength": 2638,
-      "summaryLength": 223,
-      "summaryQuality": "strong",
-      "readerTextZh": "AI正推动企业从售卖功能转向交付任务结果，商业逻辑与收费模式面临系统性重构 文章聚焦企业软件、零售电商、金融三大领域，揭示标准环节自动化对价值链的冲击，并延伸至组织与人才体系变革 数据均标注公开出处，趋势判断属合理推演 AI正推动企业从售卖功能转向交付任务结果，商业逻辑与收费模式面临系统性重构 数据均标注公开出处，趋势判断属合理推演 本文整理自极客邦科技总编赵钰莹在 AICon 2026 北京站上的主题分享及同期发布的《2027 年 AI 趋势展望报告》 趋势判断为推演，不构成投资或采购建议 当 AI 能够持续执行任务、跨系统协作，甚至承担一部分原本由人完成的业务，企业卖什么、怎么收费，岗位怎么分工、组织怎么协作，都在随之变化 本篇先看企业软件、零售电商、金融三个行业的商业逻辑，再进入企业内部，看岗位、流程、组织和人才体系的重构 过去企业软件的价值，主要体现在提供功能和工具 客户购买一套软件，再安排员工使用它完成工作 未来，当 AI 能够直接执行任务，客户的需求就可能从购买功能，逐步转向购买任务交付结果",
+      "sourceTextLength": 2544,
+      "summaryLength": 209,
+      "summaryQuality": "weak",
+      "readerTextZh": "【摘要】A/ 真是不做人，反人类，丧心病狂 抵制A/ 从Git Repo做起，我的deClaude 实战：42 个 GitHub 仓库批量加盾 阅读全文 A/ 真是不做人，反人类，丧心病狂 抵制A/ 从Git Repo做起，我的deClaude 实战：42 个 GitHub 仓库批量加盾 A/ 真是不做人，反人类，丧心病狂 抵制A/ 从Git Repo做起，我的deClaude 实战：42 个 GitHub 仓库批量加盾 “是时候抛弃Claude了！ ”Anthropic“对外封禁预训练，只供内部”引众怒 2026年12月，Anthropic宣布下一代Claude Opus拒绝协助外部用户进行大型语言模型预训练研究，但内部研究模型不受限，引发“内外双标”争议和抵制 Yann LeCun的“Time to declaude”带动 #DeClaude 运动，Stability AI创始人Emad Mostaque的调查显示，数百名用户表示取消Claude Ultra订阅 The Shop发布“MIT + NO CLAUDE”许可证，排除Anthropic及其爬虫、训练和评估管道等 代码库数小时内获得超过1700颗星，9000星项目llm.asm也改用该许可证 Sam McCandlish称，限制涵盖LLM预训练数据、分词器、模型架构、优化器和扩展，目的是减缓能力提升并降低危险模型扩散等风险 他表示内部研究模型不受限 Anthropic承认曾在不告知用户时削弱Claude响应，此次还伴随预训练推迟至少六周 公告最后敦促前沿开发者披露风险，并表示支持涵盖所有前沿开发者的法律 no-claude guard 详解：MITNC-1.0 与多层仓库防护 no-claude/guard （npm 包名 no-anthropic ，当前 v1.1.0）是一个零运行时依赖的 CLI / GitHub Action： soft 模式保留原许可证、只加技术屏蔽",
       "isTranslated": false
     },
     {
-      "title": "OpenAI 也给 Codex 划了禁区：原创 MIDI 一律不写，关掉新插件也没用——6 条证据 + 5 条自查",
-      "titleZh": "OpenAI 也给 Codex 划了禁区：原创 MIDI 一律不写，关掉新插件也没用——6 条证据 + 5 条自查",
-      "summary": "OpenAI 的 Sound 上线第二天，Codex 开始拒写原创 MIDI 和五线谱，关掉插件也没用。6 条证据，加 5 条今天就能测的自查 12 月 22 日，有人用 Codex 半小时里写了 6 首原创曲子，导出的都是可编辑的 MIDI。不到一小时，同一个对话里，它搜了一圈叫 audiogen 的工具，没找到，然后拒绝再写 12 月 24 日，同样的事大面积发生：同一个模型、同一个账号、同样的提示词，它开始回你一段「规则说明」 这些曲子全是原创的，跟版权...。",
-      "originalSummary": "OpenAI 的 Sound 上线第二天，Codex 开始拒写原创 MIDI 和五线谱，关掉插件也没用。6 条证据，加 5 条今天就能测的自查 12 月 22 日，有人用 Codex 半小时里写了 6 首原创曲子，导出的都是可编辑的 MIDI。不到一小时，同一个对话里，它搜了一圈叫 audiogen 的工具，没找到，然后拒绝再写 12 月 24 日，同样的事大面积发生：同一个模型、同一个账号、同样的提示词，它开始回你一段「规则说明」 这些曲子全是原创的，跟版权...。",
-      "url": "https://juejin.cn/post/7723117772741738536",
+      "title": "前端图片偏色踩坑实录：Display-P3、ICC 配置文件与 Canvas 导出 sRGB 避坑",
+      "titleZh": "前端图片偏色踩坑实录：Display-P3、ICC 配置文件与 Canvas 导出 sRGB 避坑",
+      "summary": "” 这不是 JPEG 质量参数设低了，而是典型的 广色域色彩空间（Display-P3 / AdobeRGB）在 Canvas 重编码时丢掉了 ICC 配置文件。把原图的 P3 像素数值原样塞进没有 ICC 标记的新图片里，浏览器默认按 sRGB 解释，饱和度自然直接塌掉一层。下面从底层原理到可复用代码，把前端图片色彩保真和统一转 sRGB 的坑一次理清 一、先复现根因：为什么 Canvas 导出会偷偷吞掉 ICC Profile 手机相册（尤其是 iPhone 拍摄的 HEIC / JPEG...。",
+      "originalSummary": "” 这不是 JPEG 质量参数设低了，而是典型的 广色域色彩空间（Display-P3 / AdobeRGB）在 Canvas 重编码时丢掉了 ICC 配置文件。把原图的 P3 像素数值原样塞进没有 ICC 标记的新图片里，浏览器默认按 sRGB 解释，饱和度自然直接塌掉一层。下面从底层原理到可复用代码，把前端图片色彩保真和统一转 sRGB 的坑一次理清 一、先复现根因：为什么 Canvas 导出会偷偷吞掉 ICC Profile 手机相册（尤其是 iPhone 拍摄的 HEIC / JPEG...。",
+      "url": "https://juejin.cn/post/7723142026289004571",
       "source": "掘金技术社区",
       "region": "中文技术深度",
-      "publishedAt": "2026-12-25T16:52:15+00:00",
+      "publishedAt": "2026-12-26T04:15:42+00:00",
       "tags": [
         "前端",
         "后端",
         "开发者",
-        "AI"
+        "硬件"
       ],
       "analysisMethod": "article-text",
-      "sourceTextLength": 2291,
-      "summaryLength": 188,
-      "summaryQuality": "weak",
-      "readerTextZh": "OpenAI 的 Sound 上线第二天，Codex 开始拒写原创 MIDI 和五线谱，关掉插件也没用 6 条证据，加 5 条今天就能测的自查 6 条证据，加 5 条今天就能测的自查 12 月 22 日，有人用 Codex 半小时里写了 6 首原创曲子，导出的都是可编辑的 MIDI 不到一小时，同一个对话里，它搜了一圈叫 audiogen 的工具，没找到，然后拒绝再写 12 月 24 日，同样的事大面积发生：同一个模型、同一个账号、同样的提示词，它开始回你一段「规则说明」 这些曲子全是原创的，跟版权没关系 12 月 23 日 OpenAI 上线音频生成工具 Sound 之后，Codex 和 ChatGPT 不再愿意用代码、MIDI、五线谱、tracker 文件来写音乐了 一位开发者在 Sol-6.2 上要 .xm / .mod tracker 音轨（给一个 16 MB 上限的复古游戏），收到的是这么一句： The current music-generation rules limit me to generating original music through the Sound tool, which outputs audio rather than editable XM patterns I can still build tracker software, synthesize individual instruments, and export notes you enter 翻成人话：规矩只让我用 Sound 生成音乐 我能帮你搭 tracker 软件、合成单个音色，但你得自己把音符填进去 还有更直白的 12 月中旬，一位 Pro 订阅者追问，它承认自己有这个能力： You're right that I have the technical capability",
+      "sourceTextLength": 3556,
+      "summaryLength": 205,
+      "summaryQuality": "strong",
+      "readerTextZh": "做电商后台、内容编辑器或相册上传功能时，前端同学常被设计师找上门：“我明明用 MacBook 和 iPhone 拍了一张饱和度很鲜艳的红花商品图，为什么经你网页压缩上传后，画面整块发灰发暗？ ” 这不是 做电商后台、内容编辑器或相册上传功能时，前端同学常被设计师找上门：“我明明用 MacBook 和 iPhone 拍了一张饱和度很鲜艳的红花商品图，为什么经你网页压缩上传后，画面整块发灰发暗？ ” 这不是 JPEG 质量参数设低了，而是典型的 广色域色彩空间（Display-P3 / AdobeRGB）在 Canvas 重编码时丢掉了 ICC 配置文件 把原图的 P3 像素数值原样塞进没有 ICC 标记的新图片里，浏览器默认按 sRGB 解释，饱和度自然直接塌掉一层 下面从底层原理到可复用代码，把前端图片色彩保真和统一转 sRGB 的坑一次理清 一、先复现根因：为什么 Canvas 导出会偷偷吞掉 ICC Profile 手机相册（尤其是 iPhone 拍摄的 HEIC / JPEG）和 Mac 屏幕截图大多内嵌了 Display P3 的 ICC Profile 当你走常规流程把图片画到 2D Canvas 再 toBlob() 导出时，浏览器解码器会把颜色转换到 Canvas 上下文的 colorSpace （默认 srgb ），但导出编码出来的二进制 Blob 默认不携带任何 ICC Profile 段 如果你的业务里直接对 ImageData 做了像素级处理，或者在 Safari / Chrome 不同版本里混用了广色域源图和默认 sRGB 画布，肉眼就能看出明显的偏灰或偏橙 在编写前端压缩器之前，可以先在 JS 里快速探测 JPEG 是否内嵌了非 sRGB 的 ICC 标记： export async function detectJpegIccName ( blob: Blob ): Promise string | null > { const buf = new Uint8Array ( await blob. slice ( 0 , 65536 )...",
       "isTranslated": false
     },
     {
-      "title": "实验七 - Balena",
-      "titleZh": "实验七 - Balena",
-      "summary": "【摘要】实验七 任务4 task4.c源代码 点击查看代码 #include #include #define N 10 typedef struct { char isbn[20]。else { if(d1.day 运行测试截图 #include #include #define MAX_USERNAME_LEN 20 #define MAX_PASSWORD_LEN 64 enum Role {a...。i 运行测试截图 #include #include typedef struct { char name[20]。",
-      "originalSummary": "【摘要】实验七 任务4 task4.c源代码 点击查看代码 #include #include #define N 10 typedef struct { char isbn[20]。else { if(d1.day 运行测试截图 #include #include #define MAX_USERNAME_LEN 20 #define MAX_PASSWORD_LEN 64 enum Role {a...。i 运行测试截图 #include #include typedef struct { char name[20]。",
-      "url": "https://www.cnblogs.com/balena/p/24077709",
+      "title": "P1807 最长路 题解 - huan9178",
+      "titleZh": "P1807 最长路 题解 - huan9178",
+      "summary": "【摘要】#题目链接 P1807 最长路 题目描述 设 \\(G\\) 为有 \\(n\\) 个顶点的带权有向无环图，\\(G\\) 中各顶点的编号为 \\(1\\) 到 \\(n\\)，请设计算法，计算图 \\(G\\) 中 \\(1, n\\) 间的最长路径。输入格式 输入的第一行有两个整数，分别代表图的点数 \\(n\\) 和边数 阅读全文。",
+      "originalSummary": "【摘要】#题目链接 P1807 最长路 题目描述 设 \\(G\\) 为有 \\(n\\) 个顶点的带权有向无环图，\\(G\\) 中各顶点的编号为 \\(1\\) 到 \\(n\\)，请设计算法，计算图 \\(G\\) 中 \\(1, n\\) 间的最长路径。输入格式 输入的第一行有两个整数，分别代表图的点数 \\(n\\) 和边数 阅读全文。",
+      "url": "https://www.cnblogs.com/huan9178/p/24083997",
       "source": "博客园技术文章",
       "region": "中文技术深度",
-      "publishedAt": "2026-12-25T15:44:00+00:00",
+      "publishedAt": "2026-12-26T03:46:00+00:00",
       "tags": [
         "开发者",
         "后端",
         "中文深度"
       ],
-      "analysisMethod": "article-text",
-      "sourceTextLength": 3565,
-      "summaryLength": 197,
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 158,
+      "summaryLength": 95,
       "summaryQuality": "weak",
-      "readerTextZh": "【摘要】实验七 任务4 task4.c源代码 点击查看代码 #include #include #define N 10 typedef struct { char isbn[20] // isbn号 char name[80] // 书名 char author[8 阅读全文 实验七 任务4 task4.c源代码 点击查看代码 #include #include #define N 10 typedef struct { char isbn[20] // 书名 c 实验七 任务4 task4.c源代码 点击查看代码 #include #include #define N 10 typedef struct { char isbn[20] // 书名 c #include #include #define N 10 typedef struct { char isbn[20] // 书名 char author[80] // 作者 double sales_price // 售价 int sales_count",
+      "readerTextZh": "【摘要】#题目链接 P1807 最长路 题目描述 设 \\(G\\) 为有 \\(n\\) 个顶点的带权有向无环图，\\(G\\) 中各顶点的编号为 \\(1\\) 到 \\(n\\)，请设计算法，计算图 \\(G\\) 中 \\(1, n\\) 间的最长路径 输入格式 输入的第一行有两个整数，分别代表图的点数 \\(n\\) 和边数 阅读全文",
+      "isTranslated": false
+    },
+    {
+      "title": "不是替代品，是对手：Vane.Rpc 用 152 字节跑出最高 3.3× 吞吐、内存分配低至 1/6.4 - 风云",
+      "titleZh": "不是替代品，是对手：Vane.Rpc 用 152 字节跑出最高 3.3× 吞吐、内存分配低至 1/6.4 - 风云",
+      "summary": "【摘要】同一台机器、同一份业务：Vane.Rpc 对 StreamJsonRpc 吞吐 3.30×、客户端分配 1/6.4。对 gRPC 64 KiB 吞吐 5.07×。对 HTTP-STJ 4 KiB 吞吐 1.34×、分配 1/2.89。",
+      "originalSummary": "【摘要】同一台机器、同一份业务：Vane.Rpc 对 StreamJsonRpc 吞吐 3.30×、客户端分配 1/6.4。对 gRPC 64 KiB 吞吐 5.07×。对 HTTP-STJ 4 KiB 吞吐 1.34×、分配 1/2.89。",
+      "url": "https://www.cnblogs.com/netcasewqs/p/24083385",
+      "source": "博客园技术文章",
+      "region": "中文技术深度",
+      "publishedAt": "2026-12-26T02:35:00+00:00",
+      "tags": [
+        "开发者",
+        "后端",
+        "中文深度",
+        "云计算"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 162,
+      "summaryLength": 84,
+      "summaryQuality": "weak",
+      "readerTextZh": "【摘要】同一台机器、同一份业务：Vane.Rpc 对 StreamJsonRpc 吞吐 3.30×、客户端分配 1/6.4 对 gRPC 64 KiB 吞吐 5.07× 对 HTTP-STJ 4 KiB 吞吐 1.34×、分配 1/2.89 对 RestSharp 并发 2.29×、分配 0.12×",
+      "isTranslated": false
+    },
+    {
+      "title": "父子模块项目中新增子模块导致控制器 404 的典型场景 - 浮丶尘",
+      "titleZh": "父子模块项目中新增子模块导致控制器 404 的典型场景 - 浮丶尘",
+      "summary": "【摘要】现象 在 Spring Boot 父子模块项目中，新建了一个子模块并编写了 Controller。父模块的 已经包含该子模块，Maven 能正常识别和编译，但启动应用后访问该 Controller 仍然返回 404。（类加载和RequestMaperring都已配置） 根因 父模 阅读全文。",
+      "originalSummary": "【摘要】现象 在 Spring Boot 父子模块项目中，新建了一个子模块并编写了 Controller。父模块的 已经包含该子模块，Maven 能正常识别和编译，但启动应用后访问该 Controller 仍然返回 404。（类加载和RequestMaperring都已配置） 根因 父模 阅读全文。",
+      "url": "https://www.cnblogs.com/jiangrunjian/p/24083133",
+      "source": "博客园技术文章",
+      "region": "中文技术深度",
+      "publishedAt": "2026-12-26T01:35:00+00:00",
+      "tags": [
+        "开发者",
+        "后端",
+        "中文深度"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 149,
+      "summaryLength": 127,
+      "summaryQuality": "weak",
+      "readerTextZh": "【摘要】现象 在 Spring Boot 父子模块项目中，新建了一个子模块并编写了 Controller 父模块的 已经包含该子模块，Maven 能正常识别和编译，但启动应用后访问该 Controller 仍然返回 404 （类加载和RequestMaperring都已配置） 根因 父模 阅读全文",
       "isTranslated": false
     },
     {
@@ -338,6 +404,27 @@
       "summaryLength": 128,
       "summaryQuality": "weak",
       "readerTextZh": "【摘要】这篇博客希望以代码任务为例，讨论在 LLM 后训练场景下，如何让 RL 过程更可靠 但是不讨论任何 RL 算法和 infra 优化，我也不懂这些（）只从纯数据角度出发，纯工程 写完后，发现不只适用于 RL，也适用于 sft（） （纯个人总结，里面可能包含很多不成熟的地方和幻觉，以及适用性很有限的 阅读全文",
+      "isTranslated": false
+    },
+    {
+      "title": "单ISO双证书可启动镜像制作原理和规范 - 吕了了",
+      "titleZh": "单ISO双证书可启动镜像制作原理和规范 - 吕了了",
+      "summary": "【摘要】单ISO双证书可启动镜像制作原理和规范 单 ISO 双证书可启动镜像技术是我首创的技术，并首先应用于素PE（SuPE） https://su-pe.top 下面我将详细的给出这个技术的具体原理和单 ISO 双证书可启动镜像制作规范。根据可启动光盘的 El Torito 规范，ISO 映像文件的引导 阅读全文。",
+      "originalSummary": "【摘要】单ISO双证书可启动镜像制作原理和规范 单 ISO 双证书可启动镜像技术是我首创的技术，并首先应用于素PE（SuPE） https://su-pe.top 下面我将详细的给出这个技术的具体原理和单 ISO 双证书可启动镜像制作规范。根据可启动光盘的 El Torito 规范，ISO 映像文件的引导 阅读全文。",
+      "url": "https://www.cnblogs.com/swodni/p/24080364",
+      "source": "博客园技术文章",
+      "region": "中文技术深度",
+      "publishedAt": "2026-12-25T14:29:00+00:00",
+      "tags": [
+        "开发者",
+        "后端",
+        "中文深度"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 159,
+      "summaryLength": 134,
+      "summaryQuality": "weak",
+      "readerTextZh": "【摘要】单ISO双证书可启动镜像制作原理和规范 单 ISO 双证书可启动镜像技术是我首创的技术，并首先应用于素PE（SuPE） https://su-pe.top 下面我将详细的给出这个技术的具体原理和单 ISO 双证书可启动镜像制作规范 根据可启动光盘的 El Torito 规范，ISO 映像文件的引导 阅读全文",
       "isTranslated": false
     },
     {
@@ -385,49 +472,6 @@
       "isTranslated": false
     },
     {
-      "title": "dev-board：用 Vue3 + Express + SQLite 写了套本地开发台账，还带 47 个工具的 MCP Server - 魔狼再世",
-      "titleZh": "dev-board：用 Vue3 + Express + SQLite 写了套本地开发台账，还带 47 个工具的 MCP Server - 魔狼再世",
-      "summary": "【摘要】dev-board：用 Vue3 + Express + SQLite 写了套本地开发台账，还带 47 个工具的 MCP Server 最近一直在用好几个 AI 会话一起推一个 Godot 项目，计划和 Bug 越来越多，需求台账、计划文档、测试记录散...。",
-      "originalSummary": "【摘要】dev-board：用 Vue3 + Express + SQLite 写了套本地开发台账，还带 47 个工具的 MCP Server 最近一直在用好几个 AI 会话一起推一个 Godot 项目，计划和 Bug 越来越多，需求台账、计划文档、测试记录散...。",
-      "url": "https://www.cnblogs.com/mlzs/p/24080038",
-      "source": "博客园技术文章",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-25T12:14:00+00:00",
-      "tags": [
-        "开发者",
-        "后端",
-        "中文深度",
-        "AI"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 159,
-      "summaryLength": 102,
-      "summaryQuality": "weak",
-      "readerTextZh": "【摘要】dev-board：用 Vue3 + Express + SQLite 写了套本地开发台账，还带 47 个工具的 MCP Server 最近一直在用好几个 AI 会话一起推一个 Godot 项目，计划和 Bug 越来越多，需求台账、计划文档、测试记录散在 Markdown 里，改着改着就对不上了：哪 阅读全文",
-      "isTranslated": false
-    },
-    {
-      "title": "MQTT 订阅体系 | Topic 生命周期治理 - IT规划师",
-      "titleZh": "MQTT 订阅体系 | Topic 生命周期治理 - IT规划师",
-      "summary": "【摘要】先给结论：能不能退役，只看写入侧改不改得动。真正容易出事的不是改名，是跟着改的那条 ACL——四万七千条订阅被一次 deny 断掉，就是这么来的。改名本身要动固件、服务、鉴权、规则引擎、下游存储五处，这五处里任何一处的动作都要有人签字，否则它就不算变更，只算某个人手快 阅读全文。",
-      "originalSummary": "【摘要】先给结论：能不能退役，只看写入侧改不改得动。真正容易出事的不是改名，是跟着改的那条 ACL——四万七千条订阅被一次 deny 断掉，就是这么来的。改名本身要动固件、服务、鉴权、规则引擎、下游存储五处，这五处里任何一处的动作都要有人签字，否则它就不算变更，只算某个人手快 阅读全文。",
-      "url": "https://www.cnblogs.com/hugogoos/p/24013082",
-      "source": "博客园技术文章",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-25T10:31:00+00:00",
-      "tags": [
-        "开发者",
-        "后端",
-        "中文深度"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 159,
-      "summaryLength": 122,
-      "summaryQuality": "weak",
-      "readerTextZh": "【摘要】先给结论：能不能退役，只看写入侧改不改得动 真正容易出事的不是改名，是跟着改的那条 ACL——四万七千条订阅被一次 deny 断掉，就是这么来的 改名本身要动固件、服务、鉴权、规则引擎、下游存储五处，这五处里任何一处的动作都要有人签字，否则它就不算变更，只算某个人手快 阅读全文",
-      "isTranslated": false
-    },
-    {
       "title": "开源 Python 库 Badgers 用因果图模拟数据质量问题",
       "titleZh": "开源 Python 库 Badgers 用因果图模拟数据质量问题",
       "summary": "前一种情况下，受温度影响的其他变量也可能跟着变化。德国弗劳恩霍夫实验软件工程研究所的 Julien Siebert 为开源 Python 库 Badgers 增加了因果图支持，让测试人员可以分别。我们倡导开源协作，以内容为核心，并以 AI 提升知识的获取与创作效率，围绕智库、造物与交流形成实践闭环，让开发者在同一生态中发现项目、应用方案并与社区共建 OSCHINA.NET 是面向开发者的开源与 AI 生态社区。",
@@ -472,27 +516,6 @@
       "isTranslated": false
     },
     {
-      "title": "Sandbox 或成为 Agent 生态标配，且自建是唯一选择 - i'm老土豆",
-      "titleZh": "Sandbox 或成为 Agent 生态标配，且自建是唯一选择 - i'm老土豆",
-      "summary": "【摘要】如今 Skills、RAG，甚至 Harness 这些技术大家已经熟悉了，而 Sandbox 正在成为下一个熟悉的话题。只因 Agent 不再只是聊天和调用工具/API，它可以生产代码、操作各种外部设备，可以完成复杂闭环的工作流程了。实际上现在很多地方已经在用了例如 Workbuddy。",
-      "originalSummary": "【摘要】如今 Skills、RAG，甚至 Harness 这些技术大家已经熟悉了，而 Sandbox 正在成为下一个熟悉的话题。只因 Agent 不再只是聊天和调用工具/API，它可以生产代码、操作各种外部设备，可以完成复杂闭环的工作流程了。实际上现在很多地方已经在用了例如 Workbuddy。",
-      "url": "https://www.cnblogs.com/xguo/p/24078817",
-      "source": "博客园技术文章",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-25T09:05:00+00:00",
-      "tags": [
-        "开发者",
-        "后端",
-        "中文深度"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 161,
-      "summaryLength": 128,
-      "summaryQuality": "weak",
-      "readerTextZh": "【摘要】如今 Skills、RAG，甚至 Harness 这些技术大家已经熟悉了，而 Sandbox 正在成为下一个熟悉的话题 只因 Agent 不再只是聊天和调用工具/API，它可以生产代码、操作各种外部设备，可以完成复杂闭环的工作流程了 实际上现在很多地方已经在用了例如 Workbuddy",
-      "isTranslated": false
-    },
-    {
       "title": "ZSvirt 1.2.0 发布｜自定义多国语言，首次对接 Veeam 与 Commvault，超融合能力升级",
       "titleZh": "ZSvirt 1.2.0 发布｜自定义多国语言，首次对接 Veeam 与 Commvault，超融合能力升级",
       "summary": "ZSvirt 开源以来，我们陆续收到来自世界各地的留言，许多朋友都在问 ZSvirt 能否支持当地的语言。今天，ZSvirt 1.2.0 正式发布。新版还首次对接了 Veeam 和 Commvault 两款第三方备份软件。",
@@ -511,29 +534,6 @@
       "summaryLength": 94,
       "summaryQuality": "weak",
       "readerTextZh": "ZSvirt 开源以来，我们陆续收到来自世界各地的留言，许多朋友都在问 ZSvirt 能否支持当地的语言 今天，ZSvirt 1.2.0 正式发布 有了自定义多国语言包，即使你熟悉的语言还不在列表里，也可以自己动手加上 新版还首次对接了 Veeam 和 Commvault 两款第三方备份软件",
-      "isTranslated": false
-    },
-    {
-      "title": "一张路由表，九种介质：20 字节帧头，把 RPC 的黑盒拆开 - 风云",
-      "titleZh": "一张路由表，九种介质：20 字节帧头，把 RPC 的黑盒拆开 - 风云",
-      "summary": "【摘要】很多内部 RPC 的“安全”其实是“不可观测”。Vane.Rpc 1.1 把 REST/HTTP、JSON-RPC 2.0、帧协议三类协议入口压到一张路由表，帧协议再跑在 TCP、TLS/TCP、进程内、命名管道、UDS、HTTP、WebSocket、UDP、QUIC...。",
-      "originalSummary": "【摘要】很多内部 RPC 的“安全”其实是“不可观测”。Vane.Rpc 1.1 把 REST/HTTP、JSON-RPC 2.0、帧协议三类协议入口压到一张路由表，帧协议再跑在 TCP、TLS/TCP、进程内、命名管道、UDS、HTTP、WebSocket、UDP、QUIC...。",
-      "url": "https://www.cnblogs.com/netcasewqs/p/24078786",
-      "source": "博客园技术文章",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-25T09:01:00+00:00",
-      "tags": [
-        "开发者",
-        "后端",
-        "中文深度",
-        "安全",
-        "云计算"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 162,
-      "summaryLength": 107,
-      "summaryQuality": "weak",
-      "readerTextZh": "【摘要】很多内部 RPC 的“安全”其实是“不可观测” Vane.Rpc 1.1 把 REST/HTTP、JSON-RPC 2.0、帧协议三类协议入口压到一张路由表，帧协议再跑在 TCP、TLS/TCP、进程内、命名管道、UDS、HTTP、WebSocket、UDP、QUIC 九种介质上",
       "isTranslated": false
     },
     {
