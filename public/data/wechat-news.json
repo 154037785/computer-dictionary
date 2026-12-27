@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T17:19:06.456773+00:00",
-  "nextUpdate": "2026-12-27T05:19:06.456773+00:00",
+  "updatedAt": "2026-12-27T04:14:12.763868+00:00",
+  "nextUpdate": "2026-12-27T16:14:12.763868+00:00",
   "sources": [
     {
       "name": "InfoQ 中文公众号候选源",
@@ -76,26 +76,26 @@
   "errors": [],
   "items": [
     {
-      "title": "复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash",
-      "titleZh": "复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash",
-      "summary": "据了解，Ling-3.3-flash 已完成对平头哥真武系列 AI 芯片的适配 据了解，Ling-3.3-flash 已完成对平头哥真武系列 AI 芯片的适配 当 AI 开始接手越来越复杂的工作，一款模型到底好不好用，需要考虑的因素也越来越多 过去，开发者更多...。如今，当 Agent 需要连续工作数小时，在多个应用之间调用工具、阅读大量文档、修改代码并反复验证结果时，模型的任务完成质量、Token 消耗、响应速度，乃至出错后的纠正能力，都会直接影响最终的使用体验和成本 这也给一直...。",
-      "originalSummary": "据了解，Ling-3.3-flash 已完成对平头哥真武系列 AI 芯片的适配 据了解，Ling-3.3-flash 已完成对平头哥真武系列 AI 芯片的适配 当 AI 开始接手越来越复杂的工作，一款模型到底好不好用，需要考虑的因素也越来越多 过去，开发者更多...。如今，当 Agent 需要连续工作数小时，在多个应用之间调用工具、阅读大量文档、修改代码并反复验证结果时，模型的任务完成质量、Token 消耗、响应速度，乃至出错后的纠正能力，都会直接影响最终的使用体验和成本 这也给一直...。",
-      "url": "https://www.infoq.cn/article/2OXBHwpRX0p9QPiGV1Te?utm_source=rss&utm_medium=article",
+      "title": "Cloudsmith 发布面向智能体技能治理的 AI 技能注册表",
+      "titleZh": "Cloudsmith 发布面向智能体技能治理的 AI 技能注册表",
+      "summary": "Cloudsmith 发布 AI 技能注册表，将智能体技能与 Claude 插件作为带版本的包类型进行托管、缓存和治理 Cloudsmith 发布 AI 技能注册表，将智能体技能与 Claude 插件作为带版本的包类型进行托管、缓存和治理 在 11 月份的 K...。Futurum Group 引用了一项调查数据：44.7% 的决策者将“缺少治理和控制基础设施”列为扩大 AI 应用的三大障碍之一 对于已经在使用智能体技能的团队，可以从 Cloudsmith 的 AI 技能注册表文档入...。",
+      "originalSummary": "Cloudsmith 发布 AI 技能注册表，将智能体技能与 Claude 插件作为带版本的包类型进行托管、缓存和治理 Cloudsmith 发布 AI 技能注册表，将智能体技能与 Claude 插件作为带版本的包类型进行托管、缓存和治理 在 11 月份的 K...。Futurum Group 引用了一项调查数据：44.7% 的决策者将“缺少治理和控制基础设施”列为扩大 AI 应用的三大障碍之一 对于已经在使用智能体技能的团队，可以从 Cloudsmith 的 AI 技能注册表文档入...。",
+      "url": "https://www.infoq.cn/article/aBUev7R3SXzZWBYyreK4?utm_source=rss&utm_medium=article",
       "source": "InfoQ 中文深度",
       "region": "中文技术深度",
-      "publishedAt": "2026-12-26T17:54:43+00:00",
+      "publishedAt": "2026-12-27T11:00:00+00:00",
       "tags": [
         "架构",
         "软件工程",
         "中文深度",
         "AI",
-        "芯片"
+        "云计算"
       ],
       "analysisMethod": "article-text",
-      "sourceTextLength": 1888,
+      "sourceTextLength": 2181,
       "summaryLength": 205,
       "summaryQuality": "strong",
-      "readerTextZh": "据了解，Ling-3.3-flash 已完成对平头哥真武系列 AI 芯片的适配 据了解，Ling-3.3-flash 已完成对平头哥真武系列 AI 芯片的适配 当 AI 开始接手越来越复杂的工作，一款模型到底好不好用，需要考虑的因素也越来越多 过去，开发者更多关注模型能否回答一道数学题、写出一段正确的代码 如今，当 Agent 需要连续工作数小时，在多个应用之间调用工具、阅读大量文档、修改代码并反复验证结果时，模型的任务完成质量、Token 消耗、响应速度，乃至出错后的纠正能力，都会直接影响最终的使用体验和成本 这也给一直以推理效率和性价比为主要卖点的 Flash 系列模型提出了新的要求 12 月 26 日，蚂蚁百灵正式发布并开源新一代原生多模态模型 Ling-3.3-flash，重点升级了复杂智能体任务执行、多模态理解和长上下文推理能力 开源地址： https://huggingface.co/inclusionAI/Ling-3.3-flash 与上一代 Ling-3.2-flash 相比，新模型依然采用混合专家（MoE）架构，总参数量为 5600 亿，每个 Token 激活 250 亿参数，支持 100 万 Token 上下文，可原生处理文本、图像和视频输入 在参数规模没有扩大的情况下，Ling-3.3-flash 在第三方评测机构 Artificial Analysis（AA）的最新智能指数（Intelligence Index v5.1.1）中，综合得分从上一代的 30 分提升至 41 分 按照蚂蚁公布的发布时排名，其位居全球开放权重模型第二、开源 Flash 模型第一 与此同时，根据 Artificial Analysis 的评测数据，Ling-3.3-flash 在该智能指数测试中的单任务平均输出 Token 数，从上一代的 26.7 万降至 19.5 万，减少约 27% 这也是此次升级中值得关注的一点——模型在取得更高评测成绩的同时，完成测试所需要的输出 Token 反而更少了 对于需要跨应用执行任务的 Agent 来说，一项看似简单的工作，背后可...",
+      "readerTextZh": "Cloudsmith 发布 AI 技能注册表，将智能体技能与 Claude 插件作为带版本的包类型进行托管、缓存和治理 Cloudsmith 发布 AI 技能注册表，将智能体技能与 Claude 插件作为带版本的包类型进行托管、缓存和治理 在 11 月份的 KubeCon 大会上，Cloudsmith 宣布 推出 AI Skills 注册表，以版本化软件包类型的形式托管、缓存和治理智能体技能及 Claude 插件 平台团队可以通过该功能代理可信的 GitHub 代码仓库，可按名称和版本屏蔽单个技能或特定发布版本，还能将技能拉取记录与其他工件纳入同一条审计链路 Cloudsmith 认为这个问题和早期云原生落地时遇到的困境如出一辙 一个技能包含 SKILL.md 文件以及智能体运行所需的脚本、引用资源和模板 这些技能通过 Slack、邮件、谷歌网盘、Git 仓库和社区目录等渠道共享 分析师、运维人员等非开发人员也在编写技能 不同渠道有着各自的发布、版本管理与访问权限体系，导致很多企业无法说清智能体拉取了哪些技能、使用的是哪个版本 智能体会执行技能里的指令与脚本，并且通常复用智能体自己已有的权限 Cloudsmith 认为，未经审查的技能与未经审核的开源依赖面临同样的风险，可能引发数据泄露、执行非预期命令等问题 Cloudsmith 将每个技能 视为 一组文件包，像管理其他软件包一样管理它们",
       "isTranslated": false
     },
     {
@@ -106,7 +106,7 @@
       "url": "https://tech.meituan.com/2026/10/15/Small-Language-Model-in-meituan.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-26T17:18:25.237183+00:00",
+      "publishedAt": "2026-12-27T04:13:34.066990+00:00",
       "tags": [
         "后端",
         "工程",
@@ -128,7 +128,7 @@
       "url": "https://tech.meituan.com/2026/10/22/LOOP-AutoResearch.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-26T17:18:24.643554+00:00",
+      "publishedAt": "2026-12-27T04:13:33.464804+00:00",
       "tags": [
         "后端",
         "工程",
@@ -151,7 +151,7 @@
       "url": "https://tech.meituan.com/2026/10/29/AI-Coding-IN-Distributed-Storage-System.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-26T17:18:24.062720+00:00",
+      "publishedAt": "2026-12-27T04:13:32.870459+00:00",
       "tags": [
         "后端",
         "工程",
@@ -173,7 +173,7 @@
       "url": "https://tech.meituan.com/2026/11/02/Meituan-LongCat-2.5.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-26T17:18:23.486161+00:00",
+      "publishedAt": "2026-12-27T04:13:32.279860+00:00",
       "tags": [
         "后端",
         "工程",
@@ -196,7 +196,7 @@
       "url": "https://tech.meituan.com/2026/11/10/Meituan-LongCat-2.5-Open-Source.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-26T17:18:22.905996+00:00",
+      "publishedAt": "2026-12-27T04:13:31.694590+00:00",
       "tags": [
         "后端",
         "工程",
@@ -219,7 +219,7 @@
       "url": "https://tech.meituan.com/2026/11/17/Agent-Evaluation-White-Paper-02.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-26T17:18:22.331455+00:00",
+      "publishedAt": "2026-12-27T04:13:31.107766+00:00",
       "tags": [
         "后端",
         "工程",
@@ -241,7 +241,7 @@
       "url": "https://tech.meituan.com/2026/11/18/Papers-EMNLP-2026.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-26T17:18:21.737985+00:00",
+      "publishedAt": "2026-12-27T04:13:30.510110+00:00",
       "tags": [
         "后端",
         "工程",
@@ -262,7 +262,7 @@
       "url": "https://tech.meituan.com/2026/11/26/Agent-RSI-practice-in-meituan.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-26T17:18:21.161911+00:00",
+      "publishedAt": "2026-12-27T04:13:29.901223+00:00",
       "tags": [
         "后端",
         "工程",
@@ -277,31 +277,142 @@
       "isTranslated": false
     },
     {
-      "title": "详解 Spring 事件机制：从原理到实践，实现业务解耦",
-      "titleZh": "详解 Spring 事件机制：从原理到实践，实现业务解耦",
-      "summary": "一、事件机制的核心本质 1.1 概述 事件机制是观察者模式（Observer Pattern）在 Spring 里的落地，发布者只管把事件扔出去，不关心谁会处理、怎么处理。两者完全解耦，后续修改任何一方的逻辑，都不会影响另一方 Spring 事件机制的核心就是 Event（事件）、Listener（监听器）、Publisher（发布者）三个核心，其本质是标准的观察者模式（发布-订阅模式）...。} // 重载方法：支持发布非 ApplicationEvent 类型的事件（Spring 4.2+ 新增） void publishEvent (Object event)。",
-      "originalSummary": "一、事件机制的核心本质 1.1 概述 事件机制是观察者模式（Observer Pattern）在 Spring 里的落地，发布者只管把事件扔出去，不关心谁会处理、怎么处理。两者完全解耦，后续修改任何一方的逻辑，都不会影响另一方 Spring 事件机制的核心就是 Event（事件）、Listener（监听器）、Publisher（发布者）三个核心，其本质是标准的观察者模式（发布-订阅模式）...。} // 重载方法：支持发布非 ApplicationEvent 类型的事件（Spring 4.2+ 新增） void publishEvent (Object event)。",
-      "url": "https://juejin.cn/post/7723231933267083279",
-      "source": "掘金技术社区",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-26T15:26:44+00:00",
+      "title": "从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践",
+      "titleZh": "从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践",
+      "summary": "美团 AIDE 将跨多个系统的数据研发工作组织为面向 Agent 的流程，把平台工具、开发规范与业务知识用于需求澄清、方案设计、开发、测试和上线。本文根据QCon 全球软件开发大会分享内容《从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践》整理而成。代码生成之后，AIDE 增加 Agent 自检，再调用平台能力进行测试和验证，此过程自检的问题检出率约为 20%。",
+      "originalSummary": "美团 AIDE 将跨多个系统的数据研发工作组织为面向 Agent 的流程，把平台工具、开发规范与业务知识用于需求澄清、方案设计、开发、测试和上线。本文根据QCon 全球软件开发大会分享内容《从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践》整理而成。代码生成之后，AIDE 增加 Agent 自检，再调用平台能力进行测试和验证，此过程自检的问题检出率约为 20%。",
+      "url": "https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html",
+      "source": "美团技术团队",
+      "region": "技术团队",
+      "publishedAt": "2026-12-27T04:13:29.312052+00:00",
       "tags": [
-        "前端",
         "后端",
-        "开发者"
+        "工程",
+        "技术团队",
+        "AI"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 4998,
+      "summaryLength": 162,
+      "summaryQuality": "weak",
+      "readerTextZh": "美团 AIDE 将跨多个系统的数据研发工作组织为面向 Agent 的流程，把平台工具、开发规范与业务知识用于需求澄清、方案设计、开发、测试和上线 知识库中的语义层按业务域组织术语、指标口径、实体关系和资产映射，为 Agent 理解业务、选择资产提供依据 数据开发人员的经验经过确认后沉淀，日常反馈与评测用于更新知识和召回策略 任务执行中，业务判断和关键变更保留人工确认，权限、安全与运行状态由平台校验 本文根据QCon 全球软件开发大会分享内容《从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践》整理而成 一、背景与问题：从面向人的复杂 GUI 流程到面向 Agent 的 AI Native 流程 美团的数据研发经历了逐步从平台化建设，演进到AI智能 SQL 辅助阶段，再进入面向完整研发流程的数据垂域 Agent 探索的过程，目前正逐步全面进入Agent全流程阶段 2014 年至 2022 年，平台化研发阶段",
+      "isTranslated": false
+    },
+    {
+      "title": "让 Agent “看懂”业务数据：本体（Ontology）在搜索运营中的探索与实践",
+      "titleZh": "让 Agent “看懂”业务数据：本体（Ontology）在搜索运营中的探索与实践",
+      "summary": "本文分享美团在服务零售搜索运营 Agent 中引入本体（Ontology）的探索与实践：通过实体、关系与指标口径建模，让 Agent 理解业务数据，能够自主完成取数、异动诊断、归因分析等任务。2023 年 Palantir 推出 Artificial Intelligence Platform（人工智能平台） [1] 后，本体进一步成为连接大语言模型与企业业务系统的重要基础：它为 AI 提供明确的业务概念、对...。Agent 按「摘要速查 → 意图匹配 → 按需加载」三级查找，每次只加载 1–2 个文件，即可沿关系网络生成正确的跨表 SQL——覆盖 90% 以上的高频问题，无需猜测表间关联。",
+      "originalSummary": "本文分享美团在服务零售搜索运营 Agent 中引入本体（Ontology）的探索与实践：通过实体、关系与指标口径建模，让 Agent 理解业务数据，能够自主完成取数、异动诊断、归因分析等任务。2023 年 Palantir 推出 Artificial Intelligence Platform（人工智能平台） [1] 后，本体进一步成为连接大语言模型与企业业务系统的重要基础：它为 AI 提供明确的业务概念、对...。Agent 按「摘要速查 → 意图匹配 → 按需加载」三级查找，每次只加载 1–2 个文件，即可沿关系网络生成正确的跨表 SQL——覆盖 90% 以上的高频问题，无需猜测表间关联。",
+      "url": "https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html",
+      "source": "美团技术团队",
+      "region": "技术团队",
+      "publishedAt": "2026-12-27T04:13:28.716009+00:00",
+      "tags": [
+        "后端",
+        "工程",
+        "技术团队",
+        "AI"
       ],
       "analysisMethod": "article-text",
-      "sourceTextLength": 7392,
-      "summaryLength": 231,
+      "sourceTextLength": 10616,
+      "summaryLength": 244,
       "summaryQuality": "strong",
-      "readerTextZh": "一、事件机制的核心本质 1.1 概述 事件机制是观察者模式（Observer Pattern）在 Spring 里的落地，发布者只管把事件扔出去，不关心谁会处理、怎么处理 而监听器按各自感兴趣的类 一、事件机制的核心本质 1.1 概述 事件机制是观察者模式（Observer Pattern）在 Spring 里的落地，发布者只管把事件扔出去，不关心谁会处理、怎么处理 而监听器按各自感兴趣的类 事件机制是观察者模式（Observer Pattern）在 Spring 里的落地，发布者只管把事件扔出去，不关心谁会处理、怎么处理 而监听器按各自感兴趣的类型\"订阅\"，事件到了才被回调 双方只通过事件这个载体通信，彻底解耦 以用户注册的场景来举例子，假设在用户注册完成时，需要给该用户发送邮件、发送优惠劵等等操作，如下图所示： Spring 事件机制完美对应观察者模式的三个核心角色，把这套模式拆成了四个角色： ApplicationEvent 是 Spring 为我们提供的一个事件监听、订阅的实现，在一些与业务无关的、通用的操作方法，我们可以把它设计成事件监听器，事件发布者不需要考虑谁去监听、监听的具体内容是什么，发布者的工作只是为了发布事件而已 graph LR A[发布者] A-->B[创建事件] B-->C[\"发布事件 （通过 ApplicationEventPublisher）\"] C-->D[Spring 容器转发事件] D-->E[监听该事件的监听器 自动执行处理逻辑] ✅ 核心优势：发布者只需要关注“发布事件”，不用关心谁会监听、如何处理",
+      "readerTextZh": "本文分享美团在服务零售搜索运营 Agent 中引入本体（Ontology）的探索与实践：通过实体、关系与指标口径建模，让 Agent 理解业务数据，能够自主完成取数、异动诊断、归因分析等任务 同时搭建面向长程任务的分层评测体系，以评测驱动本体持续优化 搜索运营是通过「识别机会 → 制定策略 → 闭环落地」实现搜索流量增长与转化的系统性工作 在服务零售业务中，搜索是主要的流量来源，搜索运营横跨匹配优化、热点承接、供给牵引、体验优化四大运营场景，闭环动作是否精准，几乎完全取决于对搜索数据的理解和反应速度 过去，从盯盘取数、异动分析到配置干预、效果回收，每个环节都要找人提需：日百万级长尾词只能盯百级 Top 词，异动分析靠手写 SQL、响应时效以周计，干预动作横跨多个职能、耗时数天 并且，服务零售存在「行业多、需求分散、供给非标、搜索长尾词多、数据量大」的特点——日均搜索量极大、搜索结果数据及链路日志日新增 TB 级、单表存储上百字段 数据分散 ：数据资产分散在多个数据域，各表归属、命名规范各异，取数前先靠口口相传定位「哪张表、哪个字段、什么粒度」，查找成本远超分析本身 口径不统一 ：同一指标在美团/服务零售/行业口径间过滤条件、计算逻辑各异，同一时间切片产出不一致，大量时间耗在「对数」核验上",
+      "isTranslated": false
+    },
+    {
+      "title": "【高阶语法篇15-并发与异步编程】必知必会：Python GIL 全局解释器锁与多线程、多进程选型 - JasonCode编程",
+      "titleZh": "【高阶语法篇15-并发与异步编程】必知必会：Python GIL 全局解释器锁与多线程、多进程选型 - JasonCode编程",
+      "summary": "」 回答通常停在「因为 GIL，多线程只能用一个核」——背下来容易，但面试官追问一句就露馅： 那为什么多线程爬虫、多线程调接口确实变快了？。本文实测输出来自 Python 3.13.14（Windows 64 位，22 核 CPU），耗时数据随机器负载波动 ±0.05s 左右 GIL 的全称是 Global Interpreter Lock（全局解释器锁）。原因就在图 1 的时间片轮转里：两个线程抢一把 GIL，A 算 5ms 让给 B、B 算 5ms 让给 A， 同一时刻只有一个线程在算 ，总时间当然还是两个任务相加。",
+      "originalSummary": "」 回答通常停在「因为 GIL，多线程只能用一个核」——背下来容易，但面试官追问一句就露馅： 那为什么多线程爬虫、多线程调接口确实变快了？。本文实测输出来自 Python 3.13.14（Windows 64 位，22 核 CPU），耗时数据随机器负载波动 ±0.05s 左右 GIL 的全称是 Global Interpreter Lock（全局解释器锁）。原因就在图 1 的时间片轮转里：两个线程抢一把 GIL，A 算 5ms 让给 B、B 算 5ms 让给 A， 同一时刻只有一个线程在算 ，总时间当然还是两个任务相加。",
+      "url": "https://www.cnblogs.com/yinjia/p/24046604",
+      "source": "博客园技术文章",
+      "region": "中文技术深度",
+      "publishedAt": "2026-12-27T04:07:00+00:00",
+      "tags": [
+        "开发者",
+        "后端",
+        "中文深度",
+        "软件工程"
+      ],
+      "analysisMethod": "article-text",
+      "sourceTextLength": 3115,
+      "summaryLength": 206,
+      "summaryQuality": "strong",
+      "readerTextZh": "【摘要】面试里有一个高频题：「Python 的多线程是不是鸡肋？ 」 回答通常停在「因为 GIL，多线程只能用一个核」——背下来容易，但面试官追问一句就露馅： 那为什么多线程爬虫、多线程调接口确实变快了？ 既然只有一个线程在跑，为什么共享余额不加锁还是会被扣成负数？ 为什么有的库 阅读全文 面试里有一个高频题：「Python 的多线程是不是鸡肋？ 为什么有的库 面试里有一个高频题：「Python 的多线程是不是鸡肋？ 为什么有的库 回答通常停在「因为 GIL，多线程只能用一个核」——背下来容易，但面试官追问一句就露馅： 既然只有一个线程在跑，为什么共享余额不加锁还是会被扣成负数？ 为什么有的库（比如 hashlib ）在多线程里不卡， json.dumps 却会卡住别人？ 这一篇不做概念复述，直接用可运行的数字把这几个问题说清楚，最后给一张选型表：什么任务用线程、什么任务用协程、什么任务必须上多进程 配套源码在 03_async_await/ ，两个文件都能直接跑： cd 03_async_await python demo_05_gil_basic.py python demo_06_gil_pitfalls.py 环境：Python 3.11+（ ProcessPoolExecutor 相关示例在 3.11+ 均可跑）",
+      "isTranslated": false
+    },
+    {
+      "title": "02 · 镜像分层与存储：为什么镜像大、构建慢、磁盘涨 - diligently",
+      "titleZh": "02 · 镜像分层与存储：为什么镜像大、构建慢、磁盘涨 - diligently",
+      "summary": "【摘要】一句话结论：镜像是一摞只读层，容器在最上面加一层可写层。层会共享、会被缓存，所以\"镜像大、构建慢、磁盘涨\"几乎都能用同一套方法算清楚。一、镜像是什么：一摞叠起来的只读层 Dockerfile 里的每一条会改动文件系统的指令（RUN、COPY、ADD）都会生成一层。",
+      "originalSummary": "【摘要】一句话结论：镜像是一摞只读层，容器在最上面加一层可写层。层会共享、会被缓存，所以\"镜像大、构建慢、磁盘涨\"几乎都能用同一套方法算清楚。一、镜像是什么：一摞叠起来的只读层 Dockerfile 里的每一条会改动文件系统的指令（RUN、COPY、ADD）都会生成一层。",
+      "url": "https://www.cnblogs.com/luo12828-foxmail/p/24042736",
+      "source": "博客园技术文章",
+      "region": "中文技术深度",
+      "publishedAt": "2026-12-27T02:53:00+00:00",
+      "tags": [
+        "开发者",
+        "后端",
+        "中文深度",
+        "云计算"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 159,
+      "summaryLength": 115,
+      "summaryQuality": "weak",
+      "readerTextZh": "【摘要】一句话结论：镜像是一摞只读层，容器在最上面加一层可写层 层会共享、会被缓存，所以\"镜像大、构建慢、磁盘涨\"几乎都能用同一套方法算清楚 一、镜像是什么：一摞叠起来的只读层 Dockerfile 里的每一条会改动文件系统的指令（RUN、COPY、ADD）都会生成一层 ENV、CMD、LABEL、EXP 阅读全文",
+      "isTranslated": false
+    },
+    {
+      "title": "CogniviumDB 资源治理与基础层深度解析：预算随路径走，RAII 与失败关闭的工程底座 - doiito",
+      "titleZh": "CogniviumDB 资源治理与基础层深度解析：预算随路径走，RAII 与失败关闭的工程底座 - doiito",
+      "summary": "【摘要】CogniviumDB 资源治理与基础层深度解析：预算随路径走，RAII 与失败关闭的工程底座 大多数数据库把内存和 I/O 治理写成配置字段，然后祈祷运行时别爆。CogniviumDB 的资源治理与基础层走了一条更硬核的路：把 retained memory、设备 I/O 与设备容量变成可准入、可 阅读全文。",
+      "originalSummary": "【摘要】CogniviumDB 资源治理与基础层深度解析：预算随路径走，RAII 与失败关闭的工程底座 大多数数据库把内存和 I/O 治理写成配置字段，然后祈祷运行时别爆。CogniviumDB 的资源治理与基础层走了一条更硬核的路：把 retained memory、设备 I/O 与设备容量变成可准入、可 阅读全文。",
+      "url": "https://www.cnblogs.com/doiito/p/24090118",
+      "source": "博客园技术文章",
+      "region": "中文技术深度",
+      "publishedAt": "2026-12-27T02:22:00+00:00",
+      "tags": [
+        "开发者",
+        "后端",
+        "中文深度",
+        "AI",
+        "软件工程"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 159,
+      "summaryLength": 137,
+      "summaryQuality": "weak",
+      "readerTextZh": "【摘要】CogniviumDB 资源治理与基础层深度解析：预算随路径走，RAII 与失败关闭的工程底座 大多数数据库把内存和 I/O 治理写成配置字段，然后祈祷运行时别爆 CogniviumDB 的资源治理与基础层走了一条更硬核的路：把 retained memory、设备 I/O 与设备容量变成可准入、可 阅读全文",
+      "isTranslated": false
+    },
+    {
+      "title": "MQTT 订阅体系 | Topic × QoS 联合设计表 - IT规划师",
+      "titleZh": "MQTT 订阅体系 | Topic × QoS 联合设计表 - IT规划师",
+      "summary": "主题按命名规范写成 down/config，QoS 那一列顺手抄了遥测的 0。上线一周，运维过来说有几台设备重启后参数还是旧的：设备侧最后生效的配置版本停在前一版，平台日志里那条新配置却明明显示已发出。翻订阅日志才看清，设备订阅时请求的就是 QoS 0，S 阅读全文。",
+      "originalSummary": "主题按命名规范写成 down/config，QoS 那一列顺手抄了遥测的 0。上线一周，运维过来说有几台设备重启后参数还是旧的：设备侧最后生效的配置版本停在前一版，平台日志里那条新配置却明明显示已发出。翻订阅日志才看清，设备订阅时请求的就是 QoS 0，S 阅读全文。",
+      "url": "https://www.cnblogs.com/hugogoos/p/24018266",
+      "source": "博客园技术文章",
+      "region": "中文技术深度",
+      "publishedAt": "2026-12-27T01:49:00+00:00",
+      "tags": [
+        "开发者",
+        "后端",
+        "中文深度"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 159,
+      "summaryLength": 118,
+      "summaryQuality": "weak",
+      "readerTextZh": "【摘要】配置下发第一次上线，是给一批网关做远程调参 主题按命名规范写成 down/config，QoS 那一列顺手抄了遥测的 0 上线一周，运维过来说有几台设备重启后参数还是旧的：设备侧最后生效的配置版本停在前一版，平台日志里那条新配置却明明显示已发出 翻订阅日志才看清，设备订阅时请求的就是 QoS 0，S 阅读全文",
       "isTranslated": false
     },
     {
       "title": "一个端口，把 Web API 做完：Vane.Rpc 的 REST、JSON-RPC 与 OpenAPI 同栈实践 - 风云",
       "titleZh": "一个端口，把 Web API 做完：Vane.Rpc 的 REST、JSON-RPC 与 OpenAPI 同栈实践 - 风云",
-      "summary": "【摘要】同一个 HTTP 端口，四条入口：REST、JSON-RPC 2.0、帧通道、OpenAPI 3.1、CORS、Range。三条入口共用一份路由表 Web API 周边 ：ProblemDetails、 Vary 、br/gzip、 If-None-Match 、单区间 Range、OpenAPI 3.1、静态文件一次装配 关键词：.NET、...。201/202/204/206/304/412 与 ProblemDetails 全部内建，不把所有成功都写成 200。",
-      "originalSummary": "【摘要】同一个 HTTP 端口，四条入口：REST、JSON-RPC 2.0、帧通道、OpenAPI 3.1、CORS、Range。三条入口共用一份路由表 Web API 周边 ：ProblemDetails、 Vary 、br/gzip、 If-None-Match 、单区间 Range、OpenAPI 3.1、静态文件一次装配 关键词：.NET、...。201/202/204/206/304/412 与 ProblemDetails 全部内建，不把所有成功都写成 200。",
+      "summary": "【摘要】同一个 HTTP 端口，四条入口：REST、JSON-RPC 2.0、帧通道、OpenAPI 3.1、CORS、Range。201/202/204/206/304/412 与 ProblemDetails 全部内建，不把所有成功都写成 200。",
+      "originalSummary": "【摘要】同一个 HTTP 端口，四条入口：REST、JSON-RPC 2.0、帧通道、OpenAPI 3.1、CORS、Range。201/202/204/206/304/412 与 ProblemDetails 全部内建，不把所有成功都写成 200。",
       "url": "https://www.cnblogs.com/netcasewqs/p/24087167",
       "source": "博客园技术文章",
       "region": "中文技术深度",
@@ -313,11 +424,11 @@
         "AI",
         "云计算"
       ],
-      "analysisMethod": "article-text",
-      "sourceTextLength": 5350,
-      "summaryLength": 183,
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 131,
+      "summaryLength": 98,
       "summaryQuality": "weak",
-      "readerTextZh": "【摘要】同一个 HTTP 端口，四条入口：REST、JSON-RPC 2.0、帧通道、OpenAPI 3.1、CORS、Range 201/202/204/206/304/412 与 ProblemDetails 全部内建，不把所有成功都写成 200 阅读全文 同一个 HTTP 端口，四条入口：REST、JSON-RPC 2.0、帧通道、OpenAPI 3.1、CORS、Range 201/202/204/206/304/412 与 ProblemDetails 全部内建，不把所有成功都写成 200 同一个 HTTP 端口，四条入口：REST、JSON-RPC 2.0、帧通道、OpenAPI 3.1、CORS、Range 201/202/204/206/304/412 与 ProblemDetails 全部内建，不把所有成功都写成 200 同一个 HTTP 端口，四条入口：REST、JSON-RPC 2.0、帧通道、OpenAPI/CORS/Range 摘要 ：Vane.Rpc 的 HTTP 端点不是“只能发 JSON-RPC 的 RPC 服务器” 本文用一份可编译的 Program.cs ，把标准 REST、JSON-RPC 2.0 信封、二进制帧、OpenAPI 3.1、静态文件、CORS、Range、条件请求挂到同一个端口上 REST 语义面 ：路径模板、六种动词、201/202/204/206/304/412、405 + Allow ，不是所有成功都写 200 双通道 ：同一个 /rpc 既能收 JSON-RPC 2.0 批量/通知，也能收 SDK 的长度前缀帧 三条入口共用一份路由表 Web API 周边 ：ProblemDetails、 Vary 、br/gzip、 If-None-Match 、单区间 Range、OpenAPI 3.1、静态文件一次装配 关键词：.NET、Vane.Rpc、Web API、REST、JSON-RPC、OpenAPI、CORS、Range 前情与路线 ：第 1 篇 《不是三套网关，是一个引擎》 回答“链路怎么走、边界怎...",
+      "readerTextZh": "【摘要】同一个 HTTP 端口，四条入口：REST、JSON-RPC 2.0、帧通道、OpenAPI 3.1、CORS、Range 201/202/204/206/304/412 与 ProblemDetails 全部内建，不把所有成功都写成 200",
       "isTranslated": false
     },
     {
@@ -427,48 +538,6 @@
       "summaryLength": 99,
       "summaryQuality": "weak",
       "readerTextZh": "【摘要】Win11 + Intel 12代大小核跑华为 eNSP 踩坑全复盘：彻底根治 40 报错、USG6000V 防火墙卡 ####、核心交换机反复重启、动态端口 1024 冲突与 Win11 VBS/BitLocker 锁，33 节点 HCIE 大拓扑 1 分 50 秒全绿，附 GitHub/Gite... 阅读全文",
-      "isTranslated": false
-    },
-    {
-      "title": "鸿蒙扫描（1）：透视矫正、OCR 与可搜索 PDF 的实现边界与踩坑 - popfisher",
-      "titleZh": "鸿蒙扫描（1）：透视矫正、OCR 与可搜索 PDF 的实现边界与踩坑 - popfisher",
-      "summary": "【摘要】最近在把 PDF扫描王 的鸿蒙版扫描链路做成可复用模块：HAP 壳 + HAR 源码模块，scan、image、ocr、pdf 各自负责一段能力。功能看起来就是「拍一张纸 → 变 PDF」，但真正在 ArkTS + native 混合链路里跑起来，问题基本都不在相机，而在图像变换、OCR 结果的可信 阅读全文。",
-      "originalSummary": "【摘要】最近在把 PDF扫描王 的鸿蒙版扫描链路做成可复用模块：HAP 壳 + HAR 源码模块，scan、image、ocr、pdf 各自负责一段能力。功能看起来就是「拍一张纸 → 变 PDF」，但真正在 ArkTS + native 混合链路里跑起来，问题基本都不在相机，而在图像变换、OCR 结果的可信 阅读全文。",
-      "url": "https://www.cnblogs.com/popfisher/p/24086053",
-      "source": "博客园技术文章",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-26T09:52:00+00:00",
-      "tags": [
-        "开发者",
-        "后端",
-        "中文深度"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 159,
-      "summaryLength": 126,
-      "summaryQuality": "weak",
-      "readerTextZh": "【摘要】最近在把 PDF扫描王 的鸿蒙版扫描链路做成可复用模块：HAP 壳 + HAR 源码模块，scan、image、ocr、pdf 各自负责一段能力 功能看起来就是「拍一张纸 → 变 PDF」，但真正在 ArkTS + native 混合链路里跑起来，问题基本都不在相机，而在图像变换、OCR 结果的可信 阅读全文",
-      "isTranslated": false
-    },
-    {
-      "title": "接口返回「下单成功」，断电后订单却没了 - leikooo",
-      "titleZh": "接口返回「下单成功」，断电后订单却没了 - leikooo",
-      "summary": "【摘要】大家不妨想象这样一次事故： 用户付完款，接口返回「下单成功」，日志里也打了一行 order saved。几秒后机房断电，机器重启，这笔订单不见了，翻遍日志也没有一条报错。写文件的代码检查过返回值，write() 确实成功了。",
-      "originalSummary": "【摘要】大家不妨想象这样一次事故： 用户付完款，接口返回「下单成功」，日志里也打了一行 order saved。几秒后机房断电，机器重启，这笔订单不见了，翻遍日志也没有一条报错。写文件的代码检查过返回值，write() 确实成功了。",
-      "url": "https://www.cnblogs.com/leikooo/p/24085529",
-      "source": "博客园技术文章",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-26T09:01:00+00:00",
-      "tags": [
-        "开发者",
-        "后端",
-        "中文深度"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 159,
-      "summaryLength": 96,
-      "summaryQuality": "weak",
-      "readerTextZh": "【摘要】大家不妨想象这样一次事故： 用户付完款，接口返回「下单成功」，日志里也打了一行 order saved 几秒后机房断电，机器重启，这笔订单不见了，翻遍日志也没有一条报错 写文件的代码检查过返回值，write() 确实成功了 可它的「成功」说的是另一件事，数据已经交给操作系统",
       "isTranslated": false
     },
     {
@@ -670,6 +739,27 @@
       "isTranslated": false
     },
     {
+      "title": "AtomUI OSS 6.4.0 正式发布，迈入生产可用的新阶段",
+      "titleZh": "AtomUI OSS 6.4.0 正式发布，迈入生产可用的新阶段",
+      "summary": "2026 年 12 月 24 日，我们发布了 AtomUI 的首个稳定版本。2024 年 6 月，我们开始为 Avalonia 开发一套 Ant Design 风格的桌面组件。我们希望，已经在 Web 应用中使用 Ant Design 的团队，用 .NET 开发桌面软件时也能沿用熟悉的设计和交互方式。",
+      "originalSummary": "2026 年 12 月 24 日，我们发布了 AtomUI 的首个稳定版本。2024 年 6 月，我们开始为 Avalonia 开发一套 Ant Design 风格的桌面组件。我们希望，已经在 Web 应用中使用 Ant Design 的团队，用 .NET 开发桌面软件时也能沿用熟悉的设计和交互方式。",
+      "url": "https://www.oschina.net/news/504541",
+      "source": "开源中国资讯",
+      "region": "中文技术深度",
+      "publishedAt": "2026-12-25T01:47:41+00:00",
+      "tags": [
+        "开源",
+        "开发者",
+        "中文深度"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 193,
+      "summaryLength": 121,
+      "summaryQuality": "weak",
+      "readerTextZh": "2026 年 12 月 24 日，我们发布了 AtomUI 的首个稳定版本 从这个版本开始，我们推荐在生产项目中使用 AtomUI 2024 年 6 月，我们开始为 Avalonia 开发一套 Ant Design 风格的桌面组件 我们希望，已经在 Web 应用中使用 Ant Design 的团队，用 .NET 开发桌面软件时也能沿用熟悉的设计和交互方式",
+      "isTranslated": false
+    },
+    {
       "title": "科技爱好者周刊（第 425 期）：数学末日",
       "titleZh": "科技爱好者周刊（第 425 期）：数学末日",
       "summary": "目前，未解决的最难题目是排在第三的\"P vs NP\"，尽管有模型声称连它也被证明了 2027年的 AI 肯定比2026年更强大，我们完全可以合理假设，剩下还未解决的54道题明年也会得到证明 那么， 一旦所有数学难题都被证明了，数学会怎样，人类会怎样？。最近有一篇文章，就认为 语义化版本已死 他的理由是，之所以采用语义化版本，是因为代码升级和维护的成本太高，需要控制每次升级的工作量和风险 但是，AI 不存在这个问题，代码升级和维护的成本低得多，那么为什么不每次都升级到最...。老版本延迟升级越久，安全风险就越大 所以，把代码交给 AI 以后，只有一种升级策略：就是始终升级到最新版本 因此，他预言语义化版本已死，将来流行的版本管理方法将是日期版本，通过发布日期来标记版本，比如 v2026.12...。",
@@ -690,6 +780,28 @@
       "summaryLength": 302,
       "summaryQuality": "strong",
       "readerTextZh": "这里记录每周值得分享的科技内容，周五发布 另有 《谁在招人》 服务，发布程序员招聘信息 合作请 邮件联系 （yifeng.ruan@gmail.com） 成都新建成的一个社区公园，取名为\"墙墙猫公园\"，原因是以前这块空地上，经常有小朋友玩躲猫猫游戏 上周，网上出现了一个叫做\" 数学末日 \"的网站 它很简单，页面展示了一个 10 x 10 的方格图 这些方格代表了2026年年初人类没有解决的最难的100道数学难题 现在是年底，一年过去了，多少道题已经解决了？",
+      "isTranslated": false
+    },
+    {
+      "title": "Jync v2.8.1 · 定时运维报告、告警恢复日志与跨库 DDL 兼容修复",
+      "titleZh": "Jync v2.8.1 · 定时运维报告、告警恢复日志与跨库 DDL 兼容修复",
+      "summary": "Jync v2.8.1 · 定时运维报告、告警恢复日志与跨库 DDL 兼容修复 本版概要 v2.8.1 新增多条定时运维报告与告警恢复日志，完善通知模板与 AI 运维查询，并集中修复跨库列默认值 DDL 转换、SQL 正文 || 语义及实时同步 / CDC /...。新增 多条定时运维报告：配置管理 → 定时报告支持多条日报 / 周报 / 月报、对。",
+      "originalSummary": "Jync v2.8.1 · 定时运维报告、告警恢复日志与跨库 DDL 兼容修复 本版概要 v2.8.1 新增多条定时运维报告与告警恢复日志，完善通知模板与 AI 运维查询，并集中修复跨库列默认值 DDL 转换、SQL 正文 || 语义及实时同步 / CDC /...。新增 多条定时运维报告：配置管理 → 定时报告支持多条日报 / 周报 / 月报、对。",
+      "url": "https://www.oschina.net/news/504540",
+      "source": "开源中国资讯",
+      "region": "中文技术深度",
+      "publishedAt": "2026-12-24T23:30:34+00:00",
+      "tags": [
+        "开源",
+        "开发者",
+        "中文深度",
+        "AI"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 185,
+      "summaryLength": 128,
+      "summaryQuality": "weak",
+      "readerTextZh": "Jync v2.8.1 · 定时运维报告、告警恢复日志与跨库 DDL 兼容修复 本版概要 v2.8.1 新增多条定时运维报告与告警恢复日志，完善通知模板与 AI 运维查询，并集中修复跨库列默认值 DDL 转换、SQL 正文 || 语义及实时同步 / CDC / ETL 边界问题 新增 多条定时运维报告：配置管理 → 定时报告支持多条日报 / 周报 / 月报、对",
       "isTranslated": false
     },
     {
