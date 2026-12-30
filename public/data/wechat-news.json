@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T19:37:58.339267+00:00",
-  "nextUpdate": "2026-12-30T07:37:58.339267+00:00",
+  "updatedAt": "2026-12-30T04:54:07.271646+00:00",
+  "nextUpdate": "2026-12-30T16:54:07.271646+00:00",
   "sources": [
     {
       "name": "InfoQ 中文公众号候选源",
@@ -76,6 +76,27 @@
   "errors": [],
   "items": [
     {
+      "title": "TanStack Start 1.0 稳定版发布，主打显式 API 及 5.5 倍的 SSR 吞吐量提升",
+      "titleZh": "TanStack Start 1.0 稳定版发布，主打显式 API 及 5.5 倍的 SSR 吞吐量提升",
+      "summary": "该项目创建者 Tanner Linsley 于 2026 年 10 月 13 日宣布了这个版本 全栈 React 和 Solid 框架 TanStack Start 已通过 1.0 稳定版正式锁定其 API。该项目创建者 Tanner Linsley 于 2026 年 10 月 13 日 宣布 了这个版本 首个稳定版本以 @tanstack/react-start 1.169 的形式发布，使用 Vite 构建时需要 Vite...。该测试还赞扬了 TanStack 和 Next.js 两个团队，称他们通过共享火焰图（flamegraphs）找到了基准测试中暴露出的瓶颈并加以修复 在 Hacker News 上，用户 mono442 问道：框架的细节...。",
+      "originalSummary": "该项目创建者 Tanner Linsley 于 2026 年 10 月 13 日宣布了这个版本 全栈 React 和 Solid 框架 TanStack Start 已通过 1.0 稳定版正式锁定其 API。该项目创建者 Tanner Linsley 于 2026 年 10 月 13 日 宣布 了这个版本 首个稳定版本以 @tanstack/react-start 1.169 的形式发布，使用 Vite 构建时需要 Vite...。该测试还赞扬了 TanStack 和 Next.js 两个团队，称他们通过共享火焰图（flamegraphs）找到了基准测试中暴露出的瓶颈并加以修复 在 Hacker News 上，用户 mono442 问道：框架的细节...。",
+      "url": "https://www.infoq.cn/article/YrjlVQZS8Esh5rDwIa7b?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文深度",
+      "region": "中文技术深度",
+      "publishedAt": "2026-12-30T12:00:00+00:00",
+      "tags": [
+        "架构",
+        "软件工程",
+        "中文深度"
+      ],
+      "analysisMethod": "article-text",
+      "sourceTextLength": 2281,
+      "summaryLength": 263,
+      "summaryQuality": "strong",
+      "readerTextZh": "全栈 React 和 Solid 框架 TanStack Start 已通过 1.0 稳定版正式锁定其 API 该项目创建者 Tanner Linsley 于 2026 年 10 月 13 日宣布了这个版本 全栈 React 和 Solid 框架 TanStack Start 已通过 1.0 稳定版正式锁定其 API 该项目创建者 Tanner Linsley 于 2026 年 10 月 13 日 宣布 了这个版本 首个稳定版本以 @tanstack/react-start 1.169 的形式发布，使用 Vite 构建时需要 Vite 8，同时也支持 Rsbuild 从候选版本（RC）迁移的团队应该遵循 官方迁移指南 ，其中列出了以下破坏性变更：移除了 @tanstack/nitro-v2-vite-plugin 包，转而使用来自 nitro/vite 的 nitro() 停用 useSession，转而使用 iron-session 等专用库 服务器函数和中间件中的 .inputValidator() 重命名为 .validator() 值得注意的是，标题中并未提及 React 服务器组件（RSC） Start 对 RSC 的支持仍然 处于实验阶段且需要主动启用 在公告中，Linsley 对支持 RSC 是这样描述的：“为了让 Start 作为 React 框架被认真对待，我们不得不勾选了这一项”",
+      "isTranslated": false
+    },
+    {
       "title": "从 LOOP 到图探索 —— 算法模型的 AutoResearch 自进化系统架构演进之路",
       "titleZh": "从 LOOP 到图探索 —— 算法模型的 AutoResearch 自进化系统架构演进之路",
       "summary": "我们团队从 Karpathy 的 AutoResearch 出发，经过三次架构重构，搭建出一套可在企业云端训练平台使用的算法研究自进化系统：系统从单线程 LOOP 探索升级为 CyclicGraph Engine 图探索架构，用状态机保证长周期运行的稳定性，并...。在结构、目标与场景均不相同的两个业务建模项目中，单任务完成耗时较人工基线分别减少约 85% 与 83%，其中一个算法模型已将系统自主推导的方案推全上线，并取得线上收益。外部也有同方向的实证：LangChain 的编码 Agent 全程使用同一个模型，仅调整 System Prompt、Tools、Middleware 三个 Harness 维度，在 Terminal Bench 2.0...。",
@@ -83,7 +104,7 @@
       "url": "https://tech.meituan.com/2026/10/22/LOOP-AutoResearch.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-29T19:37:14.274034+00:00",
+      "publishedAt": "2026-12-30T04:53:21.272311+00:00",
       "tags": [
         "后端",
         "工程",
@@ -106,7 +127,7 @@
       "url": "https://tech.meituan.com/2026/10/29/AI-Coding-IN-Distributed-Storage-System.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-29T19:37:13.634140+00:00",
+      "publishedAt": "2026-12-30T04:53:20.606653+00:00",
       "tags": [
         "后端",
         "工程",
@@ -128,7 +149,7 @@
       "url": "https://tech.meituan.com/2026/11/02/Meituan-LongCat-2.5.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-29T19:37:13.005479+00:00",
+      "publishedAt": "2026-12-30T04:53:19.979493+00:00",
       "tags": [
         "后端",
         "工程",
@@ -151,7 +172,7 @@
       "url": "https://tech.meituan.com/2026/11/10/Meituan-LongCat-2.5-Open-Source.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-29T19:37:12.365438+00:00",
+      "publishedAt": "2026-12-30T04:53:19.333670+00:00",
       "tags": [
         "后端",
         "工程",
@@ -174,7 +195,7 @@
       "url": "https://tech.meituan.com/2026/11/17/Agent-Evaluation-White-Paper-02.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-29T19:37:11.727935+00:00",
+      "publishedAt": "2026-12-30T04:53:18.695172+00:00",
       "tags": [
         "后端",
         "工程",
@@ -196,7 +217,7 @@
       "url": "https://tech.meituan.com/2026/11/18/Papers-EMNLP-2026.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-29T19:37:11.078083+00:00",
+      "publishedAt": "2026-12-30T04:53:18.032818+00:00",
       "tags": [
         "后端",
         "工程",
@@ -217,7 +238,7 @@
       "url": "https://tech.meituan.com/2026/11/26/Agent-RSI-practice-in-meituan.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-29T19:37:10.432592+00:00",
+      "publishedAt": "2026-12-30T04:53:17.397002+00:00",
       "tags": [
         "后端",
         "工程",
@@ -239,7 +260,7 @@
       "url": "https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-29T19:37:09.786408+00:00",
+      "publishedAt": "2026-12-30T04:53:16.735559+00:00",
       "tags": [
         "后端",
         "工程",
@@ -261,7 +282,7 @@
       "url": "https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-29T19:37:09.132529+00:00",
+      "publishedAt": "2026-12-30T04:53:16.064727+00:00",
       "tags": [
         "后端",
         "工程",
@@ -283,7 +304,7 @@
       "url": "https://tech.meituan.com/2026/12/24/Agent-Evaluation-White-Paper-03-Knowledge-Base.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-29T19:37:08.495373+00:00",
+      "publishedAt": "2026-12-30T04:53:15.402872+00:00",
       "tags": [
         "后端",
         "工程",
@@ -299,33 +320,276 @@
       "isTranslated": false
     },
     {
-      "title": "让好内容发生，让真经验流动｜AICon 北京 2026 优秀出品人与明星讲师揭晓",
-      "titleZh": "让好内容发生，让真经验流动｜AICon 北京 2026 优秀出品人与明星讲师揭晓",
-      "summary": "今天，正式揭晓本届 AICon 北京站的优秀专题出品人与专题明星讲师 今天，正式揭晓本届 AICon 北京站的优秀专题出品人与专题明星讲师 12 月 18–19 日，AICon 北京·人工智能开发与应用大会（以下简称“AICon 北京 2026”）成功举办。今天，正式揭晓本届 AICon 北京站的优秀专题出品人与专题明星讲师 在 AICon 北京 2026 的筹备过程中，优秀出品人承担着定方向、卡水位、抠细节的关键职责。他们紧扣模型推理、后训练、知识与记忆、Agent 运维、评测与安全以及软件工程与组织重构等核心议题，把散落在各团队的经验拆解成可对照、可复用的专题结构。",
-      "originalSummary": "今天，正式揭晓本届 AICon 北京站的优秀专题出品人与专题明星讲师 今天，正式揭晓本届 AICon 北京站的优秀专题出品人与专题明星讲师 12 月 18–19 日，AICon 北京·人工智能开发与应用大会（以下简称“AICon 北京 2026”）成功举办。今天，正式揭晓本届 AICon 北京站的优秀专题出品人与专题明星讲师 在 AICon 北京 2026 的筹备过程中，优秀出品人承担着定方向、卡水位、抠细节的关键职责。他们紧扣模型推理、后训练、知识与记忆、Agent 运维、评测与安全以及软件工程与组织重构等核心议题，把散落在各团队的经验拆解成可对照、可复用的专题结构。",
-      "url": "https://www.infoq.cn/article/XjxtEp1VcL8ZPosMduTD?utm_source=rss&utm_medium=article",
-      "source": "InfoQ 中文深度",
+      "title": "LangChain4j 1.25.1 升级后 MCP 工具列表报错：7 项 Breaking Change，我用 12 个场景本地复现 - 程序员欣宸",
+      "titleZh": "LangChain4j 1.25.1 升级后 MCP 工具列表报错：7 项 Breaking Change，我用 12 个场景本地复现 - 程序员欣宸",
+      "summary": "【摘要】LangChain4j 1.25.1 的 7 项 MCP 相关破坏性变更，用本地 Mock MCP Server 与 12 个场景复现，并给出升级与灰度降级清单。查完官方 2026-12-28 的发布说明才明白，这个补丁版本一次带了 7 项破坏性变更，全都落在 MCP 客户端、文档解析与向量库过滤这类基础路径上。本文按「版本坐标核对 → 变更分类 → 本地可运行复现 → 逐类对照 → 升级清单」的顺序，把我用 JDK 21 和本地 Mock MCP Server 跑出来的 1.25.0 与 1.25.1 对照结果完整贴出来，顺带...。",
+      "originalSummary": "【摘要】LangChain4j 1.25.1 的 7 项 MCP 相关破坏性变更，用本地 Mock MCP Server 与 12 个场景复现，并给出升级与灰度降级清单。查完官方 2026-12-28 的发布说明才明白，这个补丁版本一次带了 7 项破坏性变更，全都落在 MCP 客户端、文档解析与向量库过滤这类基础路径上。本文按「版本坐标核对 → 变更分类 → 本地可运行复现 → 逐类对照 → 升级清单」的顺序，把我用 JDK 21 和本地 Mock MCP Server 跑出来的 1.25.0 与 1.25.1 对照结果完整贴出来，顺带...。",
+      "url": "https://www.cnblogs.com/bolingcavalry/p/24118450",
+      "source": "博客园技术文章",
       "region": "中文技术深度",
-      "publishedAt": "2026-12-29T17:15:11+00:00",
+      "publishedAt": "2026-12-30T04:34:00+00:00",
       "tags": [
-        "架构",
-        "软件工程",
+        "开发者",
+        "后端",
         "中文深度",
-        "AI",
-        "安全"
+        "AI"
       ],
       "analysisMethod": "article-text",
-      "sourceTextLength": 1461,
-      "summaryLength": 246,
+      "sourceTextLength": 5527,
+      "summaryLength": 209,
       "summaryQuality": "strong",
-      "readerTextZh": "今天，正式揭晓本届 AICon 北京站的优秀专题出品人与专题明星讲师 今天，正式揭晓本届 AICon 北京站的优秀专题出品人与专题明星讲师 12 月 18–19 日，AICon 北京·人工智能开发与应用大会（以下简称“AICon 北京 2026”）成功举办 本届大会以「探索 AI 应用边界」为主题，汇聚来自开发、架构、技术管理和产业一线的 900+ 位从业者，邀请 40 余家企业和机构的 89 位专家与实践者同台分享，13 个专题分两天排开，覆盖从模型推理、后训练、知识与记忆，到评测与安全、Agent 运维、软件工程与组织重构的完整链路 如果要用一句话概括这两天：行业的关注点，正在从「模型能做什么」转向「Agent 如何用好」——记忆与知识、评测与安全、治理与进化、组织与流程，每一个专题都在回答同一个问题：AI 真正走进生产环境的工程路径是什么 高质量内容从来不是单点爆发：联席主席定调、Keynote 嘉宾引路、出品人抠结构、讲师拿出一线真经验 今天，正式揭晓本届 AICon 北京站的优秀专题出品人与专题明星讲师 在 AICon 北京 2026 的筹备过程中，优秀出品人承担着定方向、卡水位、抠细节的关键职责 他们紧扣模型推理、后训练、知识与记忆、Agent 运维、评测与安全以及软件工程与组织重构等核心议题，把散落在各团队的经验拆解成可对照、可复用的专题结构 从专题定位、讲师定向邀约，到内容评审、大纲打磨与现场节奏把控，出品人以行业积累与专业判断为每个专题把关内容方向，让专题既保持了前沿视野，又没有滑向空泛的概念讨论，让本届 AICon 的最好内容得以发生 如果说出品人搭好了工程骨架，明星讲师则把生产环境里的真实切面带上了舞台 在有限的分享时长里拿出了架构演进细节、评测与安全方案、运维踩坑记录以及团队协作调整的真实样本 没有过度包装的术语堆砌，更多是可验证的取舍与复盘，也因此收获了现场开发者与技术管理者的高频互动与认可 在讲台上，16 位明星讲师把真实践、真数据、真踩坑，以及背后的判断与取舍倾囊相授 再次感谢联席主席、Keynote 嘉宾以及每一位出品人与讲师的全程...",
+      "readerTextZh": "【摘要】LangChain4j 1.25.1 的 7 项 MCP 相关破坏性变更，用本地 Mock MCP Server 与 12 个场景复现，并给出升级与灰度降级清单 阅读全文 LangChain4j 1.25.1 的 7 项 MCP 相关破坏性变更，用本地 Mock MCP Server 与 12 个场景复现，并给出升级与灰度降级清单 LangChain4j 1.25.1 的 7 项 MCP 相关破坏性变更，用本地 Mock MCP Server 与 12 个场景复现，并给出升级与灰度降级清单 当前项目里的 LangChain4j 从 1.25.0 升到 1.25.1 时，业务代码一行没改，测试环境里接好的 MCP 服务却在 initialize 阶段报了 307，换个场景又冒出 IllegalResponseException 查完官方 2026-12-28 的发布说明才明白，这个补丁版本一次带了 7 项破坏性变更，全都落在 MCP 客户端、文档解析与向量库过滤这类基础路径上 本文按「版本坐标核对 → 变更分类 → 本地可运行复现 → 逐类对照 → 升级清单」的顺序，把我用 JDK 21 和本地 Mock MCP Server 跑出来的 1.25.0 与 1.25.1 对照结果完整贴出来，顺带把 Maven 坐标、参数口径和重定向配置这几处容易阻塞升级的细节一次讲透 三、可运行示例：本地 Mock MCP Server 与场景矩阵 先给全景 1.25.1 的 MCP 侧变更不是修一个报错，而是给 DefaultMcpClient 、 StreamableHttpMcpTransport 和 DefaultMcpRegistryClient 补上了资源上限与跳转边界 图 1 总览图把分页、整次超时、Schema 预算与重定向四道护栏放在同一条调用链上，标出各自触发的异常类型 我这边最先撞上的是前两道：一个内部工具服务分页时反复吐同一个 cursor，老版本会一直翻页，新版本第二次就停 另一个服务前面挂了网关做 307 跳转，老版本的 OkHttp 自动跟过去，...",
+      "isTranslated": false
+    },
+    {
+      "title": "用 CLI + AI 助手初始化完整 Vue 管理后台：从门户到权限体系实战 - 王子肥波",
+      "titleZh": "用 CLI + AI 助手初始化完整 Vue 管理后台：从门户到权限体系实战 - 王子肥波",
+      "summary": "【摘要】周一早上十点，产品经理端着咖啡走过来：“咱们新内部系统，下午先给个后台雏形看看呗？。” 换作以前，接下来的两小时你已经能背出来了：新建 src/pages、手写登录页、封装请求拦截、跟路由守卫搏斗、再去找一套顺眼的表格组件……后台还没开工，人先麻了。但现在已经是 AI 编程的天下，搭后台这件事早该换 阅读全文。",
+      "originalSummary": "【摘要】周一早上十点，产品经理端着咖啡走过来：“咱们新内部系统，下午先给个后台雏形看看呗？。” 换作以前，接下来的两小时你已经能背出来了：新建 src/pages、手写登录页、封装请求拦截、跟路由守卫搏斗、再去找一套顺眼的表格组件……后台还没开工，人先麻了。但现在已经是 AI 编程的天下，搭后台这件事早该换 阅读全文。",
+      "url": "https://www.cnblogs.com/shenmin/p/24118794",
+      "source": "博客园技术文章",
+      "region": "中文技术深度",
+      "publishedAt": "2026-12-30T03:24:00+00:00",
+      "tags": [
+        "开发者",
+        "后端",
+        "中文深度",
+        "AI",
+        "软件工程"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 159,
+      "summaryLength": 133,
+      "summaryQuality": "weak",
+      "readerTextZh": "【摘要】周一早上十点，产品经理端着咖啡走过来：“咱们新内部系统，下午先给个后台雏形看看呗？ ” 换作以前，接下来的两小时你已经能背出来了：新建 src/pages、手写登录页、封装请求拦截、跟路由守卫搏斗、再去找一套顺眼的表格组件……后台还没开工，人先麻了 但现在已经是 AI 编程的天下，搭后台这件事早该换 阅读全文",
+      "isTranslated": false
+    },
+    {
+      "title": "skydive平替freefall做UI自动化，快是真的快... - 狂师",
+      "titleZh": "skydive平替freefall做UI自动化，快是真的快... - 狂师",
+      "summary": "【摘要】12 月 14 号，OpenAI 给桌面版 ChatGPT 上线了一个新功能，叫 Skydive。Skydive 是 OpenAI 推出的桌面 Agent 能力，通过连续桌面视频流和音频流理解屏幕内容，再直接控制鼠标、键盘和应用，不再依赖传统的 “截图 —> 推理 —> 点击 —> 再截图” 串行 阅读全文。",
+      "originalSummary": "【摘要】12 月 14 号，OpenAI 给桌面版 ChatGPT 上线了一个新功能，叫 Skydive。Skydive 是 OpenAI 推出的桌面 Agent 能力，通过连续桌面视频流和音频流理解屏幕内容，再直接控制鼠标、键盘和应用，不再依赖传统的 “截图 —> 推理 —> 点击 —> 再截图” 串行 阅读全文。",
+      "url": "https://www.cnblogs.com/jinjiangongzuoshi/p/24118569",
+      "source": "博客园技术文章",
+      "region": "中文技术深度",
+      "publishedAt": "2026-12-30T03:11:00+00:00",
+      "tags": [
+        "开发者",
+        "后端",
+        "中文深度",
+        "AI"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 159,
+      "summaryLength": 120,
+      "summaryQuality": "weak",
+      "readerTextZh": "【摘要】12 月 14 号，OpenAI 给桌面版 ChatGPT 上线了一个新功能，叫 Skydive Skydive 是 OpenAI 推出的桌面 Agent 能力，通过连续桌面视频流和音频流理解屏幕内容，再直接控制鼠标、键盘和应用，不再依赖传统的 “截图 —> 推理 —> 点击 —> 再截图” 串行 阅读全文",
+      "isTranslated": false
+    },
+    {
+      "title": "人工智能训练师（高级）实操题通关手册（一）：环境搭建 - 暮色之狐",
+      "titleZh": "人工智能训练师（高级）实操题通关手册（一）：环境搭建 - 暮色之狐",
+      "summary": "【摘要】备考人工智能训练师实操题，第一步不是急着刷题，而是先把本地环境搭好。环境顺了，后面的题目、素材和代码才能跑起来。题库下载 交大官网：https://gjzs.sjtu.edu.cn/skill 将人工智能训练师（三级、四级）素材下载到本地目录。",
+      "originalSummary": "【摘要】备考人工智能训练师实操题，第一步不是急着刷题，而是先把本地环境搭好。环境顺了，后面的题目、素材和代码才能跑起来。题库下载 交大官网：https://gjzs.sjtu.edu.cn/skill 将人工智能训练师（三级、四级）素材下载到本地目录。",
+      "url": "https://www.cnblogs.com/gloamfox/p/24118251",
+      "source": "博客园技术文章",
+      "region": "中文技术深度",
+      "publishedAt": "2026-12-30T02:46:00+00:00",
+      "tags": [
+        "开发者",
+        "后端",
+        "中文深度",
+        "AI"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 159,
+      "summaryLength": 104,
+      "summaryQuality": "weak",
+      "readerTextZh": "【摘要】备考人工智能训练师实操题，第一步不是急着刷题，而是先把本地环境搭好 环境顺了，后面的题目、素材和代码才能跑起来 题库下载 交大官网：https://gjzs.sjtu.edu.cn/skill 将人工智能训练师（三级、四级）素材下载到本地目录 下载完成后解压，目录结构大致如下： 环境配置 首先需 阅读全文",
+      "isTranslated": false
+    },
+    {
+      "title": "GFlow v1.6.0 发布：Go 生态、轻量级、极易扩展、国产数据库开箱即用的中国式审批工作流平台",
+      "titleZh": "GFlow v1.6.0 发布：Go 生态、轻量级、极易扩展、国产数据库开箱即用的中国式审批工作流平台",
+      "summary": "底座 GFlow Engine/RuleGo（Apache-2.0 开源，流程定义复用 RuleGo 规则链 DSL）。平台特性 中国式审批，原生支持：会签、或签、票签、顺序审批、加签减签、转办、改派、协办、退回任意节点、退回发起人、撤回、收回、离岗代审。我们倡导开源协作，以内容为核心，并以 AI 提升知识的获取与创作效率，围绕智库、造物与交流形成实践闭环，让开发者在同一生态中发现项目、应用方案并与社区共建 OSCHINA.NET 是面向开发者的开源与 AI 生态社区。",
+      "originalSummary": "底座 GFlow Engine/RuleGo（Apache-2.0 开源，流程定义复用 RuleGo 规则链 DSL）。平台特性 中国式审批，原生支持：会签、或签、票签、顺序审批、加签减签、转办、改派、协办、退回任意节点、退回发起人、撤回、收回、离岗代审。我们倡导开源协作，以内容为核心，并以 AI 提升知识的获取与创作效率，围绕智库、造物与交流形成实践闭环，让开发者在同一生态中发现项目、应用方案并与社区共建 OSCHINA.NET 是面向开发者的开源与 AI 生态社区。",
+      "url": "https://www.oschina.net/news/504643",
+      "source": "开源中国资讯",
+      "region": "中文技术深度",
+      "publishedAt": "2026-12-30T02:40:05+00:00",
+      "tags": [
+        "开源",
+        "开发者",
+        "中文深度",
+        "AI",
+        "软件工程"
+      ],
+      "analysisMethod": "article-text",
+      "sourceTextLength": 396,
+      "summaryLength": 194,
+      "summaryQuality": "weak",
+      "readerTextZh": "一、平台概览 GFlow 极风工作流平台开箱即用，把审批工作流、智能体、自动化融在一套平台里 底座 GFlow Engine/RuleGo（Apache-2.0 开源，流程定义复用 RuleGo 规则链 DSL） 平台特性 中国式审批，原生支持：会签、或签、票签、顺序审批、加签减签、转办、改派、协办、退回任意节点、退回发起人、撤回、收回、离岗代审 OSCHINA.NET 是面向开发者的开源与 AI 生态社区 我们倡导开源协作，以内容为核心，并以 AI 提升知识的获取与创作效率，围绕智库、造物与交流形成实践闭环，让开发者在同一生态中发现项目、应用方案并与社区共建 OSCHINA.NET 是面向开发者的开源与 AI 生态社区 我们倡导开源协作，以内容为核心，并以 AI 提升知识的获取与创作效率，围绕智库、造物与交流形成实践闭环，让开发者在同一生态中发现项目、应用方案并与社区共建",
+      "isTranslated": false
+    },
+    {
+      "title": "App+1 | TypingVE：用 Vim 或 Emacs 的方式全局移动光标",
+      "titleZh": "App+1 | TypingVE：用 Vim 或 Emacs 的方式全局移动光标",
+      "summary": "查看全文 你可以像 Vim 一样切换模式后操作操作光标，像 Emacs 一样直接使用组合键快速移动 你可以像 Vim 一样切换模式后操作操作光标，像 Emacs 一样直接使用组合键快速移动 你可以像 Vim 一样切换模式后操作操作光标，像 Emacs 一样直接...。我们会不定期挑选 Matrix 最优质的文章，展示来自用户的最真实的体验和观点 打字时我们经常需要停下来回头改几个字，可能是发现前面写错了一个词，也可能是想调整一句话的表达。这时通常要伸手去按方向键或者拿起鼠标，把光标移到需要修改的位置。",
+      "originalSummary": "查看全文 你可以像 Vim 一样切换模式后操作操作光标，像 Emacs 一样直接使用组合键快速移动 你可以像 Vim 一样切换模式后操作操作光标，像 Emacs 一样直接使用组合键快速移动 你可以像 Vim 一样切换模式后操作操作光标，像 Emacs 一样直接...。我们会不定期挑选 Matrix 最优质的文章，展示来自用户的最真实的体验和观点 打字时我们经常需要停下来回头改几个字，可能是发现前面写错了一个词，也可能是想调整一句话的表达。这时通常要伸手去按方向键或者拿起鼠标，把光标移到需要修改的位置。",
+      "url": "https://sspai.com/post/121562",
+      "source": "少数派深度",
+      "region": "中文技术深度",
+      "publishedAt": "2026-12-30T02:13:39+00:00",
+      "tags": [
+        "工具",
+        "数字生活",
+        "中文深度"
+      ],
+      "analysisMethod": "article-text",
+      "sourceTextLength": 2446,
+      "summaryLength": 222,
+      "summaryQuality": "weak",
+      "readerTextZh": "你可以像 Vim 一样切换模式后操作操作光标，像 Emacs 一样直接使用组合键快速移动 查看全文 你可以像 Vim 一样切换模式后操作操作光标，像 Emacs 一样直接使用组合键快速移动 你可以像 Vim 一样切换模式后操作操作光标，像 Emacs 一样直接使用组合键快速移动 你可以像 Vim 一样切换模式后操作操作光标，像 Emacs 一样直接使用组合键快速移动 Matrix 是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考 我们会不定期挑选 Matrix 最优质的文章，展示来自用户的最真实的体验和观点 打字时我们经常需要停下来回头改几个字，可能是发现前面写错了一个词，也可能是想调整一句话的表达 这时通常要伸手去按方向键或者拿起鼠标，把光标移到需要修改的位置 改完之后再把手放回字母键区，继续输入 每次移动都很小，但一天里会重复很多次 我对这些切换尤其敏感，因为它们总会打断我，让我难以专注于手头的工作 我一直希望双手留在字母键附近，就能完成这些操作 因为自己也写些程序，我自然知道大名鼎鼎的 Vim 和 Emacs 这两个编辑器高效的原因之一，就是可以通过字母键及其组合控制光标，减少编辑时的手部移动",
+      "isTranslated": false
+    },
+    {
+      "title": "MQTT 消息可靠性 | QoS 1 的重复有四条通道，DUP 只认其中一条 - IT规划师",
+      "titleZh": "MQTT 消息可靠性 | QoS 1 的重复有四条通道，DUP 只认其中一条 - IT规划师",
+      "summary": "【摘要】QoS1 只保证一件事：确认回执没回到发送方，这条消息还会再来一遍。这不是哪一家的 bug，协议、Broker、客户端库三层都按这个来。一、重复从四处来，只有一处 DUP 会置 1 重复从四个地方来，处置各不相同。",
+      "originalSummary": "【摘要】QoS1 只保证一件事：确认回执没回到发送方，这条消息还会再来一遍。这不是哪一家的 bug，协议、Broker、客户端库三层都按这个来。一、重复从四处来，只有一处 DUP 会置 1 重复从四个地方来，处置各不相同。",
+      "url": "https://www.cnblogs.com/hugogoos/p/24049887",
+      "source": "博客园技术文章",
+      "region": "中文技术深度",
+      "publishedAt": "2026-12-30T01:57:00+00:00",
+      "tags": [
+        "开发者",
+        "后端",
+        "中文深度"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 159,
+      "summaryLength": 92,
+      "summaryQuality": "weak",
+      "readerTextZh": "【摘要】QoS1 只保证一件事：确认回执没回到发送方，这条消息还会再来一遍 这不是哪一家的 bug，协议、Broker、客户端库三层都按这个来 所以要解决的不是「让重复不发生」，而是重复到了消费端，怎么让它只产生一次业务效果 一、重复从四处来，只有一处 DUP 会置 1 重复从四个地方来，处置各不相同",
+      "isTranslated": false
+    },
+    {
+      "title": "AI Agent 怎么调用工具？从一次查作业看懂 Function Calling 和 MCP - leikooo",
+      "titleZh": "AI Agent 怎么调用工具？从一次查作业看懂 Function Calling 和 MCP - leikooo",
+      "summary": "【摘要】假设一位助教想让 AI 帮忙干件小事： 帮我看看 CS329Z 第 3 次作业有多少人交了。后台已经有查提交记录的接口，叫 get_submissions。模型也选对了工具，传入 assignment_id=3，接口返回 200，查到 0 条记录。",
+      "originalSummary": "【摘要】假设一位助教想让 AI 帮忙干件小事： 帮我看看 CS329Z 第 3 次作业有多少人交了。后台已经有查提交记录的接口，叫 get_submissions。模型也选对了工具，传入 assignment_id=3，接口返回 200，查到 0 条记录。",
+      "url": "https://www.cnblogs.com/leikooo/p/24117466",
+      "source": "博客园技术文章",
+      "region": "中文技术深度",
+      "publishedAt": "2026-12-30T01:52:00+00:00",
+      "tags": [
+        "开发者",
+        "后端",
+        "中文深度",
+        "AI"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 159,
+      "summaryLength": 103,
+      "summaryQuality": "weak",
+      "readerTextZh": "【摘要】假设一位助教想让 AI 帮忙干件小事： 帮我看看 CS329Z 第 3 次作业有多少人交了 后台已经有查提交记录的接口，叫 get_submissions 模型也选对了工具，传入 assignment_id=3，接口返回 200，查到 0 条记录 」 助教打开课程网站一看， 阅读全文",
+      "isTranslated": false
+    },
+    {
+      "title": "错误不是异常：Vane.Rpc 的八类失败、位段错误码与重试否决 - 风云",
+      "titleZh": "错误不是异常：Vane.Rpc 的八类失败、位段错误码与重试否决 - 风云",
+      "summary": "【摘要】- 八类失败 + `Ok` 共九个分类：Business / Transport / Protocol / Canceled / Timeout / Throttled / Unavailable / Internal，`IsUnhealthy` 只认...。",
+      "originalSummary": "【摘要】- 八类失败 + `Ok` 共九个分类：Business / Transport / Protocol / Canceled / Timeout / Throttled / Unavailable / Internal，`IsUnhealthy` 只认...。",
+      "url": "https://www.cnblogs.com/netcasewqs/p/24116513",
+      "source": "博客园技术文章",
+      "region": "中文技术深度",
+      "publishedAt": "2026-12-30T01:05:00+00:00",
+      "tags": [
+        "开发者",
+        "后端",
+        "中文深度",
+        "AI",
+        "云计算"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 162,
+      "summaryLength": 94,
+      "summaryQuality": "weak",
+      "readerTextZh": "【摘要】- 八类失败 + `Ok` 共九个分类：Business / Transport / Protocol / Canceled / Timeout / Throttled / Unavailable / Internal，`IsUnhealthy` 只认后五类，业务失败、取消、超时都不判下游死刑",
+      "isTranslated": false
+    },
+    {
+      "title": "WorkBuddy又放大招，期待已久的电脑操控能力终于来了 - 程序员晓凡",
+      "titleZh": "WorkBuddy又放大招，期待已久的电脑操控能力终于来了 - 程序员晓凡",
+      "summary": "【摘要】大家好，我是晓凡 现在日常办公中的很多任务大家已经习惯直接交给Agent去做了，它会自己用mcp、cli、脚本，来调用各种工具来完成任务。偏偏公司里一堆老系统就这样，没网页版，没接口，查条记录、填张单子，还得自己打开客户端一个个敲。前段时间，WorkBuddy 新 阅读全文。",
+      "originalSummary": "【摘要】大家好，我是晓凡 现在日常办公中的很多任务大家已经习惯直接交给Agent去做了，它会自己用mcp、cli、脚本，来调用各种工具来完成任务。偏偏公司里一堆老系统就这样，没网页版，没接口，查条记录、填张单子，还得自己打开客户端一个个敲。前段时间，WorkBuddy 新 阅读全文。",
+      "url": "https://www.cnblogs.com/xiezhr/p/24116401",
+      "source": "博客园技术文章",
+      "region": "中文技术深度",
+      "publishedAt": "2026-12-30T00:25:00+00:00",
+      "tags": [
+        "开发者",
+        "后端",
+        "中文深度",
+        "硬件"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 159,
+      "summaryLength": 123,
+      "summaryQuality": "weak",
+      "readerTextZh": "【摘要】大家好，我是晓凡 现在日常办公中的很多任务大家已经习惯直接交给Agent去做了，它会自己用mcp、cli、脚本，来调用各种工具来完成任务 偏偏公司里一堆老系统就这样，没网页版，没接口，查条记录、填张单子，还得自己打开客户端一个个敲 前段时间，WorkBuddy 新 阅读全文",
+      "isTranslated": false
+    },
+    {
+      "title": "狂揽 10 万星，2026 必看的 23 个 RSI 轨迹优化神器 - AI-Frontiers",
+      "titleZh": "狂揽 10 万星，2026 必看的 23 个 RSI 轨迹优化神器 - AI-Frontiers",
+      "summary": "【摘要】原文：https://mp.weixin.qq.com/s/12zGHncVOdASOdBOhNwfAg 写过生产级 AI 智能体的一线工程师，大概率都经历过同一种崩溃。你在本地跑通了十个测试用例，兴冲冲把智能体推上线，结果真实用户一进来，工具调用就开始疯狂报错，上下文越滚越长，模型在死胡同里原地 阅读全文。",
+      "originalSummary": "【摘要】原文：https://mp.weixin.qq.com/s/12zGHncVOdASOdBOhNwfAg 写过生产级 AI 智能体的一线工程师，大概率都经历过同一种崩溃。你在本地跑通了十个测试用例，兴冲冲把智能体推上线，结果真实用户一进来，工具调用就开始疯狂报错，上下文越滚越长，模型在死胡同里原地 阅读全文。",
+      "url": "https://www.cnblogs.com/aifrontiers/p/24092739",
+      "source": "博客园技术文章",
+      "region": "中文技术深度",
+      "publishedAt": "2026-12-30T00:00:00+00:00",
+      "tags": [
+        "开发者",
+        "后端",
+        "中文深度",
+        "AI"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 159,
+      "summaryLength": 136,
+      "summaryQuality": "weak",
+      "readerTextZh": "【摘要】原文：https://mp.weixin.qq.com/s/12zGHncVOdASOdBOhNwfAg 写过生产级 AI 智能体的一线工程师，大概率都经历过同一种崩溃 你在本地跑通了十个测试用例，兴冲冲把智能体推上线，结果真实用户一进来，工具调用就开始疯狂报错，上下文越滚越长，模型在死胡同里原地 阅读全文",
+      "isTranslated": false
+    },
+    {
+      "title": "开源 Rust 工作台 MateOne v0.3.2 发布：统一纳管 30 款 AI CLI，内置替代 IDEA/Navicat/SecureCRT/Postman/K8s 的全套研发面板",
+      "titleZh": "开源 Rust 工作台 MateOne v0.3.2 发布：统一纳管 30 款 AI CLI，内置替代 IDEA/Navicat/SecureCRT/Postman/K8s 的",
+      "summary": "先低头看一眼你现在电脑的 Dock 或任务栏： 开着 3 个终端 Tab——左边 Claude Code、中间 Codex、右边 Gemini 或 Kimi，每换一个工具就要记一套命令参数、环境变量和登录态。挂着一个吃掉 4GB 内存的重型 IDE，往往只是为了看一眼 200 行 Git Diff 和 Blame。开着数据库客户端、SSH 工具、API 调试软件，浏览器里还常。",
+      "originalSummary": "先低头看一眼你现在电脑的 Dock 或任务栏： 开着 3 个终端 Tab——左边 Claude Code、中间 Codex、右边 Gemini 或 Kimi，每换一个工具就要记一套命令参数、环境变量和登录态。挂着一个吃掉 4GB 内存的重型 IDE，往往只是为了看一眼 200 行 Git Diff 和 Blame。开着数据库客户端、SSH 工具、API 调试软件，浏览器里还常。",
+      "url": "https://www.oschina.net/news/504635",
+      "source": "开源中国资讯",
+      "region": "中文技术深度",
+      "publishedAt": "2026-12-29T14:02:53+00:00",
+      "tags": [
+        "开源",
+        "开发者",
+        "中文深度",
+        "AI",
+        "云计算"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 194,
+      "summaryLength": 153,
+      "summaryQuality": "weak",
+      "readerTextZh": "先低头看一眼你现在电脑的 Dock 或任务栏： 开着 3 个终端 Tab——左边 Claude Code、中间 Codex、右边 Gemini 或 Kimi，每换一个工具就要记一套命令参数、环境变量和登录态 挂着一个吃掉 4GB 内存的重型 IDE，往往只是为了看一眼 200 行 Git Diff 和 Blame 开着数据库客户端、SSH 工具、API 调试软件，浏览器里还常",
       "isTranslated": false
     },
     {
       "title": "20 字节之后：Vane.Rpc 的帧、24 键元数据与跨语言互操作 - 风云",
       "titleZh": "20 字节之后：Vane.Rpc 的帧、24 键元数据与跨语言互操作 - 风云",
-      "summary": "【摘要】4B 传输前缀 + 20B 定长头 + 24 键 meta + 原始 body，偏移、长度、大端全部固定。VR 多路复用按 requestId 配对，VO 有序 12B 头按 FIFO 配对，同一端点按首帧魔 摘要 ：RPC 的“快”只是结果，能不能被另一门语言独立实现才是协议。本文拆开 Vane.Rpc 的线格式：4B 传输前缀 + 20B 定长头 + 24 键 meta + 原始 body。",
-      "originalSummary": "【摘要】4B 传输前缀 + 20B 定长头 + 24 键 meta + 原始 body，偏移、长度、大端全部固定。VR 多路复用按 requestId 配对，VO 有序 12B 头按 FIFO 配对，同一端点按首帧魔 摘要 ：RPC 的“快”只是结果，能不能被另一门语言独立实现才是协议。本文拆开 Vane.Rpc 的线格式：4B 传输前缀 + 20B 定长头 + 24 键 meta + 原始 body。",
+      "summary": "【摘要】4B 传输前缀 + 20B 定长头 + 24 键 meta + 原始 body，偏移、长度、大端全部固定。24 键 meta 用 3B 存在位掩码先声明哪些键出现，再按编号写值，不按字段名排序。VR 多路复用按 requestId 配对，VO 有序 12B 头按 FIFO 配对，同一端点按首帧魔... 阅读全文。",
+      "originalSummary": "【摘要】4B 传输前缀 + 20B 定长头 + 24 键 meta + 原始 body，偏移、长度、大端全部固定。24 键 meta 用 3B 存在位掩码先声明哪些键出现，再按编号写值，不按字段名排序。VR 多路复用按 requestId 配对，VO 有序 12B 头按 FIFO 配对，同一端点按首帧魔... 阅读全文。",
       "url": "https://www.cnblogs.com/netcasewqs/p/24113621",
       "source": "博客园技术文章",
       "region": "中文技术深度",
@@ -336,61 +600,18 @@
         "中文深度",
         "云计算"
       ],
-      "analysisMethod": "article-text",
-      "sourceTextLength": 3259,
-      "summaryLength": 146,
-      "summaryQuality": "weak",
-      "readerTextZh": "【摘要】4B 传输前缀 + 20B 定长头 + 24 键 meta + 原始 body，偏移、长度、大端全部固定 24 键 meta 用 3B 存在位掩码先声明哪些键出现，再按编号写值，不按字段名排序 VR 多路复用按 requestId 配对，VO 有序 12B 头按 FIFO 配对，同一端点按首帧魔... 阅读全文 4B 传输前缀 + 20B 定长头 + 24 键 meta + 原始 body，偏移、长度、大端全部固定 VR 多路复用按 requestId 配对，VO 有序 12B 头按 FIFO 配对，同一端点按首帧魔 4B 传输前缀 + 20B 定长头 + 24 键 meta + 原始 body，偏移、长度、大端全部固定 VR 多路复用按 requestId 配对，VO 有序 12B 头按 FIFO 配对，同一端点按首帧魔 摘要 ：RPC 的“快”只是结果，能不能被另一门语言独立实现才是协议 本文拆开 Vane.Rpc 的线格式：4B 传输前缀 + 20B 定长头 + 24 键 meta + 原始 body 给出 C# 与 Python 两端的头解析代码、有序模式 12B 头、6 条拒收规则，以及 interop/vectors.json 的逐字节对拍口径 定长头 ： magic(2B) + version(1B) + flags(1B) + requestId(8B) + metaLength(4B) + bodyLength(4B) ，全部大端，偏移固定 固定 schema ：24 个 meta 键按编号写值，3B 存在位掩码先说明“哪些键出现”，没出现的不写空字节 双模式 ： VR 多路复用 20B 头，按 id 配对 VO 有序 12B 头，按 FIFO 配对，同一端点按首帧魔数自动选 可互操作 ：不靠文档“描述得像”，靠 interop/vectors.json 的 hex 逐字节对拍",
-      "isTranslated": false
-    },
-    {
-      "title": "从零构建 MAUI 通用 H5 壳 (十六) 扫码枪与厂商设备扩展 - AlexChow",
-      "titleZh": "从零构建 MAUI 通用 H5 壳 (十六) 扫码枪与厂商设备扩展 - AlexChow",
-      "summary": "【摘要】第 16 篇：扫码枪与厂商设备扩展 上一章梳理了应用发布准备。回到工厂现场，既有相机，也有模拟键盘输入的扫码枪、Android PDA 广播扫码器和带专用 SDK 的打印机。通用壳不可能假设所有设备都使用同一种协议。",
-      "originalSummary": "【摘要】第 16 篇：扫码枪与厂商设备扩展 上一章梳理了应用发布准备。回到工厂现场，既有相机，也有模拟键盘输入的扫码枪、Android PDA 广播扫码器和带专用 SDK 的打印机。通用壳不可能假设所有设备都使用同一种协议。",
-      "url": "https://www.cnblogs.com/densen2014/p/23922084",
-      "source": "博客园技术文章",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-29T12:49:00+00:00",
-      "tags": [
-        "开发者",
-        "后端",
-        "中文深度",
-        "硬件"
-      ],
       "analysisMethod": "feed-text",
-      "sourceTextLength": 159,
-      "summaryLength": 96,
+      "sourceTextLength": 162,
+      "summaryLength": 118,
       "summaryQuality": "weak",
-      "readerTextZh": "【摘要】第 16 篇：扫码枪与厂商设备扩展 上一章梳理了应用发布准备 回到工厂现场，既有相机，也有模拟键盘输入的扫码枪、Android PDA 广播扫码器和带专用 SDK 的打印机 通用壳不可能假设所有设备都使用同一种协议 第七篇已经给扫码页面增加了键盘输入框 本章回顾这一扩展，并将扫码、商品、标签和小票 阅读全文",
-      "isTranslated": false
-    },
-    {
-      "title": "模块 1 · ROS2 初印象：从安装到第一次编译 - 老丁的自我修养",
-      "titleZh": "模块 1 · ROS2 初印象：从安装到第一次编译 - 老丁的自我修养",
-      "summary": "【摘要】模块 1 · ROS2 初印象：从安装到第一次编译 衔接：依赖模块 0。集 标题 本集目标 关键演示 常见坑 1.1 ROS 为什么长这样 理解解决什么问题 通信/工具/生态一张图 当成实时操作系统 1.2 安装 ROS2 Jazzy 装好并能 source loc 阅读全文。",
-      "originalSummary": "【摘要】模块 1 · ROS2 初印象：从安装到第一次编译 衔接：依赖模块 0。集 标题 本集目标 关键演示 常见坑 1.1 ROS 为什么长这样 理解解决什么问题 通信/工具/生态一张图 当成实时操作系统 1.2 安装 ROS2 Jazzy 装好并能 source loc 阅读全文。",
-      "url": "https://www.cnblogs.com/lddzwxy/p/24113362",
-      "source": "博客园技术文章",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-29T11:46:00+00:00",
-      "tags": [
-        "开发者",
-        "后端",
-        "中文深度"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 159,
-      "summaryLength": 108,
-      "summaryQuality": "weak",
-      "readerTextZh": "【摘要】模块 1 · ROS2 初印象：从安装到第一次编译 衔接：依赖模块 0 集 标题 本集目标 关键演示 常见坑 1.1 ROS 为什么长这样 理解解决什么问题 通信/工具/生态一张图 当成实时操作系统 1.2 安装 ROS2 Jazzy 装好并能 source loc 阅读全文",
+      "readerTextZh": "【摘要】4B 传输前缀 + 20B 定长头 + 24 键 meta + 原始 body，偏移、长度、大端全部固定 24 键 meta 用 3B 存在位掩码先声明哪些键出现，再按编号写值，不按字段名排序 VR 多路复用按 requestId 配对，VO 有序 12B 头按 FIFO 配对，同一端点按首帧魔... 阅读全文",
       "isTranslated": false
     },
     {
       "title": "微软用 AI 重写 Windows 11 内置“图库”应用，代码命名出现“VibePhotos”",
       "titleZh": "微软用 AI 重写 Windows 11 内置“图库”应用，代码命名出现“VibePhotos”",
-      "summary": "Windows 工程师近日分享了用 AI 重构 Windows 11 内置照片应用\"Gallery\"的经历，并表示最开始用的是 Claude Code，之后才转到 GitHub Copilot。据工程师描述，2024 年底，团队已经在 VS Code 里用 GitHub Copilot 搭过一个玩具级的 WebGL 画廊。我们倡导开源协作，以内容为核心，并以 AI 提升知识的获取与创作效率，围绕智库、造物与交流形成实践闭环，让开发者在同一生态中发现项目、应用方案并与社区共建 OSCHINA.NET 是面向开发者的开源与 AI 生态社区。",
-      "originalSummary": "Windows 工程师近日分享了用 AI 重构 Windows 11 内置照片应用\"Gallery\"的经历，并表示最开始用的是 Claude Code，之后才转到 GitHub Copilot。据工程师描述，2024 年底，团队已经在 VS Code 里用 GitHub Copilot 搭过一个玩具级的 WebGL 画廊。我们倡导开源协作，以内容为核心，并以 AI 提升知识的获取与创作效率，围绕智库、造物与交流形成实践闭环，让开发者在同一生态中发现项目、应用方案并与社区共建 OSCHINA.NET 是面向开发者的开源与 AI 生态社区。",
+      "summary": "Windows 工程师近日分享了用 AI 重构 Windows 11 内置照片应用\"Gallery\"的经历，并表示最开始用的是 Claude Code，之后才转到 GitHub Copilot。据工程师描述，2024 年底，团队已经在 VS Code 里用 GitHub Copilot 搭过一个玩具级的 WebGL 画廊。2025 年初又试过把每张照片当成页面上的独立元素。",
+      "originalSummary": "Windows 工程师近日分享了用 AI 重构 Windows 11 内置照片应用\"Gallery\"的经历，并表示最开始用的是 Claude Code，之后才转到 GitHub Copilot。据工程师描述，2024 年底，团队已经在 VS Code 里用 GitHub Copilot 搭过一个玩具级的 WebGL 画廊。2025 年初又试过把每张照片当成页面上的独立元素。",
       "url": "https://www.oschina.net/news/504634/windows11-photos-app-front-end-rebuilt-with-ai-agents",
       "source": "开源中国资讯",
       "region": "中文技术深度",
@@ -399,14 +620,13 @@
         "开源",
         "开发者",
         "中文深度",
-        "AI",
-        "软件工程"
+        "AI"
       ],
-      "analysisMethod": "article-text",
-      "sourceTextLength": 426,
-      "summaryLength": 230,
-      "summaryQuality": "medium",
-      "readerTextZh": "Windows 工程师近日分享了用 AI 重构 Windows 11 内置照片应用\"Gallery\"的经历，并表示最开始用的是 Claude Code，之后才转到 GitHub Copilot 据工程师描述，2024 年底，团队已经在 VS Code 里用 GitHub Copilot 搭过一个玩具级的 WebGL 画廊 2025 年初又试过把每张照片当成页面上的独立元素 OSCHINA.NET 是面向开发者的开源与 AI 生态社区 我们倡导开源协作，以内容为核心，并以 AI 提升知识的获取与创作效率，围绕智库、造物与交流形成实践闭环，让开发者在同一生态中发现项目、应用方案并与社区共建 OSCHINA.NET 是面向开发者的开源与 AI 生态社区 我们倡导开源协作，以内容为核心，并以 AI 提升知识的获取与创作效率，围绕智库、造物与交流形成实践闭环，让开发者在同一生态中发现项目、应用方案并与社区共建",
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 208,
+      "summaryLength": 159,
+      "summaryQuality": "weak",
+      "readerTextZh": "Windows 工程师近日分享了用 AI 重构 Windows 11 内置照片应用\"Gallery\"的经历，并表示最开始用的是 Claude Code，之后才转到 GitHub Copilot 据工程师描述，2024 年底，团队已经在 VS Code 里用 GitHub Copilot 搭过一个玩具级的 WebGL 画廊 2025 年初又试过把每张照片当成页面上的独立元素",
       "isTranslated": false
     },
     {
@@ -452,51 +672,6 @@
       "summaryLength": 159,
       "summaryQuality": "weak",
       "readerTextZh": "把已有的 Fortran 或 C 程序迁移到 Tenstorrent 加速器，开发者通常需要重新安排数据分块、核心间通信和同步 爱丁堡大学并行计算中心的 Jake Davies 和 Nick Brown 开发了一套编译流程，让程序员保留原有循环，只需用一两行 OpenMP 或 OpenACC 指令标明需要交给加速器执行的部分 编译器先把循环转换成张量运算，再逐层",
-      "isTranslated": false
-    },
-    {
-      "title": "上下文窗口满了之后，AI 编程工具到底丢掉了什么？ - CodeFlowAI",
-      "titleZh": "上下文窗口满了之后，AI 编程工具到底丢掉了什么？ - CodeFlowAI",
-      "summary": "【摘要】一个长任务跑到一半，AI 开始重复已经否掉的方案，或者忘了你前面强调过的兼容要求。多数时候不是模型突然变笨，而是上下文窗口接近上限，引擎做了一次压缩。本文拆开 CodeFlow 里的上下文占用、自动压缩阈值和两套引擎的压缩路径，说清楚压缩到底动了什么、丢了什么，以及怎么让长任务更稳。",
-      "originalSummary": "【摘要】一个长任务跑到一半，AI 开始重复已经否掉的方案，或者忘了你前面强调过的兼容要求。多数时候不是模型突然变笨，而是上下文窗口接近上限，引擎做了一次压缩。本文拆开 CodeFlow 里的上下文占用、自动压缩阈值和两套引擎的压缩路径，说清楚压缩到底动了什么、丢了什么，以及怎么让长任务更稳。",
-      "url": "https://www.cnblogs.com/codeflow/p/24112613",
-      "source": "博客园技术文章",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-29T09:46:00+00:00",
-      "tags": [
-        "开发者",
-        "后端",
-        "中文深度",
-        "AI",
-        "软件工程"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 151,
-      "summaryLength": 130,
-      "summaryQuality": "weak",
-      "readerTextZh": "【摘要】一个长任务跑到一半，AI 开始重复已经否掉的方案，或者忘了你前面强调过的兼容要求 多数时候不是模型突然变笨，而是上下文窗口接近上限，引擎做了一次压缩 本文拆开 CodeFlow 里的上下文占用、自动压缩阈值和两套引擎的压缩路径，说清楚压缩到底动了什么、丢了什么，以及怎么让长任务更稳",
-      "isTranslated": false
-    },
-    {
-      "title": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单",
-      "titleZh": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单",
-      "summary": "上周社区速递：社区速递 171｜iPhon 查看全文 除了首页时间流和侧栏的精选展位，少数派 Matrix 社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启 Matrix 周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。当时因为对 GPT-4 时代的模型幻觉还有心理阴影，因此态度比较谨慎，甚至认为 AI 做的东西不太可用 但下半年以来用的越来越狠，先是买了小米 MiMo Token Plan 三十元档，结果一接 miloco 全天候视觉...。",
-      "originalSummary": "上周社区速递：社区速递 171｜iPhon 查看全文 除了首页时间流和侧栏的精选展位，少数派 Matrix 社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启 Matrix 周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。当时因为对 GPT-4 时代的模型幻觉还有心理阴影，因此态度比较谨慎，甚至认为 AI 做的东西不太可用 但下半年以来用的越来越狠，先是买了小米 MiMo Token Plan 三十元档，结果一接 miloco 全天候视觉...。",
-      "url": "https://sspai.com/post/121846",
-      "source": "少数派深度",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-29T09:03:00+00:00",
-      "tags": [
-        "工具",
-        "数字生活",
-        "中文深度",
-        "AI"
-      ],
-      "analysisMethod": "article-text",
-      "sourceTextLength": 2825,
-      "summaryLength": 205,
-      "summaryQuality": "weak",
-      "readerTextZh": "除了首页时间流和侧栏的精选展位，少数派 Matrix 社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启 Matrix 周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家 上周社区速递：社区速递 171｜iPhon 查看全文 除了首页时间流和侧栏的精选展位，少数派 Matrix 社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启 Matrix 周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家 上周社区速递：社区速递 171｜iPhon 除了首页时间流和侧栏的精选展位，少数派 Matrix 社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启 Matrix 周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家 上周社区速递：社区速递 171｜iPhon 除了首页时间流和侧栏的精选展位，少数派 Matrix 社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启 Matrix 周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家 上周社区速递： 社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据 为了让作者的投稿尽快与广大读者见面，我们调整了《新玩意》栏目中作者投稿部分的呈现方式和周期，作者投稿的「新玩意」后续会迁移至本栏目 投稿渠道与奖励方式仍与以往完全一致，详情参见文末 我们相信新鲜火热出炉的分享更能赢得大家的喜爱，也欢迎广大读者朋友们踊跃投稿 最近对扫街兴趣很大，喜欢在北京的大街胡同徒步，深度感受北京的繁华和历史的同时，记录下眼睛看到的那些有意思的瞬间 于是想挑选一台趁手的机器 之前长期使用过索尼 a6000，也体验过朋友的富士 X-E5 和索尼 a7C2，定焦、小三元变焦镜头也都尝试过 因为我更偏爱相机直出的效果，不想花大量时间在后期修图和调色上，朋友便给我推荐了富士 X100VI，定焦，便携，好看 但去店里摸了摸，感觉很普通，太像一台标准的「工作机」了——既然如此，要不直接一步到位，试试徕卡？",
       "isTranslated": false
     },
     {
@@ -565,50 +740,6 @@
       "isTranslated": false
     },
     {
-      "title": "去中心化的内网聊天软件是如何实现离线消息的？ - zhuweisky",
-      "titleZh": "去中心化的内网聊天软件是如何实现离线消息的？ - zhuweisky",
-      "summary": "【摘要】去中心化的内网聊天软件（如Lachat）是没有中心服务器来暂存离线消息的，那当对方关机了，离线消息该存放哪里呢？。Lachat 的做法是：把发送方自己的电脑变成“邮箱”，等对方上线再逐条补发。原理：消息留在发送方，而不是服务器 中心化 IM 的离线消息很好理解：A 发 阅读全文。",
-      "originalSummary": "【摘要】去中心化的内网聊天软件（如Lachat）是没有中心服务器来暂存离线消息的，那当对方关机了，离线消息该存放哪里呢？。Lachat 的做法是：把发送方自己的电脑变成“邮箱”，等对方上线再逐条补发。原理：消息留在发送方，而不是服务器 中心化 IM 的离线消息很好理解：A 发 阅读全文。",
-      "url": "https://www.cnblogs.com/zhuweisky/p/24111721",
-      "source": "博客园技术文章",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-29T08:37:00+00:00",
-      "tags": [
-        "开发者",
-        "后端",
-        "中文深度",
-        "硬件"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 159,
-      "summaryLength": 121,
-      "summaryQuality": "weak",
-      "readerTextZh": "【摘要】去中心化的内网聊天软件（如Lachat）是没有中心服务器来暂存离线消息的，那当对方关机了，离线消息该存放哪里呢？ Lachat 的做法是：把发送方自己的电脑变成“邮箱”，等对方上线再逐条补发 原理：消息留在发送方，而不是服务器 中心化 IM 的离线消息很好理解：A 发 阅读全文",
-      "isTranslated": false
-    },
-    {
-      "title": "top-k、top-p 和 temperature：用 DeepSeek API 实跑，看参数怎么改输出 - wang_yb",
-      "titleZh": "top-k、top-p 和 temperature：用 DeepSeek API 实跑，看参数怎么改输出 - wang_yb",
-      "summary": "【摘要】调大模型接口时，temperature、top-p、top-k 这三个名字常一起出现，可 DeepSeek 的请求体里只有前两个。它们各管什么，只改其中一个又会让同一句 prompt 的输出差多少？。实跑里，同一句 prompt 的 temperature 从 0 调到 1.8，10 次里不同句子 阅读全文。",
-      "originalSummary": "【摘要】调大模型接口时，temperature、top-p、top-k 这三个名字常一起出现，可 DeepSeek 的请求体里只有前两个。它们各管什么，只改其中一个又会让同一句 prompt 的输出差多少？。实跑里，同一句 prompt 的 temperature 从 0 调到 1.8，10 次里不同句子 阅读全文。",
-      "url": "https://www.cnblogs.com/wang_yb/p/24111700",
-      "source": "博客园技术文章",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-29T08:36:00+00:00",
-      "tags": [
-        "开发者",
-        "后端",
-        "中文深度",
-        "AI"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 159,
-      "summaryLength": 129,
-      "summaryQuality": "weak",
-      "readerTextZh": "【摘要】调大模型接口时，temperature、top-p、top-k 这三个名字常一起出现，可 DeepSeek 的请求体里只有前两个 它们各管什么，只改其中一个又会让同一句 prompt 的输出差多少？ 实跑里，同一句 prompt 的 temperature 从 0 调到 1.8，10 次里不同句子 阅读全文",
-      "isTranslated": false
-    },
-    {
       "title": "2027 年，Code2Video 会长出更多重磅能力",
       "titleZh": "2027 年，Code2Video 会长出更多重磅能力",
       "summary": "最近这段时间，一批用代码直接“算”出来的视频密集刷屏：从 30 亿 Token 复原圆明园、15 亿 Token 漫游《清明上河图》，到 Claude Opus 5.6 跑通函数式 3D 动画，再到用 Blender 代码跑出 480 Hz 物理仿真的拉力赛短...。把这些案子连起来看，我对 2027 年的 Code2Video、视频模型定价以及游戏引擎的变化，有了几个很明确。",
@@ -628,28 +759,6 @@
       "summaryLength": 151,
       "summaryQuality": "weak",
       "readerTextZh": "最近这段时间，一批用代码直接“算”出来的视频密集刷屏：从 30 亿 Token 复原圆明园、15 亿 Token 漫游《清明上河图》，到 Claude Opus 5.6 跑通函数式 3D 动画，再到用 Blender 代码跑出 480 Hz 物理仿真的拉力赛短片 把这些案子连起来看，我对 2027 年的 Code2Video、视频模型定价以及游戏引擎的变化，有了几个很明确",
-      "isTranslated": false
-    },
-    {
-      "title": "C# .NET 周刊 ｜2026 年 10 月 2 期 - InCerry",
-      "titleZh": "C# .NET 周刊 ｜2026 年 10 月 2 期 - InCerry",
-      "summary": "【摘要】国内文章 SimdPaddleOCR 2.0：再快15倍！。见证纯C#驱动的GPU性能核弹 https://www.cnblogs.com/sdcb/p/23230144/20261003-simdpaddleocr-2 文章介绍 SimdPaddleOCR 2.0 的纯 C#...。",
-      "originalSummary": "【摘要】国内文章 SimdPaddleOCR 2.0：再快15倍！。见证纯C#驱动的GPU性能核弹 https://www.cnblogs.com/sdcb/p/23230144/20261003-simdpaddleocr-2 文章介绍 SimdPaddleOCR 2.0 的纯 C#...。",
-      "url": "https://www.cnblogs.com/InCerry/p/-/dotnet_week_26_10_2",
-      "source": "博客园技术文章",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-29T07:51:00+00:00",
-      "tags": [
-        "开发者",
-        "后端",
-        "中文深度",
-        "芯片"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 159,
-      "summaryLength": 115,
-      "summaryQuality": "weak",
-      "readerTextZh": "【摘要】国内文章 SimdPaddleOCR 2.0：再快15倍！ 见证纯C#驱动的GPU性能核弹 https://www.cnblogs.com/sdcb/p/23230144/20261003-simdpaddleocr-2 文章介绍 SimdPaddleOCR 2.0 的纯 C# OCR 实现，新增 V 阅读全文",
       "isTranslated": false
     },
     {
@@ -673,116 +782,6 @@
       "summaryLength": 142,
       "summaryQuality": "weak",
       "readerTextZh": "马斯克近日在 X 上披露了 Grok 下一代大模型 Grok 4.8 的训练细节，这款拥有 3.6 万亿参数的循环架构模型用 22 万块英伟达 GB300 训练，预计约 20 天完成，训练规模约 130 万亿 token，采用两轮循环设置（k=2） 马斯克称，如果沿用此前的软件栈，完成同类训练可能需要超过半年 「用那套笨重的旧 JAX 栈，它不仅无法支",
-      "isTranslated": false
-    },
-    {
-      "title": "将记忆与 Harness 吸收进模型：在精确基底上的在线注意力 - 缄默火",
-      "titleZh": "将记忆与 Harness 吸收进模型：在精确基底上的在线注意力 - 缄默火",
-      "summary": "【摘要】将记忆与 Harness 吸收进模型：在精确基底上的在线注意力 Absorb Memory and Harness into the Model: Online Attention over an Exact Substrate 过去三年，AI 行业一...。",
-      "originalSummary": "【摘要】将记忆与 Harness 吸收进模型：在精确基底上的在线注意力 Absorb Memory and Harness into the Model: Online Attention over an Exact Substrate 过去三年，AI 行业一...。",
-      "url": "https://www.cnblogs.com/zhixingr/p/24110305",
-      "source": "博客园技术文章",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-29T07:08:00+00:00",
-      "tags": [
-        "开发者",
-        "后端",
-        "中文深度",
-        "AI"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 159,
-      "summaryLength": 108,
-      "summaryQuality": "weak",
-      "readerTextZh": "【摘要】将记忆与 Harness 吸收进模型：在精确基底上的在线注意力 Absorb Memory and Harness into the Model: Online Attention over an Exact Substrate 过去三年，AI 行业一直把长程 Agent 能力当作一个\"管道问题\"（ 阅读全文",
-      "isTranslated": false
-    },
-    {
-      "title": "LuBan Agent - yswenli",
-      "titleZh": "LuBan Agent - yswenli",
-      "summary": "【摘要】一套核心运行时，三种客户端形态：命令行 TUI、桌面外壳、本地 Agent 服务（网页工作台）。对话、工具调用、文件读写、Git 管理、知识库检索都在你自己的机器上跑，模型只负责思考与决策。一句话说清它是什么 你对着它说「帮我看看这个仓库的会话是怎么存的」，它会自己去找文件、读代码、画表格、给出 阅读全文。",
-      "originalSummary": "【摘要】一套核心运行时，三种客户端形态：命令行 TUI、桌面外壳、本地 Agent 服务（网页工作台）。对话、工具调用、文件读写、Git 管理、知识库检索都在你自己的机器上跑，模型只负责思考与决策。一句话说清它是什么 你对着它说「帮我看看这个仓库的会话是怎么存的」，它会自己去找文件、读代码、画表格、给出 阅读全文。",
-      "url": "https://www.cnblogs.com/yswenli/p/24110187/lubanagent",
-      "source": "博客园技术文章",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-29T07:01:00+00:00",
-      "tags": [
-        "开发者",
-        "后端",
-        "中文深度",
-        "AI"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 159,
-      "summaryLength": 130,
-      "summaryQuality": "weak",
-      "readerTextZh": "【摘要】一套核心运行时，三种客户端形态：命令行 TUI、桌面外壳、本地 Agent 服务（网页工作台） 对话、工具调用、文件读写、Git 管理、知识库检索都在你自己的机器上跑，模型只负责思考与决策 一句话说清它是什么 你对着它说「帮我看看这个仓库的会话是怎么存的」，它会自己去找文件、读代码、画表格、给出 阅读全文",
-      "isTranslated": false
-    },
-    {
-      "title": "谷歌分享基于 ADK 和 MCP 搭建供应链 AI 平台的工程经验",
-      "titleZh": "谷歌分享基于 ADK 和 MCP 搭建供应链 AI 平台的工程经验",
-      "summary": "数据中心里最贵的零件不是服务器，而是冷水机组、发电机、变压器这类长周期机电设备，它们制造周期在 9 到 12 个月以上，一批设备漏单就可能让整个机房大厅延期。这些资产的采购、交付、排期分散在 ERP 采购单、供应商承诺门户、总协议、工程 BOM 和施工计划里，加起来上百个数据源、十几个业务系统。",
-      "originalSummary": "数据中心里最贵的零件不是服务器，而是冷水机组、发电机、变压器这类长周期机电设备，它们制造周期在 9 到 12 个月以上，一批设备漏单就可能让整个机房大厅延期。这些资产的采购、交付、排期分散在 ERP 采购单、供应商承诺门户、总协议、工程 BOM 和施工计划里，加起来上百个数据源、十几个业务系统。",
-      "url": "https://www.oschina.net/news/504615/google-supply-chain-ai-platform-with-adk-and-mcp",
-      "source": "开源中国资讯",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-29T06:54:45+00:00",
-      "tags": [
-        "开源",
-        "开发者",
-        "中文深度",
-        "AI"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 164,
-      "summaryLength": 126,
-      "summaryQuality": "weak",
-      "readerTextZh": "数据中心里最贵的零件不是服务器，而是冷水机组、发电机、变压器这类长周期机电设备，它们制造周期在 9 到 12 个月以上，一批设备漏单就可能让整个机房大厅延期 这些资产的采购、交付、排期分散在 ERP 采购单、供应商承诺门户、总协议、工程 BOM 和施工计划里，加起来上百个数据源、十几个业务系统",
-      "isTranslated": false
-    },
-    {
-      "title": "🔥企业数据 安全访问平台 v6.6.0 发布",
-      "titleZh": "🔥企业数据 安全访问平台 v6.6.0 发布",
-      "summary": "ApiGo 是面向企业的 AI Agent受控数据访问网关与 API 与 MCP 构建平台。采用多数据库插件化架构设计，支持接入（mysql、oracle、postgresql、达梦、TiDB、Kingbase、StarRocks）等SQL或/NoSQL数据源。帮助企业在不重构现有业务系统的情况下，将分散在数据库、ERP、MES、WMS、CRM 等系统中的数据和业务能力，快速转换为可。",
-      "originalSummary": "ApiGo 是面向企业的 AI Agent受控数据访问网关与 API 与 MCP 构建平台。采用多数据库插件化架构设计，支持接入（mysql、oracle、postgresql、达梦、TiDB、Kingbase、StarRocks）等SQL或/NoSQL数据源。帮助企业在不重构现有业务系统的情况下，将分散在数据库、ERP、MES、WMS、CRM 等系统中的数据和业务能力，快速转换为可。",
-      "url": "https://www.oschina.net/news/504614",
-      "source": "开源中国资讯",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-29T06:45:35+00:00",
-      "tags": [
-        "开源",
-        "开发者",
-        "中文深度",
-        "AI",
-        "安全"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 197,
-      "summaryLength": 167,
-      "summaryQuality": "weak",
-      "readerTextZh": "ApiGo 是面向企业的 AI Agent受控数据访问网关与 API 与 MCP 构建平台 采用多数据库插件化架构设计，支持接入（mysql、oracle、postgresql、达梦、TiDB、Kingbase、StarRocks）等SQL或/NoSQL数据源 帮助企业在不重构现有业务系统的情况下，将分散在数据库、ERP、MES、WMS、CRM 等系统中的数据和业务能力，快速转换为可",
-      "isTranslated": false
-    },
-    {
-      "title": "07 · Dockerfile 与构建：写得对、建得快、体积小 - diligently",
-      "titleZh": "07 · Dockerfile 与构建：写得对、建得快、体积小 - diligently",
-      "summary": "【摘要】一句话结论：Dockerfile 的三件事可以分开优化——对不对看多阶段与基础镜像，快不快看层顺序与缓存挂载，小不小看最终阶段里到底装了什么。一、每条指令都是一个层，构建上下文也一样要付代价 先建立两个基本事实： RUN / COPY / ADD 每条指令生成一 阅读全文。",
-      "originalSummary": "【摘要】一句话结论：Dockerfile 的三件事可以分开优化——对不对看多阶段与基础镜像，快不快看层顺序与缓存挂载，小不小看最终阶段里到底装了什么。一、每条指令都是一个层，构建上下文也一样要付代价 先建立两个基本事实： RUN / COPY / ADD 每条指令生成一 阅读全文。",
-      "url": "https://www.cnblogs.com/luo12828-foxmail/p/24042743",
-      "source": "博客园技术文章",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-29T06:32:00+00:00",
-      "tags": [
-        "开发者",
-        "后端",
-        "中文深度"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 159,
-      "summaryLength": 118,
-      "summaryQuality": "weak",
-      "readerTextZh": "【摘要】一句话结论：Dockerfile 的三件事可以分开优化——对不对看多阶段与基础镜像，快不快看层顺序与缓存挂载，小不小看最终阶段里到底装了什么 一、每条指令都是一个层，构建上下文也一样要付代价 先建立两个基本事实： RUN / COPY / ADD 每条指令生成一 阅读全文",
       "isTranslated": false
     },
     {
