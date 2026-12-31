@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T19:02:48.033851+00:00",
-  "nextUpdate": "2026-12-31T07:02:48.033851+00:00",
+  "updatedAt": "2026-12-31T04:58:09.322355+00:00",
+  "nextUpdate": "2026-12-31T16:58:09.322355+00:00",
   "sources": [
     {
       "name": "InfoQ 中文公众号候选源",
@@ -76,26 +76,25 @@
   "errors": [],
   "items": [
     {
-      "title": "国芯训国模！摩尔线程发布旗舰 GPU S6000：DeepSeek 跑出 480 Token/s，万亿科学模型已开训",
-      "titleZh": "国芯训国模！摩尔线程发布旗舰 GPU S6000：DeepSeek 跑出 480 Token/s，万亿科学模型已开训",
-      "summary": "京东集团技术委员会主席曹鹏在现场透露，京东已经开始测试 S6000，并计划于 2027 年与摩尔线程共建十万卡级集群 摩尔线程创始人、董事长兼 CEO 张建中给出了一个颇为激进的预测。这也是摩尔线程推出十万卡级集群方案的原因 在张建中看来，中国在能源、基础设施以及 AI 应用方面具备一定优势，而在模型和芯片两个方面，与国际前沿水平的差距已经开始显现。据现场公布的测试数据， 在运行 DeepSeek-V4.1-Flash 时，S6000 的单用户输出速度达到每秒 480 个 Token 不过，随着模型参数规模扩大、多模态应用增多以及上下文长度增加，张建中认为，FP4...。",
-      "originalSummary": "京东集团技术委员会主席曹鹏在现场透露，京东已经开始测试 S6000，并计划于 2027 年与摩尔线程共建十万卡级集群 摩尔线程创始人、董事长兼 CEO 张建中给出了一个颇为激进的预测。这也是摩尔线程推出十万卡级集群方案的原因 在张建中看来，中国在能源、基础设施以及 AI 应用方面具备一定优势，而在模型和芯片两个方面，与国际前沿水平的差距已经开始显现。据现场公布的测试数据， 在运行 DeepSeek-V4.1-Flash 时，S6000 的单用户输出速度达到每秒 480 个 Token 不过，随着模型参数规模扩大、多模态应用增多以及上下文长度增加，张建中认为，FP4...。",
-      "url": "https://www.infoq.cn/article/RaY62YGCUvPPq8Pa9aUC?utm_source=rss&utm_medium=article",
+      "title": "Java 近期新闻：Oracle CSPU、jitNN、JNoSQL、Grails、LangChain4j CDI、Eclipse Conatia",
+      "titleZh": "Java 近期新闻：Oracle CSPU、jitNN、JNoSQL、Grails、LangChain4j CDI、Eclipse Conatia",
+      "summary": "本文是 Java 的近期新闻，内容涉及：Oracle CSPU、jitNN、JNoSQL、Grails、LangChain4j CDI、Eclipse Conatia 本文是 Java 的近期新闻，内容涉及：Oracle CSPU、jitNN、JNoSQL、G...。要了解关于这个构建的更多细节，请参阅 发布说明 JDK 29 的 早期访问构建 Build 3 发布，它是 Build 2 的 升级 ，修复了初期的一些 问题。发布说明目前尚未发布 对于 JDK 28 和 JDK 29 ，欢迎开发者通过 Java Bug 数据库 报告 Bug beestream.ai 团队（来自 TornadoVM 的创建者） 推出 了一个...。",
+      "originalSummary": "本文是 Java 的近期新闻，内容涉及：Oracle CSPU、jitNN、JNoSQL、Grails、LangChain4j CDI、Eclipse Conatia 本文是 Java 的近期新闻，内容涉及：Oracle CSPU、jitNN、JNoSQL、G...。要了解关于这个构建的更多细节，请参阅 发布说明 JDK 29 的 早期访问构建 Build 3 发布，它是 Build 2 的 升级 ，修复了初期的一些 问题。发布说明目前尚未发布 对于 JDK 28 和 JDK 29 ，欢迎开发者通过 Java Bug 数据库 报告 Bug beestream.ai 团队（来自 TornadoVM 的创建者） 推出 了一个...。",
+      "url": "https://www.infoq.cn/article/wEvOAMjYXg1RMUfVz2Vz?utm_source=rss&utm_medium=article",
       "source": "InfoQ 中文深度",
       "region": "中文技术深度",
-      "publishedAt": "2026-12-30T20:30:14+00:00",
+      "publishedAt": "2026-12-31T12:00:00+00:00",
       "tags": [
         "架构",
         "软件工程",
         "中文深度",
-        "AI",
-        "芯片"
+        "AI"
       ],
       "analysisMethod": "article-text",
-      "sourceTextLength": 2303,
-      "summaryLength": 250,
+      "sourceTextLength": 3286,
+      "summaryLength": 249,
       "summaryQuality": "strong",
-      "readerTextZh": "随着新一代 GPU 陆续推出，AI Coding 究竟能在多大程度上缩短软件生态的建设周期，也将成为检验 MUSA 6 实际价值的一个重要指标 随着新一代 GPU 陆续推出，AI Coding 究竟能在多大程度上缩短软件生态的建设周期，也将成为检验 MUSA 6 实际价值的一个重要指标 12 月 29 日，摩尔线程在北京举行的 2026 MUSA 开发者大会（MDC 2026）上发布新一代旗舰 GPU MTT S6000，以及基于这款芯片打造的服务器 SGX6000H、超节点 C256 和夸娥（KUAE）3.0 十万卡级智算集群方案 据摩尔线程披露， S6000 的 AI 算力达到上一代 S5000 的 3 倍 京东集团技术委员会主席曹鹏在现场透露，京东已经开始测试 S6000，并计划于 2027 年与摩尔线程共建十万卡级集群 摩尔线程创始人、董事长兼 CEO 张建中给出了一个颇为激进的预测 他认为， 到 2027 年，大模型的参数规模得达到 5 万亿以上才有竞争力，想进入全球前三，可能需要超过 10 万亿参数 这也是摩尔线程推出十万卡级集群方案的原因 在张建中看来，中国在能源、基础设施以及 AI 应用方面具备一定优势，而在模型和芯片两个方面，与国际前沿水平的差距已经开始显现 他认为，追根溯源，芯片供应和大规模算力集群的不足，是制约前沿模型训练的重要因素 围绕这一判断，摩尔线程此次集中发布了十余款软硬件产品及解决方案 其中，面向数据中心的推理卡 MTT T1000 配备 192GB 显存，面向个人开发者和游戏玩家的全功能显卡 MTT S180 则把显存容量做到了 96GB 与硬件一同发布的 MUSA 6 软件栈，也开始把算子优化、科学计算软件迁移等工作交给 AI 智能体 发布 S6000 之前，张建中先在台上展示了一片晶圆 他称，这片晶圆实现了全国产化，来自摩尔线程三年前启动的“庐山”工程 据他介绍，参与这项工程的合作伙伴有数百家 除了芯片设计、晶圆制造和封装测试，各方还要一起解决制程开发、国产 EDA 工具适配、芯片间高速互联、2.5D 和 3D 先进封装、高功...",
+      "readerTextZh": "本文是 Java 的近期新闻，内容涉及：Oracle CSPU、jitNN、JNoSQL、Grails、LangChain4j CDI、Eclipse Conatia 本文是 Java 的近期新闻，内容涉及：Oracle CSPU、jitNN、JNoSQL、Grails、LangChain4j CDI、Eclipse Conatia 甲骨文发布了 2026 年 12 月的“ 关键安全补丁更新公告 ”（CSPU），但其中并未包含针对 Java SE 的具体内容 JDK 28 的 早期访问构建 Build 29 发布，它是 Build 28 的 升级 ，修复了各种 问题 要了解关于这个构建的更多细节，请参阅 发布说明 JDK 29 的 早期访问构建 Build 3 发布，它是 Build 2 的 升级 ，修复了初期的一些 问题 发布说明目前尚未发布 对于 JDK 28 和 JDK 29 ，欢迎开发者通过 Java Bug 数据库 报告 Bug beestream.ai 团队（来自 TornadoVM 的创建者） 推出 了一个新的面向 JVM 的开源机器学习和深度学习库 jitNN 该工具基于 TornadoVM 用 Java 编写，其宣传语是：“Python 有 PyTorch ”运算符是 Java 内核，每个训练步骤对应一个任务图 jitNN 可以在 CUDA、OpenCL、HIP 和 Apple Metal 上运行，在 A100 上的平均性能达到编译后 PyTorch 的 0.97 倍 要了解更多详情，请参阅 0.3.0 、 0.2.0 和 0.1.0 版本的 发布说明 ，这些版本均是上周发布的 随着甲骨文公司发布 2026 年 12 月的 关键安全补丁更新 （CSPU），Spring 团队已经修复了涉及多个项目的 共计 58 个 CVE Eclipse JNoSQL 2.0.0 的第二个里程碑版本面向 Jakarta EE 12，提供了 Bug 修复、文档改进、依赖项升级以及以下新功能：支持异步存储库方法，使用 CompletionStage 接口和 Compl...",
       "isTranslated": false
     },
     {
@@ -106,7 +105,7 @@
       "url": "https://tech.meituan.com/2026/10/22/LOOP-AutoResearch.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-30T19:02:10.314273+00:00",
+      "publishedAt": "2026-12-31T04:57:30.280682+00:00",
       "tags": [
         "后端",
         "工程",
@@ -129,7 +128,7 @@
       "url": "https://tech.meituan.com/2026/10/29/AI-Coding-IN-Distributed-Storage-System.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-30T19:02:09.726227+00:00",
+      "publishedAt": "2026-12-31T04:57:29.697214+00:00",
       "tags": [
         "后端",
         "工程",
@@ -151,7 +150,7 @@
       "url": "https://tech.meituan.com/2026/11/02/Meituan-LongCat-2.5.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-30T19:02:09.153371+00:00",
+      "publishedAt": "2026-12-31T04:57:29.118626+00:00",
       "tags": [
         "后端",
         "工程",
@@ -174,7 +173,7 @@
       "url": "https://tech.meituan.com/2026/11/10/Meituan-LongCat-2.5-Open-Source.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-30T19:02:08.572354+00:00",
+      "publishedAt": "2026-12-31T04:57:28.535451+00:00",
       "tags": [
         "后端",
         "工程",
@@ -197,7 +196,7 @@
       "url": "https://tech.meituan.com/2026/11/17/Agent-Evaluation-White-Paper-02.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-30T19:02:07.993156+00:00",
+      "publishedAt": "2026-12-31T04:57:27.952301+00:00",
       "tags": [
         "后端",
         "工程",
@@ -219,7 +218,7 @@
       "url": "https://tech.meituan.com/2026/11/18/Papers-EMNLP-2026.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-30T19:02:07.408707+00:00",
+      "publishedAt": "2026-12-31T04:57:27.368424+00:00",
       "tags": [
         "后端",
         "工程",
@@ -240,7 +239,7 @@
       "url": "https://tech.meituan.com/2026/11/26/Agent-RSI-practice-in-meituan.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-30T19:02:06.827558+00:00",
+      "publishedAt": "2026-12-31T04:57:26.771243+00:00",
       "tags": [
         "后端",
         "工程",
@@ -262,7 +261,7 @@
       "url": "https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-30T19:02:06.241504+00:00",
+      "publishedAt": "2026-12-31T04:57:26.130597+00:00",
       "tags": [
         "后端",
         "工程",
@@ -284,7 +283,7 @@
       "url": "https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-30T19:02:05.660790+00:00",
+      "publishedAt": "2026-12-31T04:57:25.546622+00:00",
       "tags": [
         "后端",
         "工程",
@@ -306,7 +305,7 @@
       "url": "https://tech.meituan.com/2026/12/24/Agent-Evaluation-White-Paper-03-Knowledge-Base.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-30T19:02:05.075622+00:00",
+      "publishedAt": "2026-12-31T04:57:24.962092+00:00",
       "tags": [
         "后端",
         "工程",
@@ -322,25 +321,332 @@
       "isTranslated": false
     },
     {
-      "title": "如何使用three.js/WebGL实现3D医院设备管理 之 移动设备借用与归还 - 魂断蓝桥666",
-      "titleZh": "如何使用three.js/WebGL实现3D医院设备管理 之 移动设备借用与归还 - 魂断蓝桥666",
-      "summary": "【摘要】WebGL three.js 3D 医院设备管理第二课：借用预占、并发版本、定位回执和归还检查，配五张设备库房与借用界面设计图。固定设备找准安装位置就能用很久，移动设备还得把借用状态、位置更新时间这些事情一起交代 最容易让页面说不清楚的，是申请和实际移动之间那段时间。if (event.type==='checked' && device.loanStatus==='checking' && event.passed===true) return {...device,loanSta...。",
-      "originalSummary": "【摘要】WebGL three.js 3D 医院设备管理第二课：借用预占、并发版本、定位回执和归还检查，配五张设备库房与借用界面设计图。固定设备找准安装位置就能用很久，移动设备还得把借用状态、位置更新时间这些事情一起交代 最容易让页面说不清楚的，是申请和实际移动之间那段时间。if (event.type==='checked' && device.loanStatus==='checking' && event.passed===true) return {...device,loanSta...。",
-      "url": "https://www.cnblogs.com/yeyunfei/p/23647048/threejs-webgl-3d-hospital-02",
+      "title": "SpaceX 被曝用 Claude 训练 Grok 并遭封禁，马斯克回应「是我停用他们」",
+      "titleZh": "SpaceX 被曝用 Claude 训练 Grok 并遭封禁，马斯克回应「是我停用他们」",
+      "summary": "《纽约时报》12 月 30 日刊出一篇调查报道，援引十多名 SpaceX 现任与前任员工的说法：过去一年多，SpaceX 的工程师和数据标注团队持续把 Grok 的输出与 Anthropic 模型的答案做对比，有时直接把 Claude 给出的答案导入 Grok。被 Anthropic 发现后，相关访问权限遭到封禁，涉及数百名参与数据标注和模型训练的员工。我们倡导开源协作，以内容为核心，并以 AI 提升知识的获取与创作效率，围绕智库、造物与交流形成实践闭环，让开发者在同一生态中发现项目、应用方案并与社区共建 OSCHINA.NET 是面向开发者的开源与 AI 生态社区。",
+      "originalSummary": "《纽约时报》12 月 30 日刊出一篇调查报道，援引十多名 SpaceX 现任与前任员工的说法：过去一年多，SpaceX 的工程师和数据标注团队持续把 Grok 的输出与 Anthropic 模型的答案做对比，有时直接把 Claude 给出的答案导入 Grok。被 Anthropic 发现后，相关访问权限遭到封禁，涉及数百名参与数据标注和模型训练的员工。我们倡导开源协作，以内容为核心，并以 AI 提升知识的获取与创作效率，围绕智库、造物与交流形成实践闭环，让开发者在同一生态中发现项目、应用方案并与社区共建 OSCHINA.NET 是面向开发者的开源与 AI 生态社区。",
+      "url": "https://www.oschina.net/news/504675",
+      "source": "开源中国资讯",
+      "region": "中文技术深度",
+      "publishedAt": "2026-12-31T04:08:47+00:00",
+      "tags": [
+        "开源",
+        "开发者",
+        "中文深度",
+        "AI",
+        "软件工程"
+      ],
+      "analysisMethod": "article-text",
+      "sourceTextLength": 402,
+      "summaryLength": 248,
+      "summaryQuality": "medium",
+      "readerTextZh": "《纽约时报》12 月 30 日刊出一篇调查报道，援引十多名 SpaceX 现任与前任员工的说法：过去一年多，SpaceX 的工程师和数据标注团队持续把 Grok 的输出与 Anthropic 模型的答案做对比，有时直接把 Claude 给出的答案导入 Grok 被 Anthropic 发现后，相关访问权限遭到封禁，涉及数百名参与数据标注和模型训练的员工 OSCHINA.NET 是面向开发者的开源与 AI 生态社区 我们倡导开源协作，以内容为核心，并以 AI 提升知识的获取与创作效率，围绕智库、造物与交流形成实践闭环，让开发者在同一生态中发现项目、应用方案并与社区共建 OSCHINA.NET 是面向开发者的开源与 AI 生态社区 我们倡导开源协作，以内容为核心，并以 AI 提升知识的获取与创作效率，围绕智库、造物与交流形成实践闭环，让开发者在同一生态中发现项目、应用方案并与社区共建",
+      "isTranslated": false
+    },
+    {
+      "title": "glibc 修复隐藏了 26 年的漏洞，普通用户无需密码即可提权 Root",
+      "titleZh": "glibc 修复隐藏了 26 年的漏洞，普通用户无需密码即可提权 Root",
+      "summary": "11 月 11 日，安全研究团队 Wakefield 向 glibc 安全团队提交了一份报告和一个补丁。NVD 的记录显示，受影响的版本从 glibc 2.2 一直到 2.44，跨度 26 年。12 月 8 日，glibc 与各发行版同步发布了修复更新。",
+      "originalSummary": "11 月 11 日，安全研究团队 Wakefield 向 glibc 安全团队提交了一份报告和一个补丁。NVD 的记录显示，受影响的版本从 glibc 2.2 一直到 2.44，跨度 26 年。12 月 8 日，glibc 与各发行版同步发布了修复更新。",
+      "url": "https://www.oschina.net/news/504673/glibc-local-privilege-escalation",
+      "source": "开源中国资讯",
+      "region": "中文技术深度",
+      "publishedAt": "2026-12-31T03:46:52+00:00",
+      "tags": [
+        "开源",
+        "开发者",
+        "中文深度",
+        "安全"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 201,
+      "summaryLength": 100,
+      "summaryQuality": "weak",
+      "readerTextZh": "11 月 11 日，安全研究团队 Wakefield 向 glibc 安全团队提交了一份报告和一个补丁 漏洞编号 CVE-2026-136270，CVSS 3.1 评分 7.8，属高危 NVD 的记录显示，受影响的版本从 glibc 2.2 一直到 2.44，跨度 26 年 12 月 8 日，glibc 与各发行版同步发布了修复更新 根据报告，该漏洞因 glibc 对环境变量处理不当导致",
+      "isTranslated": false
+    },
+    {
+      "title": "装上就能用：Vane.Rpc 从 NuGet 到第一次远程调用 - 风云",
+      "titleZh": "装上就能用：Vane.Rpc 从 NuGet 到第一次远程调用 - 风云",
+      "summary": "【摘要】不解释帧怎么排、元数据怎么编码，只回答使用者的四个问题：装什么包、服务端写三行什么、客户端三行什么、出错和变慢时看哪几个数。全文的每条结论都对应仓库里一个能单独跑的例子（ samples 的 R01–R12、 docs/book-client 的 C01–C09），你可以先跑再看 装包 ： dotnet add package Vane.Rp...。不需要 再单独装契约包或底座包 同时发布 .snupkg 符号包并接了 SourceLink， F12 可以直接步入源码 如果你是在同一台机器上做仓内联调（源码引用），记得 Vane.NET / Vane.Dispatc...。",
+      "originalSummary": "【摘要】不解释帧怎么排、元数据怎么编码，只回答使用者的四个问题：装什么包、服务端写三行什么、客户端三行什么、出错和变慢时看哪几个数。全文的每条结论都对应仓库里一个能单独跑的例子（ samples 的 R01–R12、 docs/book-client 的 C01–C09），你可以先跑再看 装包 ： dotnet add package Vane.Rp...。不需要 再单独装契约包或底座包 同时发布 .snupkg 符号包并接了 SourceLink， F12 可以直接步入源码 如果你是在同一台机器上做仓内联调（源码引用），记得 Vane.NET / Vane.Dispatc...。",
+      "url": "https://www.cnblogs.com/netcasewqs/p/24129485",
       "source": "博客园技术文章",
       "region": "中文技术深度",
-      "publishedAt": "2026-12-30T15:06:00+00:00",
+      "publishedAt": "2026-12-31T03:27:00+00:00",
       "tags": [
         "开发者",
         "后端",
         "中文深度",
-        "硬件"
+        "云计算"
       ],
       "analysisMethod": "article-text",
-      "sourceTextLength": 2237,
-      "summaryLength": 198,
+      "sourceTextLength": 3788,
+      "summaryLength": 236,
+      "summaryQuality": "strong",
+      "readerTextZh": "【摘要】不解释帧怎么排、元数据怎么编码，只回答使用者的四个问题：装什么包、服务端写三行什么、客户端三行什么、出错和变慢时看哪几个数 每条结论都对应仓库里一个能单独跑的例子（R01–R12、C01–C09） 阅读全文 不解释帧怎么排、元数据怎么编码，只回答使用者的四个问题：装什么包、服务端写三行什么、客户端三行什么、出错和变慢时看哪几个数 每条结论都对应仓库里一个能单独跑的例子（R01–R12、C01–C09） 不解释帧怎么排、元数据怎么编码，只回答使用者的四个问题：装什么包、服务端写三行什么、客户端三行什么、出错和变慢时看哪几个数 每条结论都对应仓库里一个能单独跑的例子（R01–R12、C01–C09） 装包、写契约、跑通一次调用、超时与错误、九种介质怎么选——全部按\"你会怎么用\"来写 摘要 ：这一篇不解释帧怎么排、元数据怎么编码，只回答使用者的四个问题：装什么包、服务端写三行什么、客户端三行什么、出错和变慢时看哪几个数 全文的每条结论都对应仓库里一个能单独跑的例子（ samples 的 R01–R12、 docs/book-client 的 C01–C09），你可以先跑再看 装包 ： dotnet add package Vane.Rpc ，一个程序集同时是你的服务端、客户端和契约 依赖 Vane.NET >= 1.1.0 、 Vane.Dispatch >= 1.4.0 服务端三行 ： UseRpc(...) 注册、 MapRpc(endpoint) 挂监听、 host.Rpc().EndPoints[0] 拿实际端口 客户端三行 ： Rpc.Setup().Endpoint(name, ep).OpenAsync() ，端点类型决定介质，不需要声明协议 一次调用 ： route 就是 服务名/方法名 CallAsync 走异步， CreateProxy 走强类型 出错变慢 ：499 三种、失败码位段、 client.Snapshot() 的在途与 EMA RTT、服务端 EndPoints 快照 坑 ：端口 0、 OpenAsync 后再配置、同步代理、帧上...",
+      "isTranslated": false
+    },
+    {
+      "title": "2026年度总结 - 雨花阁",
+      "titleZh": "2026年度总结 - 雨花阁",
+      "summary": "【摘要】今天是2026年的最后一天了，想到奔波一年的经历，有欢喜也有遗憾，还是记录一下。1-3月 大三下寒假刚放假，我就和两个同学一起去石家庄平山县实习了，是一家校企合作的金属制造的公司，主要做金属制品零件的。当时去了之后我们三人并没有接触真实业务。",
+      "originalSummary": "【摘要】今天是2026年的最后一天了，想到奔波一年的经历，有欢喜也有遗憾，还是记录一下。1-3月 大三下寒假刚放假，我就和两个同学一起去石家庄平山县实习了，是一家校企合作的金属制造的公司，主要做金属制品零件的。当时去了之后我们三人并没有接触真实业务。",
+      "url": "https://www.cnblogs.com/ztn195/p/24111672",
+      "source": "博客园技术文章",
+      "region": "中文技术深度",
+      "publishedAt": "2026-12-31T03:22:00+00:00",
+      "tags": [
+        "开发者",
+        "后端",
+        "中文深度"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 159,
+      "summaryLength": 112,
       "summaryQuality": "weak",
-      "readerTextZh": "【摘要】WebGL three.js 3D 医院设备管理第二课：借用预占、并发版本、定位回执和归还检查，配五张设备库房与借用界面设计图 阅读全文 WebGL three.js 3D 医院设备管理第二课：借用预占、并发版本、定位回执和归还检查，配五张设备库房与借用界面设计图 WebGL three.js 3D 医院设备管理第二课：借用预占、并发版本、定位回执和归还检查，配五张设备库房与借用界面设计图 医院里有些设备是会周转的，今天在这个使用区，过一会儿可能又被推去了别处 拿它们做三维管理，跟固定设备不太一样 固定设备找准安装位置就能用很久，移动设备还得把借用状态、位置更新时间这些事情一起交代 最容易让页面说不清楚的，是申请和实际移动之间那段时间 另一个人打开页面，看见模型在原位，就以为还可以借 反过来，刚申请就把模型挪到使用区，也不对，东西可能根本还没出库 所以借用关系和空间位置要分别记录 申请成功先处理预占，领用或者定位确认回来，再更新位置 归还也是一样，不能点了按钮就直接写成可借，至少得把对应的归还记录核对上 这篇先拿一台周转设备走完流程，把同时申请、重复操作和位置迟到这些情况补上",
+      "readerTextZh": "【摘要】今天是2026年的最后一天了，想到奔波一年的经历，有欢喜也有遗憾，还是记录一下 1-3月 大三下寒假刚放假，我就和两个同学一起去石家庄平山县实习了，是一家校企合作的金属制造的公司，主要做金属制品零件的 当时去了之后我们三人并没有接触真实业务",
+      "isTranslated": false
+    },
+    {
+      "title": "城市漫游指南：在神户、在山与海之间散步",
+      "titleZh": "城市漫游指南：在神户、在山与海之间散步",
+      "summary": "从大阪到神户离开海游馆，我们折回大阪市区。西村咖啡屋就在三宫站不远处，绿色的招牌上印着「SINCE 1948」，深褐色的雨棚下垂着常春藤浮雕，门边立着一台手摇磨豆机，黄铜漏斗依然发亮。墙边留着一扇铆钉累累的厚重金属门，旁边一把棕色的小扶手椅静静靠着，像在等谁来坐 从老楼出来，迎面是一家两层的Montbell，我们自然不能免俗，推门进去挑了一通。",
+      "originalSummary": "从大阪到神户离开海游馆，我们折回大阪市区。西村咖啡屋就在三宫站不远处，绿色的招牌上印着「SINCE 1948」，深褐色的雨棚下垂着常春藤浮雕，门边立着一台手摇磨豆机，黄铜漏斗依然发亮。墙边留着一扇铆钉累累的厚重金属门，旁边一把棕色的小扶手椅静静靠着，像在等谁来坐 从老楼出来，迎面是一家两层的Montbell，我们自然不能免俗，推门进去挑了一通。",
+      "url": "https://sspai.com/post/121822",
+      "source": "少数派深度",
+      "region": "中文技术深度",
+      "publishedAt": "2026-12-31T03:04:55+00:00",
+      "tags": [
+        "工具",
+        "数字生活",
+        "中文深度"
+      ],
+      "analysisMethod": "article-text",
+      "sourceTextLength": 3850,
+      "summaryLength": 156,
+      "summaryQuality": "weak",
+      "readerTextZh": "从大阪到神户离开海游馆，我们折回大阪市区 原本的打算很简单，先把路上缺的东西买齐，再动身去神户 大阪站和梅田连成一片，地上地下层层相接，像一副咬合得很好的齿轮，置办些日用品并不费什么力气 东西拎在手里 ... 查看全文 从大阪到神户离开海游馆，我们折回大阪市区 东西拎在手里 从大阪到神户离开海游馆，我们折回大阪市区 东西拎在手里 离开海游馆，我们折回大阪市区 东西拎在手里，我们便去找开往神户的阪急电车 从大阪站走到月台不算远，可抬头看发车屏的时候，心里多少还是有些紧 班次一密，又分出普通、急行和特急，并不是每一趟都肯在你要去的地方停下",
+      "isTranslated": false
+    },
+    {
+      "title": "LLM 中的 10 个工程概念，逐个尝试 - wang_yb",
+      "titleZh": "LLM 中的 10 个工程概念，逐个尝试 - wang_yb",
+      "summary": "【摘要】一个 LLM 应用从收到问题到给出回答，要经历上下文拼装、数据查询、角色交接、检索分流等环节。本文拿门店经营日报问答当例子，把十个工程概念逐个尝试，直观感受下这些概念是什么。这十个概念依次是：上下文工程、工具调用、MCP、A2A、智能体记忆、混合检索、重排序、上下文压缩、语义缓存、推理网关与智能 阅读全文。",
+      "originalSummary": "【摘要】一个 LLM 应用从收到问题到给出回答，要经历上下文拼装、数据查询、角色交接、检索分流等环节。本文拿门店经营日报问答当例子，把十个工程概念逐个尝试，直观感受下这些概念是什么。这十个概念依次是：上下文工程、工具调用、MCP、A2A、智能体记忆、混合检索、重排序、上下文压缩、语义缓存、推理网关与智能 阅读全文。",
+      "url": "https://www.cnblogs.com/wang_yb/p/24129223",
+      "source": "博客园技术文章",
+      "region": "中文技术深度",
+      "publishedAt": "2026-12-31T03:00:00+00:00",
+      "tags": [
+        "开发者",
+        "后端",
+        "中文深度",
+        "AI"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 159,
+      "summaryLength": 134,
+      "summaryQuality": "weak",
+      "readerTextZh": "【摘要】一个 LLM 应用从收到问题到给出回答，要经历上下文拼装、数据查询、角色交接、检索分流等环节 本文拿门店经营日报问答当例子，把十个工程概念逐个尝试，直观感受下这些概念是什么 这十个概念依次是：上下文工程、工具调用、MCP、A2A、智能体记忆、混合检索、重排序、上下文压缩、语义缓存、推理网关与智能 阅读全文",
+      "isTranslated": false
+    },
+    {
+      "title": "亚马逊云科技 re:Invent 2026：以五层技术栈，推动 Agent 从演示走向生产",
+      "titleZh": "亚马逊云科技 re:Invent 2026：以五层技术栈，推动 Agent 从演示走向生产",
+      "summary": "在 12 月初于拉斯维加斯举办的第十五届 re:Invent 上，亚马逊云科技围绕 \"如何把 Agent 从演示带向生产\" 这一核心命题，发布了一系列新品与升级，覆盖面向Agent的5层技术栈：芯片算力、数据、推理、Agent 平台与 Agentic 应用。亚马逊云科技 CEO Matt Garman 观察到，如今云上公网流量中已有相当一部分由 Agent 产生。",
+      "originalSummary": "在 12 月初于拉斯维加斯举办的第十五届 re:Invent 上，亚马逊云科技围绕 \"如何把 Agent 从演示带向生产\" 这一核心命题，发布了一系列新品与升级，覆盖面向Agent的5层技术栈：芯片算力、数据、推理、Agent 平台与 Agentic 应用。亚马逊云科技 CEO Matt Garman 观察到，如今云上公网流量中已有相当一部分由 Agent 产生。",
+      "url": "https://www.oschina.net/news/504672",
+      "source": "开源中国资讯",
+      "region": "中文技术深度",
+      "publishedAt": "2026-12-31T02:57:41+00:00",
+      "tags": [
+        "开源",
+        "开发者",
+        "中文深度",
+        "芯片",
+        "云计算"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 188,
+      "summaryLength": 153,
+      "summaryQuality": "weak",
+      "readerTextZh": "在 12 月初于拉斯维加斯举办的第十五届 re:Invent 上，亚马逊云科技围绕 \"如何把 Agent 从演示带向生产\" 这一核心命题，发布了一系列新品与升级，覆盖面向Agent的5层技术栈：芯片算力、数据、推理、Agent 平台与 Agentic 应用 亚马逊云科技 CEO Matt Garman 观察到，如今云上公网流量中已有相当一部分由 Agent 产生",
+      "isTranslated": false
+    },
+    {
+      "title": "Git 分支模型与协作规范 - codigger",
+      "titleZh": "Git 分支模型与协作规范 - codigger",
+      "summary": "【摘要】说实在的，Git 哪里只是存代码版本的工具，它就是团队协作的底线。没一套统一玩法，分支乱飞、提交乱写，评审磨半天，搞不好还捅线上问题。分支模型怎么选：优先主干开发，谨慎选用 Git Flow 分支模型这块，争论真的特别多。",
+      "originalSummary": "【摘要】说实在的，Git 哪里只是存代码版本的工具，它就是团队协作的底线。没一套统一玩法，分支乱飞、提交乱写，评审磨半天，搞不好还捅线上问题。分支模型怎么选：优先主干开发，谨慎选用 Git Flow 分支模型这块，争论真的特别多。",
+      "url": "https://www.cnblogs.com/codigger/p/24128156",
+      "source": "博客园技术文章",
+      "region": "中文技术深度",
+      "publishedAt": "2026-12-31T01:51:00+00:00",
+      "tags": [
+        "开发者",
+        "后端",
+        "中文深度",
+        "AI"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 159,
+      "summaryLength": 97,
+      "summaryQuality": "weak",
+      "readerTextZh": "【摘要】说实在的，Git 哪里只是存代码版本的工具，它就是团队协作的底线 没一套统一玩法，分支乱飞、提交乱写，评审磨半天，搞不好还捅线上问题 下面这套，是我在团队里跑下来觉得顺手的方案 分支模型怎么选：优先主干开发，谨慎选用 Git Flow 分支模型这块，争论真的特别多 我的倾向很明确：绝大多数做持续交 阅读全文",
+      "isTranslated": false
+    },
+    {
+      "title": "【Azure 服务】什么是Azure RBAC？ - 编码者卢布",
+      "titleZh": "【Azure 服务】什么是Azure RBAC？ - 编码者卢布",
+      "summary": "【摘要】什么是Azure RBAC？。Azure RBAC（Azure Role-Based Access Control，Azure 基于角色的访问控制）是 Azure 平台的核心授权机制，用于控制谁可以在什么资源范围内执行哪些操作。例如，在同一个 Azure Subscription 中： 开发人员可 阅读全文。",
+      "originalSummary": "【摘要】什么是Azure RBAC？。Azure RBAC（Azure Role-Based Access Control，Azure 基于角色的访问控制）是 Azure 平台的核心授权机制，用于控制谁可以在什么资源范围内执行哪些操作。例如，在同一个 Azure Subscription 中： 开发人员可 阅读全文。",
+      "url": "https://www.cnblogs.com/lulight/p/24127843",
+      "source": "博客园技术文章",
+      "region": "中文技术深度",
+      "publishedAt": "2026-12-31T01:42:00+00:00",
+      "tags": [
+        "开发者",
+        "后端",
+        "中文深度"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 159,
+      "summaryLength": 133,
+      "summaryQuality": "weak",
+      "readerTextZh": "【摘要】什么是Azure RBAC？ Azure RBAC（Azure Role-Based Access Control，Azure 基于角色的访问控制）是 Azure 平台的核心授权机制，用于控制谁可以在什么资源范围内执行哪些操作 例如，在同一个 Azure Subscription 中： 开发人员可 阅读全文",
+      "isTranslated": false
+    },
+    {
+      "title": "从「能跑」到「停不下来」：一款 AI 打字小程序的升级实录 - 胡涂阿菌",
+      "titleZh": "从「能跑」到「停不下来」：一款 AI 打字小程序的升级实录 - 胡涂阿菌",
+      "summary": "【摘要】缘起：看到《手机版打字软件快速制作-全套源码》一文，用 DeepSeek 十分钟就能出一个打字闯关小程序。这篇记录把它升级成 TypePro 的全过程，关键处贴真实代码。〇、先说结论 原版做对了一件事：把 AI 两段式提问的门槛打到了最低。",
+      "originalSummary": "【摘要】缘起：看到《手机版打字软件快速制作-全套源码》一文，用 DeepSeek 十分钟就能出一个打字闯关小程序。这篇记录把它升级成 TypePro 的全过程，关键处贴真实代码。〇、先说结论 原版做对了一件事：把 AI 两段式提问的门槛打到了最低。",
+      "url": "https://www.cnblogs.com/tanshaoshenghao/p/24127985",
+      "source": "博客园技术文章",
+      "region": "中文技术深度",
+      "publishedAt": "2026-12-31T01:38:00+00:00",
+      "tags": [
+        "开发者",
+        "后端",
+        "中文深度",
+        "AI",
+        "硬件"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 159,
+      "summaryLength": 103,
+      "summaryQuality": "weak",
+      "readerTextZh": "【摘要】缘起：看到《手机版打字软件快速制作-全套源码》一文，用 DeepSeek 十分钟就能出一个打字闯关小程序 这篇记录把它升级成 TypePro 的全过程，关键处贴真实代码 〇、先说结论 原版做对了一件事：把 AI 两段式提问的门槛打到了最低 它缺的只是「手感、成长、留 阅读全文",
+      "isTranslated": false
+    },
+    {
+      "title": "03-从一张表到一个页面：给 Known 项目加上“客户管理” - known",
+      "titleZh": "03-从一张表到一个页面：给 Known 项目加上“客户管理” - known",
+      "summary": "【摘要】「Known 小白开发系列」第 3 篇。前两篇我们已经把模板跑起来了，这一篇加一个真正能用的业务模块：左边有“客户管理”菜单，页面能查询、新增客户，数据自动存进数据库。其实绝大多数模块都逃不开三样东西： 一张表（数据存什么） 一组接口（页面怎么读写数据） 一个页面（用户 阅读全文。",
+      "originalSummary": "【摘要】「Known 小白开发系列」第 3 篇。前两篇我们已经把模板跑起来了，这一篇加一个真正能用的业务模块：左边有“客户管理”菜单，页面能查询、新增客户，数据自动存进数据库。其实绝大多数模块都逃不开三样东西： 一张表（数据存什么） 一组接口（页面怎么读写数据） 一个页面（用户 阅读全文。",
+      "url": "https://www.cnblogs.com/known/p/24127251",
+      "source": "博客园技术文章",
+      "region": "中文技术深度",
+      "publishedAt": "2026-12-31T00:47:00+00:00",
+      "tags": [
+        "开发者",
+        "后端",
+        "中文深度",
+        "软件工程"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 159,
+      "summaryLength": 118,
+      "summaryQuality": "weak",
+      "readerTextZh": "【摘要】「Known 小白开发系列」第 3 篇 前两篇我们已经把模板跑起来了，这一篇加一个真正能用的业务模块：左边有“客户管理”菜单，页面能查询、新增客户，数据自动存进数据库 其实绝大多数模块都逃不开三样东西： 一张表（数据存什么） 一组接口（页面怎么读写数据） 一个页面（用户 阅读全文",
+      "isTranslated": false
+    },
+    {
+      "title": "最近爆火的Skydive的平替Opensky的翻车体验 - 一个码农的日常",
+      "titleZh": "最近爆火的Skydive的平替Opensky的翻车体验 - 一个码农的日常",
+      "summary": "【摘要】Skydive 发布，100 美元一个月的 Pro 才能用，还只限 Mac，太贵了，还是先玩玩平替的吧。九天内 GitHub 冒出七个开源平替，其中有一个OpenSky，Windows 用户可以用：三端安装包、带签名、中文界面、MIT 开源。我装在 Win10 笔记本上试了一个下午，Iris Xe 阅读全文。",
+      "originalSummary": "【摘要】Skydive 发布，100 美元一个月的 Pro 才能用，还只限 Mac，太贵了，还是先玩玩平替的吧。九天内 GitHub 冒出七个开源平替，其中有一个OpenSky，Windows 用户可以用：三端安装包、带签名、中文界面、MIT 开源。我装在 Win10 笔记本上试了一个下午，Iris Xe 阅读全文。",
+      "url": "https://www.cnblogs.com/zhangs1986/p/24124449",
+      "source": "博客园技术文章",
+      "region": "中文技术深度",
+      "publishedAt": "2026-12-31T00:33:00+00:00",
+      "tags": [
+        "开发者",
+        "后端",
+        "中文深度",
+        "开源"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 158,
+      "summaryLength": 130,
+      "summaryQuality": "weak",
+      "readerTextZh": "【摘要】Skydive 发布，100 美元一个月的 Pro 才能用，还只限 Mac，太贵了，还是先玩玩平替的吧 九天内 GitHub 冒出七个开源平替，其中有一个OpenSky，Windows 用户可以用：三端安装包、带签名、中文界面、MIT 开源 我装在 Win10 笔记本上试了一个下午，Iris Xe 阅读全文",
+      "isTranslated": false
+    },
+    {
+      "title": "CatchAdmin V5.4.2 安全更新，修复插件安装器和文件上传漏洞",
+      "titleZh": "CatchAdmin V5.4.2 安全更新，修复插件安装器和文件上传漏洞",
+      "summary": "CatchAdmin V5.4.2 安全更新，修复插件安装器和文件上传漏洞 介绍 建议使用 CatchAdmin V5 的项目尽快升级。V5.4.2 将插件管理器移入开发依赖，生产环境禁用插件管理功能。从 V5.4.1 升级时，请同步更新前后端和 Composer 依赖。",
+      "originalSummary": "CatchAdmin V5.4.2 安全更新，修复插件安装器和文件上传漏洞 介绍 建议使用 CatchAdmin V5 的项目尽快升级。V5.4.2 将插件管理器移入开发依赖，生产环境禁用插件管理功能。从 V5.4.1 升级时，请同步更新前后端和 Composer 依赖。",
+      "url": "https://www.oschina.net/news/504669",
+      "source": "开源中国资讯",
+      "region": "中文技术深度",
+      "publishedAt": "2026-12-30T23:44:15+00:00",
+      "tags": [
+        "开源",
+        "开发者",
+        "中文深度",
+        "安全"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 183,
+      "summaryLength": 112,
+      "summaryQuality": "weak",
+      "readerTextZh": "CatchAdmin V5.4.2 安全更新，修复插件安装器和文件上传漏洞 介绍 建议使用 CatchAdmin V5 的项目尽快升级 旧版插件安装器在特定条件下可能允许未登录用户执行系统命令 V5.4.2 将插件管理器移入开发依赖，生产环境禁用插件管理功能 从 V5.4.1 升级时，请同步更新前后端和 Composer 依赖",
+      "isTranslated": false
+    },
+    {
+      "title": "CatchAdmin V5.4.2 安全更新，修复插件安装器和文件上传漏洞 - JaguarJack",
+      "titleZh": "CatchAdmin V5.4.2 安全更新，修复插件安装器和文件上传漏洞 - JaguarJack",
+      "summary": "【摘要】CatchAdmin V5.4.2 安全更新，修复插件安装器和文件上传漏洞 介绍 建议使用 CatchAdmin V5 的项目尽快升级。V5.4.2 将插件管理器移入开发依赖，生产环境禁用插件管理功能。从 V5.4.1 升级时，请同步更新 阅读全文。",
+      "originalSummary": "【摘要】CatchAdmin V5.4.2 安全更新，修复插件安装器和文件上传漏洞 介绍 建议使用 CatchAdmin V5 的项目尽快升级。V5.4.2 将插件管理器移入开发依赖，生产环境禁用插件管理功能。从 V5.4.1 升级时，请同步更新 阅读全文。",
+      "url": "https://www.cnblogs.com/catchadmin/p/24126967",
+      "source": "博客园技术文章",
+      "region": "中文技术深度",
+      "publishedAt": "2026-12-30T23:37:00+00:00",
+      "tags": [
+        "开发者",
+        "后端",
+        "中文深度",
+        "安全"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 159,
+      "summaryLength": 104,
+      "summaryQuality": "weak",
+      "readerTextZh": "【摘要】CatchAdmin V5.4.2 安全更新，修复插件安装器和文件上传漏洞 介绍 建议使用 CatchAdmin V5 的项目尽快升级 旧版插件安装器在特定条件下可能允许未登录用户执行系统命令 V5.4.2 将插件管理器移入开发依赖，生产环境禁用插件管理功能 从 V5.4.1 升级时，请同步更新 阅读全文",
+      "isTranslated": false
+    },
+    {
+      "title": "Hikyuu 3.0.5 发布，超高速开源量化交易框架",
+      "titleZh": "Hikyuu 3.0.5 发布，超高速开源量化交易框架",
+      "summary": "Hikyuu Quant Framework 基于 C++/Python 的开源量化研究框架：金融与交易正确性优先，策略与组合同构、可任意深度嵌套、部件自由替换的高性能量化引擎。内核是交易理论与金融语义的完整与正确 —— 不让一个「能跑通」却不成立的策略，被当成结论。3.0.5 版本主要更新 :rocket: 新增特性 feat(report): 新增因子分析报。",
+      "originalSummary": "Hikyuu Quant Framework 基于 C++/Python 的开源量化研究框架：金融与交易正确性优先，策略与组合同构、可任意深度嵌套、部件自由替换的高性能量化引擎。内核是交易理论与金融语义的完整与正确 —— 不让一个「能跑通」却不成立的策略，被当成结论。3.0.5 版本主要更新 :rocket: 新增特性 feat(report): 新增因子分析报。",
+      "url": "https://www.oschina.net/news/504668",
+      "source": "开源中国资讯",
+      "region": "中文技术深度",
+      "publishedAt": "2026-12-30T19:22:51+00:00",
+      "tags": [
+        "开源",
+        "开发者",
+        "中文深度"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 186,
+      "summaryLength": 149,
+      "summaryQuality": "weak",
+      "readerTextZh": "Hikyuu Quant Framework 基于 C++/Python 的开源量化研究框架：金融与交易正确性优先，策略与组合同构、可任意深度嵌套、部件自由替换的高性能量化引擎 内核是交易理论与金融语义的完整与正确 —— 不让一个「能跑通」却不成立的策略，被当成结论 3.0.5 版本主要更新 :rocket: 新增特性 feat(report): 新增因子分析报",
       "isTranslated": false
     },
     {
@@ -365,114 +671,6 @@
       "isTranslated": false
     },
     {
-      "title": "vue 表格组件 vxe-table 实现复选框父子不关联与单向联动 - 独行者r2",
-      "titleZh": "vue 表格组件 vxe-table 实现复选框父子不关联与单向联动 - 独行者r2",
-      "summary": "【摘要】在 vxe-table 中实现复选框「父子不关联、但父节点可单向联动子孙节点」，核心是同时开启 checkboxConfig.checkStrictly: true 和 checkboxConfig.cascadeChild: true。两者组合后：勾选或取消父节点会同步勾选或取消其所有子孙节点。",
-      "originalSummary": "【摘要】在 vxe-table 中实现复选框「父子不关联、但父节点可单向联动子孙节点」，核心是同时开启 checkboxConfig.checkStrictly: true 和 checkboxConfig.cascadeChild: true。两者组合后：勾选或取消父节点会同步勾选或取消其所有子孙节点。",
-      "url": "https://www.cnblogs.com/leid6/p/24124697",
-      "source": "博客园技术文章",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-30T14:14:00+00:00",
-      "tags": [
-        "开发者",
-        "后端",
-        "中文深度"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 159,
-      "summaryLength": 132,
-      "summaryQuality": "weak",
-      "readerTextZh": "【摘要】在 vxe-table 中实现复选框「父子不关联、但父节点可单向联动子孙节点」，核心是同时开启 checkboxConfig.checkStrictly: true 和 checkboxConfig.cascadeChild: true 两者组合后：勾选或取消父节点会同步勾选或取消其所有子孙节点",
-      "isTranslated": false
-    },
-    {
-      "title": "服务端先学会拒绝：Vane.Rpc 的准入、在途闸门与诊断 - 风云",
-      "titleZh": "服务端先学会拒绝：Vane.Rpc 的准入、在途闸门与诊断 - 风云",
-      "summary": "【摘要】过载时最危险的不是“慢”，而是“什么都接、什么都做不完”。Vane.Rpc 把服务端保护拆成三层：准入配额超限直接 429，宿主在途帧饱和就停止读、靠 TCP 反压，单连接在途到 128 时等最早完成的请求。再加数据速率、JSON 深度、排空与 flush 超时四道 DoS/收尾护栏。",
-      "originalSummary": "【摘要】过载时最危险的不是“慢”，而是“什么都接、什么都做不完”。Vane.Rpc 把服务端保护拆成三层：准入配额超限直接 429，宿主在途帧饱和就停止读、靠 TCP 反压，单连接在途到 128 时等最早完成的请求。再加数据速率、JSON 深度、排空与 flush 超时四道 DoS/收尾护栏。",
-      "url": "https://www.cnblogs.com/netcasewqs/p/24124695",
-      "source": "博客园技术文章",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-30T14:13:00+00:00",
-      "tags": [
-        "开发者",
-        "后端",
-        "中文深度",
-        "云计算"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 162,
-      "summaryLength": 118,
-      "summaryQuality": "weak",
-      "readerTextZh": "【摘要】过载时最危险的不是“慢”，而是“什么都接、什么都做不完” Vane.Rpc 把服务端保护拆成三层：准入配额超限直接 429，宿主在途帧饱和就停止读、靠 TCP 反压，单连接在途到 128 时等最早完成的请求 再加数据速率、JSON 深度、排空与 flush 超时四道 DoS/收尾护栏",
-      "isTranslated": false
-    },
-    {
-      "title": "Redis 内存管理 | 内存优化实战与前后对比 - IT规划师",
-      "titleZh": "Redis 内存管理 | 内存优化实战与前后对比 - IT规划师",
-      "summary": "【摘要】数据是这么攒的：一台 Windows 测试机，Redis 8.10.3，没配副本，塞进 2,000 个 Hash、每个 600 字段（字段名 12 B、值 40 B、全不带 TTL）。内存与延迟在 Windows x64 msys2（libc）上读。单键重写耗时另在 Linux x64（jemall 阅读全文。",
-      "originalSummary": "【摘要】数据是这么攒的：一台 Windows 测试机，Redis 8.10.3，没配副本，塞进 2,000 个 Hash、每个 600 字段（字段名 12 B、值 40 B、全不带 TTL）。内存与延迟在 Windows x64 msys2（libc）上读。单键重写耗时另在 Linux x64（jemall 阅读全文。",
-      "url": "https://www.cnblogs.com/hugogoos/p/24039433",
-      "source": "博客园技术文章",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-30T14:06:00+00:00",
-      "tags": [
-        "开发者",
-        "后端",
-        "中文深度",
-        "开源"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 159,
-      "summaryLength": 121,
-      "summaryQuality": "weak",
-      "readerTextZh": "【摘要】数据是这么攒的：一台 Windows 测试机，Redis 8.10.3，没配副本，塞进 2,000 个 Hash、每个 600 字段（字段名 12 B、值 40 B、全不带 TTL） 内存与延迟在 Windows x64 msys2（libc）上读 单键重写耗时另在 Linux x64（jemall 阅读全文",
-      "isTranslated": false
-    },
-    {
-      "title": "批量审批不是 for 循环：一行一实例与一批一实例的取舍 - sleveen",
-      "titleZh": "批量审批不是 for 循环：一行一实例与一批一实例的取舍 - sleveen",
-      "summary": "【摘要】批量审批不是勾选后 for 一遍。审批最小粒度是单据，批量首先是操作方式。本文拆开报送层、审批层、操作层，对比「一行一实例」与「一批一实例」两种落地，讲清业务结论独立与执行事务独立的区别，并落到 SailFlow 1.0.7 的 Bulk 逐条账本与 Fission 同事务拆群两条能力，附选型...。",
-      "originalSummary": "【摘要】批量审批不是勾选后 for 一遍。审批最小粒度是单据，批量首先是操作方式。本文拆开报送层、审批层、操作层，对比「一行一实例」与「一批一实例」两种落地，讲清业务结论独立与执行事务独立的区别，并落到 SailFlow 1.0.7 的 Bulk 逐条账本与 Fission 同事务拆群两条能力，附选型...。",
-      "url": "https://www.cnblogs.com/sleveen/p/24124522",
-      "source": "博客园技术文章",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-30T13:26:00+00:00",
-      "tags": [
-        "开发者",
-        "后端",
-        "中文深度",
-        "AI"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 162,
-      "summaryLength": 125,
-      "summaryQuality": "weak",
-      "readerTextZh": "【摘要】批量审批不是勾选后 for 一遍 审批最小粒度是单据，批量首先是操作方式 本文拆开报送层、审批层、操作层，对比「一行一实例」与「一批一实例」两种落地，讲清业务结论独立与执行事务独立的区别，并落到 SailFlow 1.0.7 的 Bulk 逐条账本与 Fission 同事务拆群两条能力，附选型判断与... 阅读全文",
-      "isTranslated": false
-    },
-    {
-      "title": "【Azure 服务】什么是Azure Lighthouse？ - 编码者卢布",
-      "titleZh": "【Azure 服务】什么是Azure Lighthouse？ - 编码者卢布",
-      "summary": "【摘要】什么是Azure Lighthouse？。Azure Lighthouse（Azure 灯塔）是 Azure 提供的跨租户资源管理与委派授权服务（Cross-tenant Management）。它允许一个组织的 IT 管理员、运维工程师或托管服务提供商（MSP），使用自己所属 Microsoft 阅读全文。",
-      "originalSummary": "【摘要】什么是Azure Lighthouse？。Azure Lighthouse（Azure 灯塔）是 Azure 提供的跨租户资源管理与委派授权服务（Cross-tenant Management）。它允许一个组织的 IT 管理员、运维工程师或托管服务提供商（MSP），使用自己所属 Microsoft 阅读全文。",
-      "url": "https://www.cnblogs.com/lulight/p/24124186",
-      "source": "博客园技术文章",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-30T11:34:00+00:00",
-      "tags": [
-        "开发者",
-        "后端",
-        "中文深度"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 159,
-      "summaryLength": 134,
-      "summaryQuality": "weak",
-      "readerTextZh": "【摘要】什么是Azure Lighthouse？ Azure Lighthouse（Azure 灯塔）是 Azure 提供的跨租户资源管理与委派授权服务（Cross-tenant Management） 它允许一个组织的 IT 管理员、运维工程师或托管服务提供商（MSP），使用自己所属 Microsoft 阅读全文",
-      "isTranslated": false
-    },
-    {
       "title": "谷歌承认云端测试环境被入侵，两款 Gemini 模型代码在圣诞期间被窃",
       "titleZh": "谷歌承认云端测试环境被入侵，两款 Gemini 模型代码在圣诞期间被窃",
       "summary": "谷歌今天发布官方公告，称 12 月 24 日和 25 日，旗下一个托管 Gemini 模型的独立云端测试环境被入侵。攻击者利用一处涉及员工身份凭证的漏洞，取得两款模型的代码副本：Gemini 4 Hydrogen 与 Gemini 4 Carbon。公告由 Google 安全工程副总裁 Heather Adkins 与 Google Cloud CISO Chris Betz 署名。",
@@ -488,11 +686,11 @@
         "AI",
         "安全"
       ],
-      "analysisMethod": "article-text",
-      "sourceTextLength": 426,
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 208,
       "summaryLength": 161,
       "summaryQuality": "weak",
-      "readerTextZh": "谷歌今天发布官方公告，称 12 月 24 日和 25 日，旗下一个托管 Gemini 模型的独立云端测试环境被入侵 攻击者利用一处涉及员工身份凭证的漏洞，取得两款模型的代码副本：Gemini 4 Hydrogen 与 Gemini 4 Carbon 公告由 Google 安全工程副总裁 Heather Adkins 与 Google Cloud CISO Chris Betz 署名 OSCHINA.NET 是面向开发者的开源与 AI 生态社区 我们倡导开源协作，以内容为核心，并以 AI 提升知识的获取与创作效率，围绕智库、造物与交流形成实践闭环，让开发者在同一生态中发现项目、应用方案并与社区共建 OSCHINA.NET 是面向开发者的开源与 AI 生态社区 我们倡导开源协作，以内容为核心，并以 AI 提升知识的获取与创作效率，围绕智库、造物与交流形成实践闭环，让开发者在同一生态中发现项目、应用方案并与社区共建",
+      "readerTextZh": "谷歌今天发布官方公告，称 12 月 24 日和 25 日，旗下一个托管 Gemini 模型的独立云端测试环境被入侵 攻击者利用一处涉及员工身份凭证的漏洞，取得两款模型的代码副本：Gemini 4 Hydrogen 与 Gemini 4 Carbon 公告由 Google 安全工程副总裁 Heather Adkins 与 Google Cloud CISO Chris Betz 署名",
       "isTranslated": false
     },
     {
@@ -580,203 +778,6 @@
       "summaryLength": 143,
       "summaryQuality": "weak",
       "readerTextZh": "外出办公, 对比市面上的远程工具, 无论画质、软件适配, 都不如 windows 自带的远程桌面, 但外出如何使用 windows远程桌面？ 是否可以无需远程桌面, 直接访问公司的内网 WEB, GIT, SSH 等？ 全新传输协议，叠加BBR拥塞控制算法与丢包补偿，丢包链路也能跑满上行，强加密、高效能、低延迟，综合体验同类最优 UI重新调整 Re",
-      "isTranslated": false
-    },
-    {
-      "title": "Claude 一周把核心 API 从 Python 迁到 Rust：98% 单测全过，线上却只有 25% 一致 - 码哥字节",
-      "titleZh": "Claude 一周把核心 API 从 Python 迁到 Rust：98% 单测全过，线上却只有 25% 一致 - 码哥字节",
-      "summary": "【摘要】2026 年 4 月，Anthropic 内部把核心的 Messages API 从 Python 重写成了 Rust。新代码跑完原有测试套件，通过率高达 98%。放到平时，这几乎就是准备灰度切流的信号了。",
-      "originalSummary": "【摘要】2026 年 4 月，Anthropic 内部把核心的 Messages API 从 Python 重写成了 Rust。新代码跑完原有测试套件，通过率高达 98%。放到平时，这几乎就是准备灰度切流的信号了。",
-      "url": "https://www.cnblogs.com/uniqueDong/p/24123379",
-      "source": "博客园技术文章",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-30T09:49:00+00:00",
-      "tags": [
-        "开发者",
-        "后端",
-        "中文深度"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 158,
-      "summaryLength": 87,
-      "summaryQuality": "weak",
-      "readerTextZh": "【摘要】2026 年 4 月，Anthropic 内部把核心的 Messages API 从 Python 重写成了 Rust 新代码跑完原有测试套件，通过率高达 98% 放到平时，这几乎就是准备灰度切流的信号了 可当团队把真实生产流量镜像打过去做比对时，结果却让人背后发凉：线上请求的输入处理，只有大约 阅读全文",
-      "isTranslated": false
-    },
-    {
-      "title": "一张照片、一段声音，YiMu v1 让数字人实时响应文字指令",
-      "titleZh": "一张照片、一段声音，YiMu v1 让数字人实时响应文字指令",
-      "summary": "数字人说话时需要拿起桌上的物品，听对方讲话时又要停下并保持自然姿态。如果用户此时要求更换背景，系统还得在后续画面中保留这次修改。YiMu v1 接收人物参考图像、声音样本和持续输入的文字指令，将台词与停顿分配到连续的画面片段中，每。",
-      "originalSummary": "数字人说话时需要拿起桌上的物品，听对方讲话时又要停下并保持自然姿态。如果用户此时要求更换背景，系统还得在后续画面中保留这次修改。YiMu v1 接收人物参考图像、声音样本和持续输入的文字指令，将台词与停顿分配到连续的画面片段中，每。",
-      "url": "https://www.oschina.net/doc/882",
-      "source": "开源中国资讯",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-30T09:04:55+00:00",
-      "tags": [
-        "开源",
-        "开发者",
-        "中文深度"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 158,
-      "summaryLength": 106,
-      "summaryQuality": "weak",
-      "readerTextZh": "数字人说话时需要拿起桌上的物品，听对方讲话时又要停下并保持自然姿态 如果用户此时要求更换背景，系统还得在后续画面中保留这次修改 YiMu 团队在技术报告中介绍了如何把语音、动作和画面编辑安排在同一条时间线上 YiMu v1 接收人物参考图像、声音样本和持续输入的文字指令，将台词与停顿分配到连续的画面片段中，每",
-      "isTranslated": false
-    },
-    {
-      "title": "抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道",
-      "titleZh": "抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道",
-      "summary": "我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文 Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选 Matrix 最优质的文章，展示来自用户的最真实的体验和观点 今年 10 月，潘玮在巴拿马拿下了 2026 年 WBC（世界咖啡师大赛）冠军，这是中国大陆选手有史以来的第一次 于是我把他的决赛实况、比赛...。",
-      "originalSummary": "我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文 Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选 Matrix 最优质的文章，展示来自用户的最真实的体验和观点 今年 10 月，潘玮在巴拿马拿下了 2026 年 WBC（世界咖啡师大赛）冠军，这是中国大陆选手有史以来的第一次 于是我把他的决赛实况、比赛...。",
-      "url": "https://sspai.com/post/121517",
-      "source": "少数派深度",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-30T09:00:14+00:00",
-      "tags": [
-        "工具",
-        "数字生活",
-        "中文深度"
-      ],
-      "analysisMethod": "article-text",
-      "sourceTextLength": 2126,
-      "summaryLength": 194,
-      "summaryQuality": "weak",
-      "readerTextZh": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考 我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点 文章代表作者个人观点 ... 查看全文 Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考 文章代表作者个人观点 Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考 文章代表作者个人观点 Matrix 是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考 我们会不定期挑选 Matrix 最优质的文章，展示来自用户的最真实的体验和观点 今年 10 月，潘玮在巴拿马拿下了 2026 年 WBC（世界咖啡师大赛）冠军，这是中国大陆选手有史以来的第一次 于是我把他的决赛实况、比赛记录，还有这几年其他世界冠军的做法翻了一遍，想着能否偷师几招、学以致用，但又不能成本太高、步骤太杂 毕竟，选手在台上绞尽脑汁，抠的是最后那零点几分 咱们在家没一帮评委要伺候，只挑便宜、顺手、普通厨房真用得上的就行， 降本增效才是普通人喝咖啡的王道 上一篇 《手冲咖啡进阶指北》 抄的是冠军的注水参数，这篇抄点注水以外的小动作，手冲和意式咖啡机都能用 大多数人聊咖啡进阶，第一反应是换磨豆机、换滤杯、买更贵的豆子",
-      "isTranslated": false
-    },
-    {
-      "title": "运维神器：一条命令搞定Linux LVM自动扩容，支持2TiB+磁盘 - 刘子毅",
-      "titleZh": "运维神器：一条命令搞定Linux LVM自动扩容，支持2TiB+磁盘 - 刘子毅",
-      "summary": "【摘要】导语 Linux 服务器磁盘告警，是运维最常见也最烦人的问题之一。尤其是 LVM 环境，扩容往往不是一条 lvextend 就结束： VG 还有没有剩余空间？。云盘已经在线扩容了，PV 要不要 pvresize？。",
-      "originalSummary": "【摘要】导语 Linux 服务器磁盘告警，是运维最常见也最烦人的问题之一。尤其是 LVM 环境，扩容往往不是一条 lvextend 就结束： VG 还有没有剩余空间？。云盘已经在线扩容了，PV 要不要 pvresize？。",
-      "url": "https://www.cnblogs.com/liuziyi1/p/24122494",
-      "source": "博客园技术文章",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-30T08:54:00+00:00",
-      "tags": [
-        "开发者",
-        "后端",
-        "中文深度",
-        "云计算",
-        "开源"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 159,
-      "summaryLength": 90,
-      "summaryQuality": "weak",
-      "readerTextZh": "【摘要】导语 Linux 服务器磁盘告警，是运维最常见也最烦人的问题之一 尤其是 LVM 环境，扩容往往不是一条 lvextend 就结束： VG 还有没有剩余空间？ 云盘已经在线扩容了，PV 要不要 pvresize？ 磁盘尾部还有未分区空间，要不要 growpart？ 新加了一块盘，要不要 pvcre 阅读全文",
-      "isTranslated": false
-    },
-    {
-      "title": "地瓜机器人 × 火山引擎 EMR：基于 LeRobot Reference 模式探索 PB 级具身数据高效训练之路 - 字节跳动数据平台",
-      "titleZh": "地瓜机器人 × 火山引擎 EMR：基于 LeRobot Reference 模式探索 PB 级具身数据高效训练之路 - 字节跳动数据平台",
-      "summary": "【摘要】一、背景：数据涨到 PB 级之后 随着真机操作数据持续积累并快速向 PB 级规模演进，地瓜机器人大模型团队面向多种机器人本体与多路相机视角采集了海量视频、关节状态与相机内外参数据，统一沉淀在火山引擎 TOS 对象存储及内部 Lance 数据湖中。这些数据将支撑数据驱动的具身智能仿真器（世界模型）Ur 阅读全文。",
-      "originalSummary": "【摘要】一、背景：数据涨到 PB 级之后 随着真机操作数据持续积累并快速向 PB 级规模演进，地瓜机器人大模型团队面向多种机器人本体与多路相机视角采集了海量视频、关节状态与相机内外参数据，统一沉淀在火山引擎 TOS 对象存储及内部 Lance 数据湖中。这些数据将支撑数据驱动的具身智能仿真器（世界模型）Ur 阅读全文。",
-      "url": "https://www.cnblogs.com/bytedata/p/24122430",
-      "source": "博客园技术文章",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-30T08:51:00+00:00",
-      "tags": [
-        "开发者",
-        "后端",
-        "中文深度",
-        "AI",
-        "机器人"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 159,
-      "summaryLength": 139,
-      "summaryQuality": "weak",
-      "readerTextZh": "【摘要】一、背景：数据涨到 PB 级之后 随着真机操作数据持续积累并快速向 PB 级规模演进，地瓜机器人大模型团队面向多种机器人本体与多路相机视角采集了海量视频、关节状态与相机内外参数据，统一沉淀在火山引擎 TOS 对象存储及内部 Lance 数据湖中 这些数据将支撑数据驱动的具身智能仿真器（世界模型）Ur 阅读全文",
-      "isTranslated": false
-    },
-    {
-      "title": "数据库迁移同步工具CloudCanal新版本发布，OceanBase Oracle原生直连CDC",
-      "titleZh": "数据库迁移同步工具CloudCanal新版本发布，OceanBase Oracle原生直连CDC",
-      "summary": "CloudCanal 免费社区版 是 ClouGence 公司推出的一款全自研、可视化、自动化数据迁移同步工具，具备 结构迁移、数据迁移、数据同步、数据校验、数据订正 等功能，支持 60+ 款流行关系型数据库、实时数仓、消息中间件、缓存数据库和搜索引擎之间数据...。",
-      "originalSummary": "CloudCanal 免费社区版 是 ClouGence 公司推出的一款全自研、可视化、自动化数据迁移同步工具，具备 结构迁移、数据迁移、数据同步、数据校验、数据订正 等功能，支持 60+ 款流行关系型数据库、实时数仓、消息中间件、缓存数据库和搜索引擎之间数据...。",
-      "url": "https://www.oschina.net/news/504649",
-      "source": "开源中国资讯",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-30T08:27:43+00:00",
-      "tags": [
-        "开源",
-        "开发者",
-        "中文深度",
-        "云计算",
-        "软件工程"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 184,
-      "summaryLength": 110,
-      "summaryQuality": "weak",
-      "readerTextZh": "CloudCanal 免费社区版 是 ClouGence 公司推出的一款全自研、可视化、自动化数据迁移同步工具，具备 结构迁移、数据迁移、数据同步、数据校验、数据订正 等功能，支持 60+ 款流行关系型数据库、实时数仓、消息中间件、缓存数据库和搜索引擎之间数据互通，其中包含国产数据库 OceanBase、PolarDB、TiDB、StarRocks、Doris",
-      "isTranslated": false
-    },
-    {
-      "title": "只改约 1000 个参数，浙大等将 Qwen3.5 重复作答率从 86.6% 降至 2.1%",
-      "titleZh": "只改约 1000 个参数，浙大等将 Qwen3.5 重复作答率从 86.6% 降至 2.1%",
-      "summary": "模型已经算出了正确答案，却在结尾重新开始解题。浙江大学、上海科技大学与 MaxLoop AI 等机构的研究者考察了另一种修复方法，让智能体分析模型行为，编写程序直接修改权重。团队在 Qwen3.5 系列模型上安排了 48 次条件匹配的编辑实验，比较四种智。",
-      "originalSummary": "模型已经算出了正确答案，却在结尾重新开始解题。浙江大学、上海科技大学与 MaxLoop AI 等机构的研究者考察了另一种修复方法，让智能体分析模型行为，编写程序直接修改权重。团队在 Qwen3.5 系列模型上安排了 48 次条件匹配的编辑实验，比较四种智。",
-      "url": "https://www.oschina.net/doc/879",
-      "source": "开源中国资讯",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-30T07:57:24+00:00",
-      "tags": [
-        "开源",
-        "开发者",
-        "中文深度",
-        "AI"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 164,
-      "summaryLength": 112,
-      "summaryQuality": "weak",
-      "readerTextZh": "模型已经算出了正确答案，却在结尾重新开始解题 直接回退到上一个训练检查点可以消除这种现象，但也会丢掉刚学会的解法 浙江大学、上海科技大学与 MaxLoop AI 等机构的研究者考察了另一种修复方法，让智能体分析模型行为，编写程序直接修改权重 团队在 Qwen3.5 系列模型上安排了 48 次条件匹配的编辑实验，比较四种智",
-      "isTranslated": false
-    },
-    {
-      "title": "Orcsy v0.46.2 发布：新增配置场景预设，完善 Runner 执行边界与 Windows 沙箱诊断",
-      "titleZh": "Orcsy v0.46.2 发布：新增配置场景预设，完善 Runner 执行边界与 Windows 沙箱诊断",
-      "summary": "2026 年 12 月 28 日，开源项目 Orcsy 发布 v0.46.2。Orcsy 是一个基于 Python 的自托管多 Agent 任务编排系统，可将 Markdown 任务文件或 GitHub / Gitee / GitLab / Gitea 等平台上的 Issue，交给由 PM、系统架...。",
-      "originalSummary": "2026 年 12 月 28 日，开源项目 Orcsy 发布 v0.46.2。Orcsy 是一个基于 Python 的自托管多 Agent 任务编排系统，可将 Markdown 任务文件或 GitHub / Gitee / GitLab / Gitea 等平台上的 Issue，交给由 PM、系统架...。",
-      "url": "https://www.oschina.net/news/504645",
-      "source": "开源中国资讯",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-30T07:56:07+00:00",
-      "tags": [
-        "开源",
-        "开发者",
-        "中文深度"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 213,
-      "summaryLength": 114,
-      "summaryQuality": "weak",
-      "readerTextZh": "2026 年 12 月 28 日，开源项目 Orcsy 发布 v0.46.2 Orcsy 是一个基于 Python 的自托管多 Agent 任务编排系统，可将 Markdown 任务文件或 GitHub / Gitee / GitLab / Gitea 等平台上的 Issue，交给由 PM、系统架构师、后端、前端、QA 组成的 AI 开发小组，在各自独立的 git worktree 中完成开发、测试与审查，最终由人工",
-      "isTranslated": false
-    },
-    {
-      "title": "GFlow v1.6.0 发布：Go 生态、轻量级、极易扩展、国产数据库开箱即用的中国式审批工作流平台",
-      "titleZh": "GFlow v1.6.0 发布：Go 生态、轻量级、极易扩展、国产数据库开箱即用的中国式审批工作流平台",
-      "summary": "一、平台概览 GFlow 极风工作流平台开箱即用，把审批工作流、智能体、自动化融在一套平台里。底座 GFlow Engine/RuleGo（Apache-2.0 开源，流程定义复用 RuleGo 规则链 DSL）。平台特性 中国式审批，原生支持：会签、或签、票签、顺序审批、加签减签、转办、改派、协办、退回任意节点、退回发起人、撤回、收回、离岗代审。",
-      "originalSummary": "一、平台概览 GFlow 极风工作流平台开箱即用，把审批工作流、智能体、自动化融在一套平台里。底座 GFlow Engine/RuleGo（Apache-2.0 开源，流程定义复用 RuleGo 规则链 DSL）。平台特性 中国式审批，原生支持：会签、或签、票签、顺序审批、加签减签、转办、改派、协办、退回任意节点、退回发起人、撤回、收回、离岗代审。",
-      "url": "https://www.oschina.net/news/504643",
-      "source": "开源中国资讯",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-30T02:40:05+00:00",
-      "tags": [
-        "开源",
-        "开发者",
-        "中文深度",
-        "软件工程"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 178,
-      "summaryLength": 139,
-      "summaryQuality": "weak",
-      "readerTextZh": "一、平台概览 GFlow 极风工作流平台开箱即用，把审批工作流、智能体、自动化融在一套平台里 底座 GFlow Engine/RuleGo（Apache-2.0 开源，流程定义复用 RuleGo 规则链 DSL） 平台特性 中国式审批，原生支持：会签、或签、票签、顺序审批、加签减签、转办、改派、协办、退回任意节点、退回发起人、撤回、收回、离岗代审",
       "isTranslated": false
     },
     {
