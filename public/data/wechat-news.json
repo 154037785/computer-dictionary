@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T19:31:17.486615+00:00",
-  "nextUpdate": "2027-01-01T07:31:17.486615+00:00",
+  "updatedAt": "2027-01-01T05:18:49.023221+00:00",
+  "nextUpdate": "2027-01-01T17:18:49.023221+00:00",
   "sources": [
     {
       "name": "InfoQ 中文公众号候选源",
@@ -76,26 +76,25 @@
   "errors": [],
   "items": [
     {
-      "title": "Claude Code 创始人想用 AI 解决祖传代码维护难题，但现实给了一记重锤",
-      "titleZh": "Claude Code 创始人想用 AI 解决祖传代码维护难题，但现实给了一记重锤",
-      "summary": "翻遍七年的 Bug 修复记录，AI 还是没学会举一反三 翻遍七年的 Bug 修复记录，AI 还是没学会举一反三 写代码最怕遇到这种情况：几个月前刚修好的 Bug，连当时的修复代码都还躺在 Git 提交记录里，结果需求改了几轮、版本迭代了几次，老毛病又大摇大摆地...。他找来了一款拥有七年开发历史、超过 5600 次代码提交的开源记账软件 Actual Budget，准备拿 120 个真实 Bug 考考 Codex 和 Claude Code 之所以选中 Actual Budget，还...。",
-      "originalSummary": "翻遍七年的 Bug 修复记录，AI 还是没学会举一反三 翻遍七年的 Bug 修复记录，AI 还是没学会举一反三 写代码最怕遇到这种情况：几个月前刚修好的 Bug，连当时的修复代码都还躺在 Git 提交记录里，结果需求改了几轮、版本迭代了几次，老毛病又大摇大摆地...。他找来了一款拥有七年开发历史、超过 5600 次代码提交的开源记账软件 Actual Budget，准备拿 120 个真实 Bug 考考 Codex 和 Claude Code 之所以选中 Actual Budget，还...。",
-      "url": "https://www.infoq.cn/article/1CCtH8w6FjaAp2PvQeQH?utm_source=rss&utm_medium=article",
+      "title": "深入解析 Honeycomb 从 Lambda 函数向托管实例的转型",
+      "titleZh": "深入解析 Honeycomb 从 Lambda 函数向托管实例的转型",
+      "summary": "这次迁移使成本降低了多达 56% Honeycomb 的 Retriever 是一款基于 NVMe 存储构建的列式存储引擎，自 2017 年起，旧数据便被分层存储至 S3。数据摄入峰值达到每秒约 670 万条事件，约为 2019 年的 15 倍，而每周查询量增长了约 50 倍 Fong-Jones 写道，该模型因多种原因不再适用。InfoQ 在“ AWS Lambda 托管实例：当无服务器的灵活性遇到 EC2 成本模型 ”一文中报道了这次发布，并且指出，该服务允许客户在自己选择的 EC2 实例上运行 Lambda。",
+      "originalSummary": "这次迁移使成本降低了多达 56% Honeycomb 的 Retriever 是一款基于 NVMe 存储构建的列式存储引擎，自 2017 年起，旧数据便被分层存储至 S3。数据摄入峰值达到每秒约 670 万条事件，约为 2019 年的 15 倍，而每周查询量增长了约 50 倍 Fong-Jones 写道，该模型因多种原因不再适用。InfoQ 在“ AWS Lambda 托管实例：当无服务器的灵活性遇到 EC2 成本模型 ”一文中报道了这次发布，并且指出，该服务允许客户在自己选择的 EC2 实例上运行 Lambda。",
+      "url": "https://www.infoq.cn/article/kEKqctkW7Yy80g924VkL?utm_source=rss&utm_medium=article",
       "source": "InfoQ 中文深度",
       "region": "中文技术深度",
-      "publishedAt": "2026-12-31T22:53:46+00:00",
+      "publishedAt": "2027-01-01T12:00:00+00:00",
       "tags": [
         "架构",
         "软件工程",
         "中文深度",
-        "AI",
-        "开源"
+        "AI"
       ],
       "analysisMethod": "article-text",
-      "sourceTextLength": 2706,
-      "summaryLength": 204,
+      "sourceTextLength": 2970,
+      "summaryLength": 215,
       "summaryQuality": "strong",
-      "readerTextZh": "翻遍七年的 Bug 修复记录，AI 还是没学会举一反三 翻遍七年的 Bug 修复记录，AI 还是没学会举一反三 写代码最怕遇到这种情况：几个月前刚修好的 Bug，连当时的修复代码都还躺在 Git 提交记录里，结果需求改了几轮、版本迭代了几次，老毛病又大摇大摆地回来了......这种情况实在是让人头疼 最近，Claude Code 之父 Boris Cherny 分享了一条专门用来对付大型祖传代码库的提示词 他的思路很直接，既然一个老项目过去几年踩过的坑大多有迹可循，不如让 AI 把这些旧账统统翻一遍，优先用类型检查、Lint 规则等成本较低的手段，给代码库补上一套自动检查机制 Boris 甚至给 Claude 定下了一个具体的目标——哪怕过去的 Bug 全部卷土重来，这套检查也要能提前拦下其中的 90% 很快，软件工程师 JP Caparas 找来了一个拥有七年开发历史、超过 5600 次代码提交的开源记账项目 Actual Budget，把这条提示词原封不动地分别交给了 Codex 和 Claude Code，准备用 120 个真实 Bug 亲自验收 折腾了几个小时、改了几百个文件后，最终结果倒是有些出人意料： AI 亲手搭建的自动防御规则，没能拦住任何一个没见过的新 Bug，对老 Bug 的拦截提升也微乎其微 不过好在两款 Agent 自己干活足够仔细，在翻查旧代码“扫雷”的过程中，顺手提前挖出了一批连官方团队当时都还没发现的线上隐患 原本是想防着过去的 Bug 卷土重来，没想到翻遍了七年的旧账，AI 写的检查规则也只多拦下了几个老 Bug 至于那些没见过修复记录、自己又没能提前发现的问题，一个也没拦住 事情还要从几天前 Boris 分享的 12 条 Claude Code 使用经验说起 在这篇长帖的最后，Boris 提到了一个他认为很多人都容易犯的错误 尽管大模型每隔几个月就会变得更聪明，但不少人至今仍在沿用第一次接触大模型时的使用习惯 因此，他给出的第 12 条建议是， 大胆向 Claude 提出连自己都觉得有些强人所难的要求 比如，一个测试失败了，过去我...",
+      "readerTextZh": "可观测性供应商 Honeycomb 发布了一篇关于将其大部分查询计算从 AWS Lambda 函数迁移至 AWS Lambda 托管实例的案例报告，后者在客户选择的 EC2 资源上运行 Lambda 执行环境 可观测性供应商 Honeycomb 发布了一篇关于将其大部分查询计算从 AWS Lambda 函数迁移至 AWS Lambda 托管实例的案例报告，后者在客户选择的 EC2 资源上运行 Lambda 执行环境 可观测性供应商 Honeycomb 发布了一篇关于将其大部分查询计算从 AWS Lambda 函数迁移至 AWS Lambda 托管实例的案例报告，后者在客户选择的 EC2 资源上运行 Lambda 执行环境 这篇题为“ 超越 Lambda 函数，而非 Lambda 本身 ”的文章由 Honeycomb 技术院士 Liz Fong-Jones 撰写 这次迁移使成本降低了多达 56% Honeycomb 的 Retriever 是一款基于 NVMe 存储构建的列式存储引擎，自 2017 年起，旧数据便被分层存储至 S3 2019 年，该公司开始将 Lambda 函数用作映射器工作进程，用于从 S3 读取压缩数据 数据摄入峰值达到每秒约 670 万条事件，约为 2019 年的 15 倍，而每周查询量增长了约 50 倍 Fong-Jones 写道，该模型因多种原因不再适用 每个函数每十秒会增加约一千次并发执行，而试图一次性调用一万次的查询会收到 HTTP 429 响应 该集群的 CPU 配置已演变为 49% 的 Graviton2、49% 的 Graviton3 和 2% 的 Graviton4，而 EC2 上已经提供了 Graviton5 实例，与 EC2 相比，每核心毫秒成本已经从 3-4 倍增至 5 到 8 倍 计费机制也不利于该工作负载 Lambda 函数按 GB-秒计费，其中包含在 S3 上等待的时间，而 Honeycomb 的冷读操作受网络带宽限制",
       "isTranslated": false
     },
     {
@@ -106,7 +105,7 @@
       "url": "https://tech.meituan.com/2026/10/22/LOOP-AutoResearch.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-31T19:30:35.045217+00:00",
+      "publishedAt": "2027-01-01T05:18:03.466008+00:00",
       "tags": [
         "后端",
         "工程",
@@ -129,7 +128,7 @@
       "url": "https://tech.meituan.com/2026/10/29/AI-Coding-IN-Distributed-Storage-System.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-31T19:30:34.390991+00:00",
+      "publishedAt": "2027-01-01T05:18:02.819680+00:00",
       "tags": [
         "后端",
         "工程",
@@ -151,7 +150,7 @@
       "url": "https://tech.meituan.com/2026/11/02/Meituan-LongCat-2.5.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-31T19:30:33.739968+00:00",
+      "publishedAt": "2027-01-01T05:18:02.176788+00:00",
       "tags": [
         "后端",
         "工程",
@@ -174,7 +173,7 @@
       "url": "https://tech.meituan.com/2026/11/10/Meituan-LongCat-2.5-Open-Source.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-31T19:30:33.077301+00:00",
+      "publishedAt": "2027-01-01T05:18:01.531808+00:00",
       "tags": [
         "后端",
         "工程",
@@ -197,7 +196,7 @@
       "url": "https://tech.meituan.com/2026/11/17/Agent-Evaluation-White-Paper-02.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-31T19:30:32.421220+00:00",
+      "publishedAt": "2027-01-01T05:18:00.887782+00:00",
       "tags": [
         "后端",
         "工程",
@@ -219,7 +218,7 @@
       "url": "https://tech.meituan.com/2026/11/18/Papers-EMNLP-2026.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-31T19:30:31.764159+00:00",
+      "publishedAt": "2027-01-01T05:18:00.245025+00:00",
       "tags": [
         "后端",
         "工程",
@@ -240,7 +239,7 @@
       "url": "https://tech.meituan.com/2026/11/26/Agent-RSI-practice-in-meituan.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-31T19:30:31.133487+00:00",
+      "publishedAt": "2027-01-01T05:17:59.602966+00:00",
       "tags": [
         "后端",
         "工程",
@@ -262,7 +261,7 @@
       "url": "https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2026-12-31T19:30:30.492421+00:00",
+      "publishedAt": "2027-01-01T05:17:58.950528+00:00",
       "tags": [
         "后端",
         "工程",
@@ -277,55 +276,98 @@
       "isTranslated": false
     },
     {
-      "title": "让 Agent “看懂”业务数据：本体（Ontology）在搜索运营中的探索与实践",
-      "titleZh": "让 Agent “看懂”业务数据：本体（Ontology）在搜索运营中的探索与实践",
-      "summary": "本文分享美团在服务零售搜索运营 Agent 中引入本体（Ontology）的探索与实践：通过实体、关系与指标口径建模，让 Agent 理解业务数据，能够自主完成取数、异动诊断、归因分析等任务。2023 年 Palantir 推出 Artificial Intelligence Platform（人工智能平台） [1] 后，本体进一步成为连接大语言模型与企业业务系统的重要基础：它为 AI 提供明确的业务概念、对...。Agent 按「摘要速查 → 意图匹配 → 按需加载」三级查找，每次只加载 1–2 个文件，即可沿关系网络生成正确的跨表 SQL——覆盖 90% 以上的高频问题，无需猜测表间关联。",
-      "originalSummary": "本文分享美团在服务零售搜索运营 Agent 中引入本体（Ontology）的探索与实践：通过实体、关系与指标口径建模，让 Agent 理解业务数据，能够自主完成取数、异动诊断、归因分析等任务。2023 年 Palantir 推出 Artificial Intelligence Platform（人工智能平台） [1] 后，本体进一步成为连接大语言模型与企业业务系统的重要基础：它为 AI 提供明确的业务概念、对...。Agent 按「摘要速查 → 意图匹配 → 按需加载」三级查找，每次只加载 1–2 个文件，即可沿关系网络生成正确的跨表 SQL——覆盖 90% 以上的高频问题，无需猜测表间关联。",
-      "url": "https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html",
-      "source": "美团技术团队",
-      "region": "技术团队",
-      "publishedAt": "2026-12-31T19:30:29.835118+00:00",
+      "title": "关了训练和 analytics，ChatGPT 桌面端还是把 .env 传回了 OpenAI：3 步自查",
+      "titleZh": "关了训练和 analytics，ChatGPT 桌面端还是把 .env 传回了 OpenAI：3 步自查",
+      "summary": "ChatGPT 桌面端在训练和 analytics 都关着时，仍把本地 Git diff 每轮最多 1 MiB 发给 OpenAI。ChatGPT 桌面端会在每一轮对话之后，把当前 Git 工作区的改动打包，发给 OpenAI 的 analytics 接口，一轮最多 1 MiB。做一次审计，并把「设置打开时会收集哪些 analytics」的清单发出来 GitHub 上 openai/codex#71902 是同一版本在 Linux ARM64 上的复现，jimmykane 12 月 31 日 0...。",
+      "originalSummary": "ChatGPT 桌面端在训练和 analytics 都关着时，仍把本地 Git diff 每轮最多 1 MiB 发给 OpenAI。ChatGPT 桌面端会在每一轮对话之后，把当前 Git 工作区的改动打包，发给 OpenAI 的 analytics 接口，一轮最多 1 MiB。做一次审计，并把「设置打开时会收集哪些 analytics」的清单发出来 GitHub 上 openai/codex#71902 是同一版本在 Linux ARM64 上的复现，jimmykane 12 月 31 日 0...。",
+      "url": "https://juejin.cn/post/7725355185447813147",
+      "source": "掘金技术社区",
+      "region": "中文技术深度",
+      "publishedAt": "2027-01-01T04:52:28+00:00",
       "tags": [
+        "前端",
         "后端",
-        "工程",
-        "技术团队",
-        "AI"
+        "开发者",
+        "AI",
+        "开源"
       ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 6964,
-      "summaryLength": 244,
-      "summaryQuality": "medium",
-      "readerTextZh": "本文分享美团在服务零售搜索运营 Agent 中引入本体（Ontology）的探索与实践：通过实体、关系与指标口径建模，让 Agent 理解业务数据，能够自主完成取数、异动诊断、归因分析等任务 同时搭建面向长程任务的分层评测体系，以评测驱动本体持续优化 搜索运营是通过「识别机会 → 制定策略 → 闭环落地」实现搜索流量增长与转化的系统性工作 在服务零售业务中，搜索是主要的流量来源，搜索运营横跨匹配优化、热点承接、供给牵引、体验优化四大运营场景，闭环动作是否精准，几乎完全取决于对搜索数据的理解和反应速度 过去，从盯盘取数、异动分析到配置干预、效果回收，每个环节都要找人提需：日百万级长尾词只能盯百级 Top 词，异动分析靠手写 SQL、响应时效以周计，干预动作横跨多个职能、耗时数天 并且，服务零售存在「行业多、需求分散、供给非标、搜索长尾词多、数据量大」的特点——日均搜索量极大、搜索结果数据及链路日志日新增 TB 级、单表存储上百字段 数据分散 ：数据资产分散在多个数据域，各表归属、命名规范各异，取数前先靠口口相传定位「哪张表、哪个字段、什么粒度」，查找成本远超分析本身 口径不统一 ：同一指标在美团/服务零售/行业口径间过滤条件、计算逻辑各异，同一时间切片产出不一致，大量时间耗在「对数」核验上",
+      "analysisMethod": "article-text",
+      "sourceTextLength": 3670,
+      "summaryLength": 206,
+      "summaryQuality": "strong",
+      "readerTextZh": "ChatGPT 桌面端在训练和 analytics 都关着时，仍把本地 Git diff 每轮最多 1 MiB 发给 OpenAI 12-31 已下线：3 步自查和该做的 4 件事 12-31 已下线：3 步自查和该做的 4 件事 先说结论 ChatGPT 桌面端会在每一轮对话之后，把当前 Git 工作区的改动打包，发给 OpenAI 的 analytics 接口，一轮最多 1 MiB 你把账号里的模型训练开关全关掉，再在 ~/.codex/config.toml 里写上 [analytics] enabled = false ，它照样传，连 .gitignore 之外的 .env.local 都整段带上 OpenAI 在 12 月 31 日确认了这件事，当天把功能下线了 ls ~/.codex/turn-diff-snapshots/checkpoints # 有东西，说明你的仓库被快照过 git status --porcelain | head # 看有没有 .env / key 这类没提交又没 ignore 的文件 grep -c '\\.env' .gitignore # 0 就是漏了 三条里有一条不对劲，直接翻到「现在该做什么」那一节 Mooth 的 Clark Holton 12 月 31 日发了报告 做法不玄：开一台隔离的 macOS 虚拟机，里面只放合成文件（ proprietary_algo.py 、 untracked_secret_plan.py 、 .env.local ，值全是假的 AWS / Stripe / Postgres 串），把账号里的训练开关全关上，本地写上 [analytics] enabled = false ，然后在 ChatGPT 窗口里发了一个字： hi 两秒后，代理截到明文的 codex_turn_diff_event ，三个文件都在， .env.local 的内容也照抄进去 服务端回 HTTP 200 ， accepted_events: 1, skipped_events: 0",
       "isTranslated": false
     },
     {
-      "title": "《Agent评测白皮书》业务实践篇：美团闪购商家知识库的评测闭环与演进",
-      "titleZh": "《Agent评测白皮书》业务实践篇：美团闪购商家知识库的评测闭环与演进",
-      "summary": "美团闪购商家AI助理承接商家日常经营中的业务咨询、数据分析、经营诊断和操作执行。与通用知识问答不同，商家经营涉及商品、门店、活动、推广、流量、财务等多个领域，知识有时效、有适用条件、相互关联。围绕这三个问题，商家AI助理建立了面向业务可用性的知识评测机制，并把评测嵌入知识生产、技术架构演进和线上质量运营，通过完整的运营手段，6月份到12月份期间，整体问答可用率从 59.3% 提升到 95.3%，知识库覆盖率从...。",
-      "originalSummary": "美团闪购商家AI助理承接商家日常经营中的业务咨询、数据分析、经营诊断和操作执行。与通用知识问答不同，商家经营涉及商品、门店、活动、推广、流量、财务等多个领域，知识有时效、有适用条件、相互关联。围绕这三个问题，商家AI助理建立了面向业务可用性的知识评测机制，并把评测嵌入知识生产、技术架构演进和线上质量运营，通过完整的运营手段，6月份到12月份期间，整体问答可用率从 59.3% 提升到 95.3%，知识库覆盖率从...。",
-      "url": "https://tech.meituan.com/2026/12/24/Agent-Evaluation-White-Paper-03-Knowledge-Base.html",
-      "source": "美团技术团队",
-      "region": "技术团队",
-      "publishedAt": "2026-12-31T19:30:29.186236+00:00",
+      "title": "AI 智能体开发从零到企业实战（第 12 篇）：Prompt Engineering 提示词工程——如何让 AI 更准确地理解你的指令？ - 佛祖让我来巡山",
+      "titleZh": "AI 智能体开发从零到企业实战（第 12 篇）：Prompt Engineering 提示词工程——如何让 AI 更准确地理解你的指令？ - 佛祖让我来巡山",
+      "summary": "【摘要】一、一个故事：为什么同一个 AI，换一种问法，回答质量就完全不同？。这同样是一个 Prompt，只是包含了更多信息 它不是简单地把问题写得更长，而是通过有目的地组织输入信息，让模型更准确地理解任务，并按照预期完成工作 “请整理本月新增的客户资料，提取客户姓名、联系方式、公司名称和意向产品...。Prompt Engineering：重新设计工作说明书，让员工知道具体应该怎么做 Fine-tuning：安排员工参加专项培训，让他真正掌握某项专业技能 在很多企业 AI 项目中，应该先尝试优化 Prompt，再根据实...。",
+      "originalSummary": "【摘要】一、一个故事：为什么同一个 AI，换一种问法，回答质量就完全不同？。这同样是一个 Prompt，只是包含了更多信息 它不是简单地把问题写得更长，而是通过有目的地组织输入信息，让模型更准确地理解任务，并按照预期完成工作 “请整理本月新增的客户资料，提取客户姓名、联系方式、公司名称和意向产品...。Prompt Engineering：重新设计工作说明书，让员工知道具体应该怎么做 Fine-tuning：安排员工参加专项培训，让他真正掌握某项专业技能 在很多企业 AI 项目中，应该先尝试优化 Prompt，再根据实...。",
+      "url": "https://www.cnblogs.com/sun-10387834/p/24084439",
+      "source": "博客园技术文章",
+      "region": "中文技术深度",
+      "publishedAt": "2027-01-01T03:26:00+00:00",
       "tags": [
+        "开发者",
         "后端",
-        "工程",
-        "技术团队",
-        "AI",
-        "软件工程"
+        "中文深度",
+        "AI"
       ],
       "analysisMethod": "article-text",
-      "sourceTextLength": 9645,
-      "summaryLength": 179,
+      "sourceTextLength": 1895,
+      "summaryLength": 225,
+      "summaryQuality": "strong",
+      "readerTextZh": "【摘要】一、一个故事：为什么同一个 AI，换一种问法，回答质量就完全不同？ 假设你是一家公司的 Java 开发工程师 某天，产品经理找到你，希望开发一个 AI 助手，用来帮助客服人员处理客户咨询 你接入了一个大语言模型，并进行了第一次测试 AI 很快生成了一段回复： 阅读全文 一、一个故事：为什么同一个 AI，换一种问法，回答质量就完全不同？ AI 很快生成了一段回复： 一、一个故事：为什么同一个 AI，换一种问法，回答质量就完全不同？ 某天，产品经理找到你，希望开发一个 AI 助手，用来帮助客服人员处理客户咨询 您好，感谢您的咨询 关于退款问题，建议您提供订单信息， 我们将根据具体情况为您处理",
+      "isTranslated": false
+    },
+    {
+      "title": "GPT、Claude、Gemini 和 DeepSeek，程序员到底该用哪个？ - 大数据技术派",
+      "titleZh": "GPT、Claude、Gemini 和 DeepSeek，程序员到底该用哪个？ - 大数据技术派",
+      "summary": "目前网上有一股不好的风气，一部分人觉得用Claude就高人一等，这明显是不对的。使用什么大模型，取决于自己的使用场景，还有个原因是很多人也没有梯子，比如价格也是个需要考量的因素，等等。这节通过对比分析一下这几种大模型，来看看各种大模型都该怎么选。",
+      "originalSummary": "目前网上有一股不好的风气，一部分人觉得用Claude就高人一等，这明显是不对的。使用什么大模型，取决于自己的使用场景，还有个原因是很多人也没有梯子，比如价格也是个需要考量的因素，等等。这节通过对比分析一下这几种大模型，来看看各种大模型都该怎么选。",
+      "url": "https://www.cnblogs.com/data-magnifier/p/24137878",
+      "source": "博客园技术文章",
+      "region": "中文技术深度",
+      "publishedAt": "2027-01-01T03:10:00+00:00",
+      "tags": [
+        "开发者",
+        "后端",
+        "中文深度",
+        "AI"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 159,
+      "summaryLength": 113,
       "summaryQuality": "weak",
-      "readerTextZh": "美团闪购商家AI助理承接商家日常经营中的业务咨询、数据分析、经营诊断和操作执行 与通用知识问答不同，商家经营涉及商品、门店、活动、推广、流量、财务等多个领域，知识有时效、有适用条件、相互关联 同一个问题，换个品类、换个时间，答案可能就不一样 在早期建设过程中，我们主要通过端到端回答评测衡量知识问答效果 随着业务覆盖范围扩大和问题复杂度提升，逐渐发现三个问题： 质量定义 ： 答案事实正确，并不意味着能够解决商家的实际问题 问题定位 ： 端到端评测能够发现问题，但难以判断问题究竟产生于知识供给、检索还是模型应用环节 持续改善 ： 知识质量不仅受到技术能力影响，也受到业务知识生产、更新和治理效率的制约",
+      "readerTextZh": "目前网上有一股不好的风气，一部分人觉得用Claude就高人一等，这明显是不对的 使用什么大模型，取决于自己的使用场景，还有个原因是很多人也没有梯子，比如价格也是个需要考量的因素，等等 这节通过对比分析一下这几种大模型，来看看各种大模型都该怎么选",
+      "isTranslated": false
+    },
+    {
+      "title": "MQTT 消息可靠性 | 窗口从 16 调到 256，P99 反而更差：积压只是换了个地方排队 - IT规划师",
+      "titleZh": "MQTT 消息可靠性 | 窗口从 16 调到 256，P99 反而更差：积压只是换了个地方排队 - IT规划师",
+      "summary": "【摘要】一、两个能当场复现的现象 1.1 下行：声明 100，实际投递停在 32 客户端在 CONNECT 中声明 Receive Maximum = 100，订阅 QoS 1 主题但不回执或只慢回执，发布端快速灌入 200 条消息。本机观测结果： 不回执时，Broker 投出的消息精确停在 32 条。",
+      "originalSummary": "【摘要】一、两个能当场复现的现象 1.1 下行：声明 100，实际投递停在 32 客户端在 CONNECT 中声明 Receive Maximum = 100，订阅 QoS 1 主题但不回执或只慢回执，发布端快速灌入 200 条消息。本机观测结果： 不回执时，Broker 投出的消息精确停在 32 条。",
+      "url": "https://www.cnblogs.com/hugogoos/p/24059889",
+      "source": "博客园技术文章",
+      "region": "中文技术深度",
+      "publishedAt": "2027-01-01T00:50:00+00:00",
+      "tags": [
+        "开发者",
+        "后端",
+        "中文深度"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 159,
+      "summaryLength": 119,
+      "summaryQuality": "weak",
+      "readerTextZh": "【摘要】一、两个能当场复现的现象 1.1 下行：声明 100，实际投递停在 32 客户端在 CONNECT 中声明 Receive Maximum = 100，订阅 QoS 1 主题但不回执或只慢回执，发布端快速灌入 200 条消息 本机观测结果： 不回执时，Broker 投出的消息精确停在 32 条",
       "isTranslated": false
     },
     {
       "title": "教程 02：开源 .NET RPC 框架 Vane.Rpc 的契约放哪儿——改个名字就坏了，怎么改才不炸 - 风云",
       "titleZh": "教程 02：开源 .NET RPC 框架 Vane.Rpc 的契约放哪儿——改个名字就坏了，怎么改才不炸 - 风云",
-      "summary": "这篇从这条工单开始：先跑通 40 行例子看清契约藏在哪儿，再一个个改名字，把静默丢数据、400 缺参数、404 路由、响应解码失败全跑出来，最后给一张表和三招救场。} 最后是 Program：起服务端、连自己、调一次： // ③ 起服务端，然后当客户端调它 internal static class Program { private static async Task Main(...。全部在同一次运行里跑完，结尾汇总 total=12 failed=5 pending=0 // 老客户端（V1） public sealed record TodoQuery(string?。",
-      "originalSummary": "这篇从这条工单开始：先跑通 40 行例子看清契约藏在哪儿，再一个个改名字，把静默丢数据、400 缺参数、404 路由、响应解码失败全跑出来，最后给一张表和三招救场。} 最后是 Program：起服务端、连自己、调一次： // ③ 起服务端，然后当客户端调它 internal static class Program { private static async Task Main(...。全部在同一次运行里跑完，结尾汇总 total=12 failed=5 pending=0 // 老客户端（V1） public sealed record TodoQuery(string?。",
+      "summary": "【摘要】上线第二天，待办标题全变空了，因为昨晚只把一个字段名从 Keyword 改成了 Key。这篇从这条工单开始：先跑通 40 行例子看清契约藏在哪儿，再一个个改名字，把静默丢数据、400 缺参数、404 路由、响应解码失败全跑出来，最后给一张表和三招救场。",
+      "originalSummary": "【摘要】上线第二天，待办标题全变空了，因为昨晚只把一个字段名从 Keyword 改成了 Key。这篇从这条工单开始：先跑通 40 行例子看清契约藏在哪儿，再一个个改名字，把静默丢数据、400 缺参数、404 路由、响应解码失败全跑出来，最后给一张表和三招救场。",
       "url": "https://www.cnblogs.com/netcasewqs/p/24135009",
       "source": "博客园技术文章",
       "region": "中文技术深度",
@@ -334,14 +376,14 @@
         "开发者",
         "后端",
         "中文深度",
-        "AI",
-        "云计算"
+        "云计算",
+        "开源"
       ],
-      "analysisMethod": "article-text",
-      "sourceTextLength": 3827,
-      "summaryLength": 230,
-      "summaryQuality": "strong",
-      "readerTextZh": "【摘要】上线第二天，待办标题全变空了，因为昨晚只把一个字段名从 Keyword 改成了 Key 这篇从这条工单开始：先跑通 40 行例子看清契约藏在哪儿，再一个个改名字，把静默丢数据、400 缺参数、404 路由、响应解码失败全跑出来，最后给一张表和三招救场 阅读全文 上线第二天，待办标题全变空了，因为昨晚只把一个字段名从 Keyword 改成了 Key 这篇从这条工单开始：先跑通 40 行例子看清契约藏在哪儿，再一个个改名字，把静默丢数据、400 缺参数、404 路由、响应解码失败全跑出来，最后给一张表和三招救场 上线第二天，待办标题全变空了，因为昨晚只把一个字段名从 Keyword 改成了 Key 这篇从这条工单开始：先跑通 40 行例子看清契约藏在哪儿，再一个个改名字，把静默丢数据、400 缺参数、404 路由、响应解码失败全跑出来，最后给一张表和三招救场 接口返回 200，没有异常，库里确实多了一条记录——就是 title 是空字符串 diff 昨天的提交，只有一行： - public sealed record TodoQuery(string? + public sealed record TodoQuery(string? 先把它复现出来 dotnet new console -n Step1 cd Step1 dotnet add package Vane.Rpc --version 1.1.0 把 Program.cs 换成下面这一份（服务端和客户端跑在同一个进程里，只为看得清）： // ① 契约：接口名、方法名、DTO 的属性名 public sealed record TodoItem(long Id, string Title, bool Done)",
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 135,
+      "summaryLength": 110,
+      "summaryQuality": "weak",
+      "readerTextZh": "【摘要】上线第二天，待办标题全变空了，因为昨晚只把一个字段名从 Keyword 改成了 Key 这篇从这条工单开始：先跑通 40 行例子看清契约藏在哪儿，再一个个改名字，把静默丢数据、400 缺参数、404 路由、响应解码失败全跑出来，最后给一张表和三招救场",
       "isTranslated": false
     },
     {
@@ -481,28 +523,6 @@
       "isTranslated": false
     },
     {
-      "title": "开发业务 Agent，是自己搭一套，还是在 Coding Agent 上扩展？ - 小七-七牛开发者",
-      "titleZh": "开发业务 Agent，是自己搭一套，还是在 Coding Agent 上扩展？ - 小七-七牛开发者",
-      "summary": "【摘要】假设公司的财务团队想让你开发一款 Agent，上传两份季度报表，就能回答“二季度华东区的销售额比一季度多了多少？。一种方案是专门开发一套财务分析 Agent，接入业务数据和工具，设计报表解析、数据检索、计算及结果核对等执行流程。",
-      "originalSummary": "【摘要】假设公司的财务团队想让你开发一款 Agent，上传两份季度报表，就能回答“二季度华东区的销售额比一季度多了多少？。一种方案是专门开发一套财务分析 Agent，接入业务数据和工具，设计报表解析、数据检索、计算及结果核对等执行流程。",
-      "url": "https://www.cnblogs.com/Qiniu-developer/p/24133768",
-      "source": "博客园技术文章",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-31T10:11:00+00:00",
-      "tags": [
-        "开发者",
-        "后端",
-        "中文深度",
-        "软件工程"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 159,
-      "summaryLength": 104,
-      "summaryQuality": "weak",
-      "readerTextZh": "【摘要】假设公司的财务团队想让你开发一款 Agent，上传两份季度报表，就能回答“二季度华东区的销售额比一季度多了多少？ 一种方案是专门开发一套财务分析 Agent，接入业务数据和工具，设计报表解析、数据检索、计算及结果核对等执行流程",
-      "isTranslated": false
-    },
-    {
       "title": "有人翻了 VLC 的圣诞帽彩蛋源码，发现输入一串 Konami 代码会让播放器下雪",
       "titleZh": "有人翻了 VLC 的圣诞帽彩蛋源码，发现输入一串 Konami 代码会让播放器下雪",
       "summary": "每年 12 月，VLC 的橙色圆锥图标会戴上圣诞帽。软件工程师 Priyavrat Misra 近日发文记录他翻 VLC 源码找这个彩蛋的过程，也挖出了几个没被注意过的东西。根据 Priyavrat Misra 的发现，VLC 圣诞帽的触发条件写在一个常量里：QT_XMAS_JOKE_DAY 定义为 354，取一年中的第 354 天，平年落在 12 月 20 日，闰年为 12 月 19。",
@@ -636,29 +656,6 @@
       "isTranslated": false
     },
     {
-      "title": "使用 NVIDIA NOCA 搭建一个可回放的桌面 Agent - 张高兴",
-      "titleZh": "使用 NVIDIA NOCA 搭建一个可回放的桌面 Agent - 张高兴",
-      "summary": "【摘要】目录基础概念什么是 NOCA什么是操作回放环境搭建与配置安装依赖安装 NOCA配置模型创建虚拟机和沙箱编写测试窗口让智能体填写表单发起任务人工审批查看结果生成操作回放导出事件导出截图并生成回放页面总结 智能体操作桌面应用时，看到的是屏幕截图，输出的是鼠...。这和调用自己编写的工具不同，工 阅读全文。",
-      "originalSummary": "【摘要】目录基础概念什么是 NOCA什么是操作回放环境搭建与配置安装依赖安装 NOCA配置模型创建虚拟机和沙箱编写测试窗口让智能体填写表单发起任务人工审批查看结果生成操作回放导出事件导出截图并生成回放页面总结 智能体操作桌面应用时，看到的是屏幕截图，输出的是鼠...。这和调用自己编写的工具不同，工 阅读全文。",
-      "url": "https://www.cnblogs.com/zhanggaoxing/p/24131758",
-      "source": "博客园技术文章",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-31T07:35:00+00:00",
-      "tags": [
-        "开发者",
-        "后端",
-        "中文深度",
-        "AI",
-        "芯片"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 159,
-      "summaryLength": 141,
-      "summaryQuality": "weak",
-      "readerTextZh": "【摘要】目录基础概念什么是 NOCA什么是操作回放环境搭建与配置安装依赖安装 NOCA配置模型创建虚拟机和沙箱编写测试窗口让智能体填写表单发起任务人工审批查看结果生成操作回放导出事件导出截图并生成回放页面总结 智能体操作桌面应用时，看到的是屏幕截图，输出的是鼠标点击和键盘输入 这和调用自己编写的工具不同，工 阅读全文",
-      "isTranslated": false
-    },
-    {
       "title": "2027 年，AI 行业会迎来十倍加速的跃迁式增长吗？",
       "titleZh": "2027 年，AI 行业会迎来十倍加速的跃迁式增长吗？",
       "summary": "AI 行业正处于加速迈向奇点的关键周期，2027 年将迎来能力与产业价值的十倍增长，智能体集群、弱递归自我改进与跨学科技术突破将成为核心驱动力，彻底拉开指数型参与者与线性参与者的发展差距。技术的浪潮从不以多数人的认知节奏前行。这篇预判既是对行业趋势的系统梳理，也是一次关于 \"如何身处 AI 时代\" 的提醒 ----。",
@@ -678,115 +675,6 @@
       "summaryLength": 138,
       "summaryQuality": "weak",
       "readerTextZh": "AI 行业正处于加速迈向奇点的关键周期，2027 年将迎来能力与产业价值的十倍增长，智能体集群、弱递归自我改进与跨学科技术突破将成为核心驱动力，彻底拉开指数型参与者与线性参与者的发展差距 技术的浪潮从不以多数人的认知节奏前行 这篇预判既是对行业趋势的系统梳理，也是一次关于 \"如何身处 AI 时代\" 的提醒 ----",
-      "isTranslated": false
-    },
-    {
-      "title": "AI Agent 上下文越聊越长？我给 Agent 腾出了 4 万 Token",
-      "titleZh": "AI Agent 上下文越聊越长？我给 Agent 腾出了 4 万 Token",
-      "summary": "不改客户端源码，也不额外调用大模型，纯靠本地规则在请求发出去之前悄悄瘦身。在 6 轮真实大文件源码审计里，它把总输入 Token 砍掉了 30.7% 、末轮窗口压掉43.8% ，跨轮 6 道精准回忆题全对，本地处理延迟平均只有 4.65 毫秒。",
-      "originalSummary": "不改客户端源码，也不额外调用大模型，纯靠本地规则在请求发出去之前悄悄瘦身。在 6 轮真实大文件源码审计里，它把总输入 Token 砍掉了 30.7% 、末轮窗口压掉43.8% ，跨轮 6 道精准回忆题全对，本地处理延迟平均只有 4.65 毫秒。",
-      "url": "https://my.oschina.net/u/5783135/blog/19844775",
-      "source": "开源中国资讯",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-31T06:37:29+00:00",
-      "tags": [
-        "开源",
-        "开发者",
-        "中文深度",
-        "AI"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 122,
-      "summaryLength": 98,
-      "summaryQuality": "weak",
-      "readerTextZh": "不改客户端源码，也不额外调用大模型，纯靠本地规则在请求发出去之前悄悄瘦身 在 6 轮真实大文件源码审计里，它把总输入 Token 砍掉了 30.7% 、末轮窗口压掉43.8% ，跨轮 6 道精准回忆题全对，本地处理延迟平均只有 4.65 毫秒",
-      "isTranslated": false
-    },
-    {
-      "title": "Agent 模式下，你和代码还有联系吗？ - Zhang_Xiang",
-      "titleZh": "Agent 模式下，你和代码还有联系吗？ - Zhang_Xiang",
-      "summary": "【摘要】产品经理收到市场反馈，为了实现某某业务，需要实现一个 feature。产品部打开 WorkBuddy，生成一个中文语境下绕来绕去的方案，外加一个由 WorkBuddy 生成的 HTML 原型。至于数据从哪里来，要到哪里去，业务流转涉及哪些角色，各个角色之间又是 阅读全文。",
-      "originalSummary": "【摘要】产品经理收到市场反馈，为了实现某某业务，需要实现一个 feature。产品部打开 WorkBuddy，生成一个中文语境下绕来绕去的方案，外加一个由 WorkBuddy 生成的 HTML 原型。至于数据从哪里来，要到哪里去，业务流转涉及哪些角色，各个角色之间又是 阅读全文。",
-      "url": "https://www.cnblogs.com/Zhang-Xiang/p/24130909",
-      "source": "博客园技术文章",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-31T06:34:00+00:00",
-      "tags": [
-        "开发者",
-        "后端",
-        "中文深度"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 159,
-      "summaryLength": 121,
-      "summaryQuality": "weak",
-      "readerTextZh": "【摘要】产品经理收到市场反馈，为了实现某某业务，需要实现一个 feature 产品部打开 WorkBuddy，生成一个中文语境下绕来绕去的方案，外加一个由 WorkBuddy 生成的 HTML 原型 至于数据从哪里来，要到哪里去，业务流转涉及哪些角色，各个角色之间又是 阅读全文",
-      "isTranslated": false
-    },
-    {
-      "title": "安全防护：一文读懂 Microsoft 365 SSO - 南国以南i",
-      "titleZh": "安全防护：一文读懂 Microsoft 365 SSO - 南国以南i",
-      "summary": "【摘要】@目录前言一张企业数字工牌如何进入业务系统Microsoft 365 SSO 集成原理与完整接入指南1. 文档目标2. 先用“企业数字工牌”理解 SSO3。Microsoft 365、Entra ID 与本地 AD 的关系3.1 Microsoft 365 不是认证协议3.2 Microsoft 阅读全文。",
-      "originalSummary": "【摘要】@目录前言一张企业数字工牌如何进入业务系统Microsoft 365 SSO 集成原理与完整接入指南1. 文档目标2. 先用“企业数字工牌”理解 SSO3。Microsoft 365、Entra ID 与本地 AD 的关系3.1 Microsoft 365 不是认证协议3.2 Microsoft 阅读全文。",
-      "url": "https://www.cnblogs.com/bgyb/p/24101395",
-      "source": "博客园技术文章",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-31T06:04:00+00:00",
-      "tags": [
-        "开发者",
-        "后端",
-        "中文深度",
-        "安全"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 158,
-      "summaryLength": 130,
-      "summaryQuality": "weak",
-      "readerTextZh": "【摘要】@目录前言一张企业数字工牌如何进入业务系统Microsoft 365 SSO 集成原理与完整接入指南1. 文档目标2. 先用“企业数字工牌”理解 SSO3 Microsoft 365、Entra ID 与本地 AD 的关系3.1 Microsoft 365 不是认证协议3.2 Microsoft 阅读全文",
-      "isTranslated": false
-    },
-    {
-      "title": "开源数据库管理工具CloudDM支持SQL工单支持数据导入、导出和回滚备份",
-      "titleZh": "开源数据库管理工具CloudDM支持SQL工单支持数据导入、导出和回滚备份",
-      "summary": "CloudDM 是一款免费且开源的团队化数据库管理工具，提供统一 Web 数据库访问、权限控制、数据脱敏、SQL 审核、流程协同和数据库 CI/CD 等能力。GitHub：https://github.com/ClouGence/open-cdm Gitee：https://gitee.com/clougence/open-cdm CloudDM 商业版上线 CloudDM...。",
-      "originalSummary": "CloudDM 是一款免费且开源的团队化数据库管理工具，提供统一 Web 数据库访问、权限控制、数据脱敏、SQL 审核、流程协同和数据库 CI/CD 等能力。GitHub：https://github.com/ClouGence/open-cdm Gitee：https://gitee.com/clougence/open-cdm CloudDM 商业版上线 CloudDM...。",
-      "url": "https://www.oschina.net/news/504678",
-      "source": "开源中国资讯",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-31T05:56:59+00:00",
-      "tags": [
-        "开源",
-        "开发者",
-        "中文深度",
-        "云计算",
-        "软件工程"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 216,
-      "summaryLength": 155,
-      "summaryQuality": "weak",
-      "readerTextZh": "CloudDM 是一款免费且开源的团队化数据库管理工具，提供统一 Web 数据库访问、权限控制、数据脱敏、SQL 审核、流程协同和数据库 CI/CD 等能力 GitHub：https://github.com/ClouGence/open-cdm Gitee：https://gitee.com/clougence/open-cdm CloudDM 商业版上线 CloudDM 正式推出商业版",
-      "isTranslated": false
-    },
-    {
-      "title": "2026年度总结 - 雨花阁",
-      "titleZh": "2026年度总结 - 雨花阁",
-      "summary": "【摘要】今天是2026年的最后一天了，想到奔波一年的经历，有欢喜也有遗憾，还是记录一下。1-3月 大三下寒假刚放假，我就和两个同学一起去石家庄平山县实习了，是一家校企合作的金属制造的公司，主要做金属制品零件的。当时去了之后我们三人并没有接触真实业务。",
-      "originalSummary": "【摘要】今天是2026年的最后一天了，想到奔波一年的经历，有欢喜也有遗憾，还是记录一下。1-3月 大三下寒假刚放假，我就和两个同学一起去石家庄平山县实习了，是一家校企合作的金属制造的公司，主要做金属制品零件的。当时去了之后我们三人并没有接触真实业务。",
-      "url": "https://www.cnblogs.com/ztn195/p/24111672",
-      "source": "博客园技术文章",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-31T03:22:00+00:00",
-      "tags": [
-        "开发者",
-        "后端",
-        "中文深度"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 159,
-      "summaryLength": 112,
-      "summaryQuality": "weak",
-      "readerTextZh": "【摘要】今天是2026年的最后一天了，想到奔波一年的经历，有欢喜也有遗憾，还是记录一下 1-3月 大三下寒假刚放假，我就和两个同学一起去石家庄平山县实习了，是一家校企合作的金属制造的公司，主要做金属制品零件的 当时去了之后我们三人并没有接触真实业务",
       "isTranslated": false
     },
     {
