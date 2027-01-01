@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T05:18:49.023221+00:00",
-  "nextUpdate": "2027-01-01T17:18:49.023221+00:00",
+  "updatedAt": "2027-01-01T19:27:34.580131+00:00",
+  "nextUpdate": "2027-01-02T07:27:34.580131+00:00",
   "sources": [
     {
       "name": "InfoQ 中文公众号候选源",
@@ -76,28 +76,6 @@
   "errors": [],
   "items": [
     {
-      "title": "深入解析 Honeycomb 从 Lambda 函数向托管实例的转型",
-      "titleZh": "深入解析 Honeycomb 从 Lambda 函数向托管实例的转型",
-      "summary": "这次迁移使成本降低了多达 56% Honeycomb 的 Retriever 是一款基于 NVMe 存储构建的列式存储引擎，自 2017 年起，旧数据便被分层存储至 S3。数据摄入峰值达到每秒约 670 万条事件，约为 2019 年的 15 倍，而每周查询量增长了约 50 倍 Fong-Jones 写道，该模型因多种原因不再适用。InfoQ 在“ AWS Lambda 托管实例：当无服务器的灵活性遇到 EC2 成本模型 ”一文中报道了这次发布，并且指出，该服务允许客户在自己选择的 EC2 实例上运行 Lambda。",
-      "originalSummary": "这次迁移使成本降低了多达 56% Honeycomb 的 Retriever 是一款基于 NVMe 存储构建的列式存储引擎，自 2017 年起，旧数据便被分层存储至 S3。数据摄入峰值达到每秒约 670 万条事件，约为 2019 年的 15 倍，而每周查询量增长了约 50 倍 Fong-Jones 写道，该模型因多种原因不再适用。InfoQ 在“ AWS Lambda 托管实例：当无服务器的灵活性遇到 EC2 成本模型 ”一文中报道了这次发布，并且指出，该服务允许客户在自己选择的 EC2 实例上运行 Lambda。",
-      "url": "https://www.infoq.cn/article/kEKqctkW7Yy80g924VkL?utm_source=rss&utm_medium=article",
-      "source": "InfoQ 中文深度",
-      "region": "中文技术深度",
-      "publishedAt": "2027-01-01T12:00:00+00:00",
-      "tags": [
-        "架构",
-        "软件工程",
-        "中文深度",
-        "AI"
-      ],
-      "analysisMethod": "article-text",
-      "sourceTextLength": 2970,
-      "summaryLength": 215,
-      "summaryQuality": "strong",
-      "readerTextZh": "可观测性供应商 Honeycomb 发布了一篇关于将其大部分查询计算从 AWS Lambda 函数迁移至 AWS Lambda 托管实例的案例报告，后者在客户选择的 EC2 资源上运行 Lambda 执行环境 可观测性供应商 Honeycomb 发布了一篇关于将其大部分查询计算从 AWS Lambda 函数迁移至 AWS Lambda 托管实例的案例报告，后者在客户选择的 EC2 资源上运行 Lambda 执行环境 可观测性供应商 Honeycomb 发布了一篇关于将其大部分查询计算从 AWS Lambda 函数迁移至 AWS Lambda 托管实例的案例报告，后者在客户选择的 EC2 资源上运行 Lambda 执行环境 这篇题为“ 超越 Lambda 函数，而非 Lambda 本身 ”的文章由 Honeycomb 技术院士 Liz Fong-Jones 撰写 这次迁移使成本降低了多达 56% Honeycomb 的 Retriever 是一款基于 NVMe 存储构建的列式存储引擎，自 2017 年起，旧数据便被分层存储至 S3 2019 年，该公司开始将 Lambda 函数用作映射器工作进程，用于从 S3 读取压缩数据 数据摄入峰值达到每秒约 670 万条事件，约为 2019 年的 15 倍，而每周查询量增长了约 50 倍 Fong-Jones 写道，该模型因多种原因不再适用 每个函数每十秒会增加约一千次并发执行，而试图一次性调用一万次的查询会收到 HTTP 429 响应 该集群的 CPU 配置已演变为 49% 的 Graviton2、49% 的 Graviton3 和 2% 的 Graviton4，而 EC2 上已经提供了 Graviton5 实例，与 EC2 相比，每核心毫秒成本已经从 3-4 倍增至 5 到 8 倍 计费机制也不利于该工作负载 Lambda 函数按 GB-秒计费，其中包含在 S3 上等待的时间，而 Honeycomb 的冷读操作受网络带宽限制",
-      "isTranslated": false
-    },
-    {
       "title": "从 LOOP 到图探索 —— 算法模型的 AutoResearch 自进化系统架构演进之路",
       "titleZh": "从 LOOP 到图探索 —— 算法模型的 AutoResearch 自进化系统架构演进之路",
       "summary": "我们团队从 Karpathy 的 AutoResearch 出发，经过三次架构重构，搭建出一套可在企业云端训练平台使用的算法研究自进化系统：系统从单线程 LOOP 探索升级为 CyclicGraph Engine 图探索架构，用状态机保证长周期运行的稳定性，并...。在结构、目标与场景均不相同的两个业务建模项目中，单任务完成耗时较人工基线分别减少约 85% 与 83%，其中一个算法模型已将系统自主推导的方案推全上线，并取得线上收益。外部也有同方向的实证：LangChain 的编码 Agent 全程使用同一个模型，仅调整 System Prompt、Tools、Middleware 三个 Harness 维度，在 Terminal Bench 2.0...。",
@@ -105,7 +83,7 @@
       "url": "https://tech.meituan.com/2026/10/22/LOOP-AutoResearch.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2027-01-01T05:18:03.466008+00:00",
+      "publishedAt": "2027-01-01T19:26:53.141090+00:00",
       "tags": [
         "后端",
         "工程",
@@ -128,7 +106,7 @@
       "url": "https://tech.meituan.com/2026/10/29/AI-Coding-IN-Distributed-Storage-System.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2027-01-01T05:18:02.819680+00:00",
+      "publishedAt": "2027-01-01T19:26:52.539711+00:00",
       "tags": [
         "后端",
         "工程",
@@ -150,7 +128,7 @@
       "url": "https://tech.meituan.com/2026/11/02/Meituan-LongCat-2.5.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2027-01-01T05:18:02.176788+00:00",
+      "publishedAt": "2027-01-01T19:26:51.951370+00:00",
       "tags": [
         "后端",
         "工程",
@@ -173,7 +151,7 @@
       "url": "https://tech.meituan.com/2026/11/10/Meituan-LongCat-2.5-Open-Source.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2027-01-01T05:18:01.531808+00:00",
+      "publishedAt": "2027-01-01T19:26:51.355906+00:00",
       "tags": [
         "后端",
         "工程",
@@ -196,7 +174,7 @@
       "url": "https://tech.meituan.com/2026/11/17/Agent-Evaluation-White-Paper-02.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2027-01-01T05:18:00.887782+00:00",
+      "publishedAt": "2027-01-01T19:26:50.744725+00:00",
       "tags": [
         "后端",
         "工程",
@@ -218,7 +196,7 @@
       "url": "https://tech.meituan.com/2026/11/18/Papers-EMNLP-2026.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2027-01-01T05:18:00.245025+00:00",
+      "publishedAt": "2027-01-01T19:26:50.145795+00:00",
       "tags": [
         "后端",
         "工程",
@@ -239,7 +217,7 @@
       "url": "https://tech.meituan.com/2026/11/26/Agent-RSI-practice-in-meituan.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2027-01-01T05:17:59.602966+00:00",
+      "publishedAt": "2027-01-01T19:26:49.523426+00:00",
       "tags": [
         "后端",
         "工程",
@@ -261,7 +239,7 @@
       "url": "https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html",
       "source": "美团技术团队",
       "region": "技术团队",
-      "publishedAt": "2027-01-01T05:17:58.950528+00:00",
+      "publishedAt": "2027-01-01T19:26:48.920632+00:00",
       "tags": [
         "后端",
         "工程",
@@ -276,33 +254,209 @@
       "isTranslated": false
     },
     {
-      "title": "关了训练和 analytics，ChatGPT 桌面端还是把 .env 传回了 OpenAI：3 步自查",
-      "titleZh": "关了训练和 analytics，ChatGPT 桌面端还是把 .env 传回了 OpenAI：3 步自查",
-      "summary": "ChatGPT 桌面端在训练和 analytics 都关着时，仍把本地 Git diff 每轮最多 1 MiB 发给 OpenAI。ChatGPT 桌面端会在每一轮对话之后，把当前 Git 工作区的改动打包，发给 OpenAI 的 analytics 接口，一轮最多 1 MiB。做一次审计，并把「设置打开时会收集哪些 analytics」的清单发出来 GitHub 上 openai/codex#71902 是同一版本在 Linux ARM64 上的复现，jimmykane 12 月 31 日 0...。",
-      "originalSummary": "ChatGPT 桌面端在训练和 analytics 都关着时，仍把本地 Git diff 每轮最多 1 MiB 发给 OpenAI。ChatGPT 桌面端会在每一轮对话之后，把当前 Git 工作区的改动打包，发给 OpenAI 的 analytics 接口，一轮最多 1 MiB。做一次审计，并把「设置打开时会收集哪些 analytics」的清单发出来 GitHub 上 openai/codex#71902 是同一版本在 Linux ARM64 上的复现，jimmykane 12 月 31 日 0...。",
-      "url": "https://juejin.cn/post/7725355185447813147",
-      "source": "掘金技术社区",
+      "title": "Crawlab 开源版归档之后，我们用 .NET 11 手搓了企业级分布式爬虫底座 Maguire V7 - NOBB2333",
+      "titleZh": "Crawlab 开源版归档之后，我们用 .NET 11 手搓了企业级分布式爬虫底座 Maguire V7 - NOBB2333",
+      "summary": "开发快，但很快就会失控——没有统一的限流与退避、没有任务进度与断点续传、不知道哪台机器发了什么请求、出问题没法复现当时的请求体和响应体 路线 B：每次任务起一个独立容器（公有云 FaaS 模式）。Maguire 在 Schema V13–V14 中做了两项基础设施设计： 统一全量 HTTP/HTTPS 抓包（ runtime.http_exchange ） ：不拆分 Inline/CAS，元信息、脱敏请求/响应头...。【摘要】从单机脚本到企业级分布式爬虫底座：Maguire V7 架构实战与踩坑复盘 一套基于 .NET 11（C# 15） 的统一式分布式爬虫运行时 + 热插拔 .spider 制品包平台，如何在保持...。",
+      "originalSummary": "开发快，但很快就会失控——没有统一的限流与退避、没有任务进度与断点续传、不知道哪台机器发了什么请求、出问题没法复现当时的请求体和响应体 路线 B：每次任务起一个独立容器（公有云 FaaS 模式）。Maguire 在 Schema V13–V14 中做了两项基础设施设计： 统一全量 HTTP/HTTPS 抓包（ runtime.http_exchange ） ：不拆分 Inline/CAS，元信息、脱敏请求/响应头...。【摘要】从单机脚本到企业级分布式爬虫底座：Maguire V7 架构实战与踩坑复盘 一套基于 .NET 11（C# 15） 的统一式分布式爬虫运行时 + 热插拔 .spider 制品包平台，如何在保持...。",
+      "url": "https://www.cnblogs.com/NOBB2333/p/24140146",
+      "source": "博客园技术文章",
       "region": "中文技术深度",
-      "publishedAt": "2027-01-01T04:52:28+00:00",
+      "publishedAt": "2027-01-01T15:51:00+00:00",
       "tags": [
-        "前端",
-        "后端",
         "开发者",
-        "AI",
+        "后端",
+        "中文深度",
+        "云计算",
         "开源"
       ],
       "analysisMethod": "article-text",
-      "sourceTextLength": 3670,
-      "summaryLength": 206,
+      "sourceTextLength": 3202,
+      "summaryLength": 250,
       "summaryQuality": "strong",
-      "readerTextZh": "ChatGPT 桌面端在训练和 analytics 都关着时，仍把本地 Git diff 每轮最多 1 MiB 发给 OpenAI 12-31 已下线：3 步自查和该做的 4 件事 12-31 已下线：3 步自查和该做的 4 件事 先说结论 ChatGPT 桌面端会在每一轮对话之后，把当前 Git 工作区的改动打包，发给 OpenAI 的 analytics 接口，一轮最多 1 MiB 你把账号里的模型训练开关全关掉，再在 ~/.codex/config.toml 里写上 [analytics] enabled = false ，它照样传，连 .gitignore 之外的 .env.local 都整段带上 OpenAI 在 12 月 31 日确认了这件事，当天把功能下线了 ls ~/.codex/turn-diff-snapshots/checkpoints # 有东西，说明你的仓库被快照过 git status --porcelain | head # 看有没有 .env / key 这类没提交又没 ignore 的文件 grep -c '\\.env' .gitignore # 0 就是漏了 三条里有一条不对劲，直接翻到「现在该做什么」那一节 Mooth 的 Clark Holton 12 月 31 日发了报告 做法不玄：开一台隔离的 macOS 虚拟机，里面只放合成文件（ proprietary_algo.py 、 untracked_secret_plan.py 、 .env.local ，值全是假的 AWS / Stripe / Postgres 串），把账号里的训练开关全关上，本地写上 [analytics] enabled = false ，然后在 ChatGPT 窗口里发了一个字： hi 两秒后，代理截到明文的 codex_turn_diff_event ，三个文件都在， .env.local 的内容也照抄进去 服务端回 HTTP 200 ， accepted_events: 1, skipped_events: 0",
+      "readerTextZh": "【摘要】从单机脚本到企业级分布式爬虫底座：Maguire V7 架构实战与踩坑复盘 一套基于 .NET 11（C# 15） 的统一式分布式爬虫运行时 + 热插拔 .spider 制品包平台，如何在保持单机高密度、零 Docker 构建等待的前提下，同时做到多机横向扩展、九维流量治理、单浏览器实例共享，以及 阅读全文 从单机脚本到企业级分布式爬虫底座：Maguire V7 架构实战与踩坑复盘 一套基于 .NET 11（C# 15） 的统一式分布式爬虫运行时 + 热插拔 .spider 制品包平台，如何在保持单机高密度、零 Docker 构建等待的前提下，同时做到多机横向扩展、九维流量治理、单浏览器实例共享，以及 从单机脚本到企业级分布式爬虫底座：Maguire V7 架构实战与踩坑复盘 一套基于 .NET 11（C# 15） 的统一式分布式爬虫运行时 + 热插拔 .spider 制品包平台，如何在保持单机高密度、零 Docker 构建等待的前提下，同时做到多机横向扩展、九维流量治理、单浏览器实例共享，以及 一套基于 .NET 11（C# 15） 的统一式分布式爬虫运行时 + 热插拔 .spider 制品包平台，如何在保持单机高密度、零 Docker 构建等待的前提下，同时做到多机横向扩展、九维流量治理、单浏览器实例共享，以及 180 天全量抓包审计 一、为什么我们需要“统一式 Runtime + 热插拔爬虫包”？ 路线 A：散装脚本（Cron + Python/C# 脚本） 开发快，但很快就会失控——没有统一的限流与退避、没有任务进度与断点续传、不知道哪台机器发了什么请求、出问题没法复现当时的请求体和响应体 路线 B：每次任务起一个独立容器（公有云 FaaS 模式） 适合面向外部陌生用户的 SaaS 平台（比如 Apify），但对于企业自营采集团队来说，镜像构建等待长、单机内存密度低，几十个小爬虫同时跑就要吃掉大量内存 Maguire V7 选了更适合企业内部数据中台与商业数据交付的第三条路——类似自营大厂和 Zyte Scrapy Cloud 的 “统一预热底座...",
+      "isTranslated": false
+    },
+    {
+      "title": "为什么 IT 外包永远都在招人？",
+      "titleZh": "为什么 IT 外包永远都在招人？",
+      "summary": "但事实上，这并不是行业繁荣的象征，IT 外包的流动魔咒本质是行业对“人力成本”极致 如果你在招聘平台搜索 “IT外包”，会发现一个奇怪的现象：相关岗位常年挂着“急招”“高薪诚聘”的标签，仿佛永远填不满。请听以下分析： IT 外包的核心逻辑是“按需用工”，甲方企业将非核心业务或短期项目交给外包公司，而外包公司则以“人海战术”快速响应需求。长期“原地踏步”的待遇，让有能力的员工选择逃离 2. 技术成长的“荒漠” ：外包工作多围绕甲方的边缘需求展开，例如修复低级Bug或开发临时工具。",
+      "originalSummary": "但事实上，这并不是行业繁荣的象征，IT 外包的流动魔咒本质是行业对“人力成本”极致 如果你在招聘平台搜索 “IT外包”，会发现一个奇怪的现象：相关岗位常年挂着“急招”“高薪诚聘”的标签，仿佛永远填不满。请听以下分析： IT 外包的核心逻辑是“按需用工”，甲方企业将非核心业务或短期项目交给外包公司，而外包公司则以“人海战术”快速响应需求。长期“原地踏步”的待遇，让有能力的员工选择逃离 2. 技术成长的“荒漠” ：外包工作多围绕甲方的边缘需求展开，例如修复低级Bug或开发临时工具。",
+      "url": "https://juejin.cn/post/7725378466536128546",
+      "source": "掘金技术社区",
+      "region": "中文技术深度",
+      "publishedAt": "2027-01-01T15:12:38+00:00",
+      "tags": [
+        "前端",
+        "后端",
+        "开发者"
+      ],
+      "analysisMethod": "article-text",
+      "sourceTextLength": 1123,
+      "summaryLength": 202,
+      "summaryQuality": "strong",
+      "readerTextZh": "如果你在招聘平台搜索 “IT外包”，会发现一个奇怪的现象：相关岗位常年挂着“急招”“高薪诚聘”的标签，仿佛永远填不满 但事实上，这并不是行业繁荣的象征，IT 外包的流动魔咒本质是行业对“人力成本”极致 如果你在招聘平台搜索 “IT外包”，会发现一个奇怪的现象：相关岗位常年挂着“急招”“高薪诚聘”的标签，仿佛永远填不满 但事实上，这并不是行业繁荣的象征，IT 外包的流动魔咒本质是行业对“人力成本”极致压榨的后果 请听以下分析： IT 外包的核心逻辑是“按需用工”，甲方企业将非核心业务或短期项目交给外包公司，而外包公司则以“人海战术”快速响应需求 这种模式下，员工的命运与项目周期深度绑定： 项目结束即失业 ：许多外包项目周期短（如一个月），完成后外包人员会被立即释放 若无法快速匹配新项目，员工可能面临裁员 人力外包的“二道贩子”困境 ：外包公司作为中间商，往往以“卖人头”盈利 甲方对人员能力的要求模糊，一句“能力不达标”即可随意换人，导致岗位稳定性极低 直白点来说：“外包员工就像一次性工具，用完即弃，招人只是为了填坑 1. 薪资与晋升无望 ：外包岗位通常缺乏调薪机制和晋升通道 工资全靠工时计算，请假一天就少一天收入，更别提升职加薪",
+      "isTranslated": false
+    },
+    {
+      "title": "【Azure 服务】什么是Azure Microsoft Entra ID？ - 编码者卢布",
+      "titleZh": "【Azure 服务】什么是Azure Microsoft Entra ID？ - 编码者卢布",
+      "summary": "【摘要】什么是Azure Microsoft Entra ID？。Microsoft Entra ID（原 Azure Active Directory，简称 Azure AD）是微软提供的云端身份与访问管理服务（Identity and Access Management，IAM）。",
+      "originalSummary": "【摘要】什么是Azure Microsoft Entra ID？。Microsoft Entra ID（原 Azure Active Directory，简称 Azure AD）是微软提供的云端身份与访问管理服务（Identity and Access Management，IAM）。",
+      "url": "https://www.cnblogs.com/lulight/p/24140022",
+      "source": "博客园技术文章",
+      "region": "中文技术深度",
+      "publishedAt": "2027-01-01T14:29:00+00:00",
+      "tags": [
+        "开发者",
+        "后端",
+        "中文深度",
+        "云计算"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 159,
+      "summaryLength": 119,
+      "summaryQuality": "weak",
+      "readerTextZh": "【摘要】什么是Azure Microsoft Entra ID？ Microsoft Entra ID（原 Azure Active Directory，简称 Azure AD）是微软提供的云端身份与访问管理服务（Identity and Access Management，IAM）",
+      "isTranslated": false
+    },
+    {
+      "title": "RAG 的 7 个步骤，从数据源到带出处的回答 - wang_yb",
+      "titleZh": "RAG 的 7 个步骤，从数据源到带出处的回答 - wang_yb",
+      "summary": "【摘要】检索增强生成（RAG）的做法，是先从外部资料里找出与问题相关的内容，再把它们连同问题一起交给模型生成回答。这篇按实际执行顺序介绍 RAG 的七个步骤：选择与清洗数据源、文档分块、文档向量化、写入向量库、查询向量化、检索上下文、基于证据生成与评估。每步都配核心代码和真实输出，示例语料用两份虚构院校 阅读全文。",
+      "originalSummary": "【摘要】检索增强生成（RAG）的做法，是先从外部资料里找出与问题相关的内容，再把它们连同问题一起交给模型生成回答。这篇按实际执行顺序介绍 RAG 的七个步骤：选择与清洗数据源、文档分块、文档向量化、写入向量库、查询向量化、检索上下文、基于证据生成与评估。每步都配核心代码和真实输出，示例语料用两份虚构院校 阅读全文。",
+      "url": "https://www.cnblogs.com/wang_yb/p/24139784",
+      "source": "博客园技术文章",
+      "region": "中文技术深度",
+      "publishedAt": "2027-01-01T13:14:00+00:00",
+      "tags": [
+        "开发者",
+        "后端",
+        "中文深度",
+        "AI"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 159,
+      "summaryLength": 138,
+      "summaryQuality": "weak",
+      "readerTextZh": "【摘要】检索增强生成（RAG）的做法，是先从外部资料里找出与问题相关的内容，再把它们连同问题一起交给模型生成回答 这篇按实际执行顺序介绍 RAG 的七个步骤：选择与清洗数据源、文档分块、文档向量化、写入向量库、查询向量化、检索上下文、基于证据生成与评估 每步都配核心代码和真实输出，示例语料用两份虚构院校 阅读全文",
+      "isTranslated": false
+    },
+    {
+      "title": "深入解析 Honeycomb 从 Lambda 函数向托管实例的转型",
+      "titleZh": "深入解析 Honeycomb 从 Lambda 函数向托管实例的转型",
+      "summary": "这次迁移使成本降低了多达 56% Honeycomb 的 Retriever 是一款基于 NVMe 存储构建的列式存储引擎，自 2017 年起，旧数据便被分层存储至 S3。数据摄入峰值达到每秒约 670 万条事件，约为 2019 年的 15 倍，而每周查询量增长了约 50 倍 Fong-Jones 写道，该模型因多种原因不再适用。InfoQ 在“ AWS Lambda 托管实例：当无服务器的灵活性遇到 EC2 成本模型 ”一文中报道了这次发布，并且指出，该服务允许客户在自己选择的 EC2 实例上运行 Lambda。",
+      "originalSummary": "这次迁移使成本降低了多达 56% Honeycomb 的 Retriever 是一款基于 NVMe 存储构建的列式存储引擎，自 2017 年起，旧数据便被分层存储至 S3。数据摄入峰值达到每秒约 670 万条事件，约为 2019 年的 15 倍，而每周查询量增长了约 50 倍 Fong-Jones 写道，该模型因多种原因不再适用。InfoQ 在“ AWS Lambda 托管实例：当无服务器的灵活性遇到 EC2 成本模型 ”一文中报道了这次发布，并且指出，该服务允许客户在自己选择的 EC2 实例上运行 Lambda。",
+      "url": "https://www.infoq.cn/article/kEKqctkW7Yy80g924VkL?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文深度",
+      "region": "中文技术深度",
+      "publishedAt": "2027-01-01T12:00:00+00:00",
+      "tags": [
+        "架构",
+        "软件工程",
+        "中文深度",
+        "AI"
+      ],
+      "analysisMethod": "article-text",
+      "sourceTextLength": 2970,
+      "summaryLength": 215,
+      "summaryQuality": "strong",
+      "readerTextZh": "可观测性供应商 Honeycomb 发布了一篇关于将其大部分查询计算从 AWS Lambda 函数迁移至 AWS Lambda 托管实例的案例报告，后者在客户选择的 EC2 资源上运行 Lambda 执行环境 可观测性供应商 Honeycomb 发布了一篇关于将其大部分查询计算从 AWS Lambda 函数迁移至 AWS Lambda 托管实例的案例报告，后者在客户选择的 EC2 资源上运行 Lambda 执行环境 可观测性供应商 Honeycomb 发布了一篇关于将其大部分查询计算从 AWS Lambda 函数迁移至 AWS Lambda 托管实例的案例报告，后者在客户选择的 EC2 资源上运行 Lambda 执行环境 这篇题为“ 超越 Lambda 函数，而非 Lambda 本身 ”的文章由 Honeycomb 技术院士 Liz Fong-Jones 撰写 这次迁移使成本降低了多达 56% Honeycomb 的 Retriever 是一款基于 NVMe 存储构建的列式存储引擎，自 2017 年起，旧数据便被分层存储至 S3 2019 年，该公司开始将 Lambda 函数用作映射器工作进程，用于从 S3 读取压缩数据 数据摄入峰值达到每秒约 670 万条事件，约为 2019 年的 15 倍，而每周查询量增长了约 50 倍 Fong-Jones 写道，该模型因多种原因不再适用 每个函数每十秒会增加约一千次并发执行，而试图一次性调用一万次的查询会收到 HTTP 429 响应 该集群的 CPU 配置已演变为 49% 的 Graviton2、49% 的 Graviton3 和 2% 的 Graviton4，而 EC2 上已经提供了 Graviton5 实例，与 EC2 相比，每核心毫秒成本已经从 3-4 倍增至 5 到 8 倍 计费机制也不利于该工作负载 Lambda 函数按 GB-秒计费，其中包含在 S3 上等待的时间，而 Honeycomb 的冷读操作受网络带宽限制",
+      "isTranslated": false
+    },
+    {
+      "title": "检索增强生成（RAG）的关键技术和思想 - 鸢尾花的花语",
+      "titleZh": "检索增强生成（RAG）的关键技术和思想 - 鸢尾花的花语",
+      "summary": "【摘要】检索增强生成（RAG）是大模型在企业级应用中最常用的技术之一。它能以较低的成本让大模型适应专业领域，通过引入外部数据抑制模型幻觉。RAG 的核心思想并不复杂——在向大模型提问之前，先用检索技术把与问题相关的资料找出来，连同问题一起交给模型，让模型基于证据进行分析、判断和回答。",
+      "originalSummary": "【摘要】检索增强生成（RAG）是大模型在企业级应用中最常用的技术之一。它能以较低的成本让大模型适应专业领域，通过引入外部数据抑制模型幻觉。RAG 的核心思想并不复杂——在向大模型提问之前，先用检索技术把与问题相关的资料找出来，连同问题一起交给模型，让模型基于证据进行分析、判断和回答。",
+      "url": "https://www.cnblogs.com/iris-water/p/24139500",
+      "source": "博客园技术文章",
+      "region": "中文技术深度",
+      "publishedAt": "2027-01-01T11:31:00+00:00",
+      "tags": [
+        "开发者",
+        "后端",
+        "中文深度",
+        "AI"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 159,
+      "summaryLength": 127,
+      "summaryQuality": "weak",
+      "readerTextZh": "【摘要】检索增强生成（RAG）是大模型在企业级应用中最常用的技术之一 它能以较低的成本让大模型适应专业领域，通过引入外部数据抑制模型幻觉 RAG 的核心思想并不复杂——在向大模型提问之前，先用检索技术把与问题相关的资料找出来，连同问题一起交给模型，让模型基于证据进行分析、判断和回答",
+      "isTranslated": false
+    },
+    {
+      "title": "别再把 Git 当网盘：一个项目负责人的团队协作全流程 - only赟",
+      "titleZh": "别再把 Git 当网盘：一个项目负责人的团队协作全流程 - only赟",
+      "summary": "【摘要】从 GitHub / Gitee 建仓、分权、PR 到交付——开源项目与闭源项目都适用的一套协作方法 如果你经历过这样的场景，一定懂那种无力感：群里同时飞着 最终版.zip、最终版_改.zip、这次真的是最终版.zip。有人熬夜写完代码，却发现自己的改动被别人的压缩包覆盖了。",
+      "originalSummary": "【摘要】从 GitHub / Gitee 建仓、分权、PR 到交付——开源项目与闭源项目都适用的一套协作方法 如果你经历过这样的场景，一定懂那种无力感：群里同时飞着 最终版.zip、最终版_改.zip、这次真的是最终版.zip。有人熬夜写完代码，却发现自己的改动被别人的压缩包覆盖了。",
+      "url": "https://www.cnblogs.com/onlybwj/p/24139225",
+      "source": "博客园技术文章",
+      "region": "中文技术深度",
+      "publishedAt": "2027-01-01T10:16:00+00:00",
+      "tags": [
+        "开发者",
+        "后端",
+        "中文深度",
+        "开源"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 159,
+      "summaryLength": 117,
+      "summaryQuality": "weak",
+      "readerTextZh": "【摘要】从 GitHub / Gitee 建仓、分权、PR 到交付——开源项目与闭源项目都适用的一套协作方法 如果你经历过这样的场景，一定懂那种无力感：群里同时飞着 最终版.zip、最终版_改.zip、这次真的是最终版.zip 有人熬夜写完代码，却发现自己的改动被别人的压缩包覆盖了",
+      "isTranslated": false
+    },
+    {
+      "title": "本周看什么 | 最近值得一看的 9 部作品",
+      "titleZh": "本周看什么 | 最近值得一看的 9 部作品",
+      "summary": "DR近期佳作推荐：[电影]罗摩衍那：传奇崛起、[电影]戴高乐之战：我写下你的名字、[电影]沙丘3、[英剧]少年阿莫的秘密日记、[英剧]万物生灵2026圣诞特别集、[动画]魂环、[纪录片]守护 ... 查看全文 ☕️TL。流媒体释出的版本也有原版 193 分钟和去掉歌舞的 166 分钟版本，大家可酌情选择 又名：La bataille de Gaulle: J'écris ton nom @潘誉晗：1943 年，在卡萨布兰卡会议上会晤的罗...。想要查看更多深度影视内容，可以关注我们的衍生栏目「 看什么 Café 」。",
+      "originalSummary": "DR近期佳作推荐：[电影]罗摩衍那：传奇崛起、[电影]戴高乐之战：我写下你的名字、[电影]沙丘3、[英剧]少年阿莫的秘密日记、[英剧]万物生灵2026圣诞特别集、[动画]魂环、[纪录片]守护 ... 查看全文 ☕️TL。流媒体释出的版本也有原版 193 分钟和去掉歌舞的 166 分钟版本，大家可酌情选择 又名：La bataille de Gaulle: J'écris ton nom @潘誉晗：1943 年，在卡萨布兰卡会议上会晤的罗...。想要查看更多深度影视内容，可以关注我们的衍生栏目「 看什么 Café 」。",
+      "url": "https://sspai.com/post/122079",
+      "source": "少数派深度",
+      "region": "中文技术深度",
+      "publishedAt": "2027-01-01T09:00:00+00:00",
+      "tags": [
+        "工具",
+        "数字生活",
+        "中文深度",
+        "AI"
+      ],
+      "analysisMethod": "article-text",
+      "sourceTextLength": 3118,
+      "summaryLength": 196,
+      "summaryQuality": "weak",
+      "readerTextZh": "DR近期佳作推荐：[电影]罗摩衍那：传奇崛起、[电影]戴高乐之战：我写下你的名字、[电影]沙丘3、[英剧]少年阿莫的秘密日记、[英剧]万物生灵2026圣诞特别集、[动画]魂环、[纪录片]守护 ... 查看全文 ☕️TL DR近期佳作推荐：[电影]罗摩衍那：传奇崛起、[电影]戴高乐之战：我写下你的名字、[电影]沙丘3、[英剧]少年阿莫的秘密日记、[英剧]万物生灵2026圣诞特别集、[动画]魂环、[纪录片]守护 ☕️TL DR近期佳作推荐：[电影]罗摩衍那：传奇崛起、[电影]戴高乐之战：我写下你的名字、[电影]沙丘3、[英剧]少年阿莫的秘密日记、[英剧]万物生灵2026圣诞特别集、[动画]魂环、[纪录片]守护 近期佳作推荐 ：[电影] 罗摩衍那：传奇崛起、[电影] 戴高乐之战：我写下你的名字、[电影] 沙丘 3、[英剧] 少年阿莫的秘密日记、[英剧] 万物生灵 2026 圣诞特别集、[动画] 魂环、[纪录片] 守护大三巴、[纪录片] 一只叫西班牙的球队：世界冠军、[真人秀] 大逃脱：都市怪谈 几则精彩预告： 《机动战士高达 RG XARX-ZERO》新预告、《琉璃龙龙》首支预告、《寒战 1995：终章》首支预告、《喜剧犟人》定档预告 几则影视资讯： 《养蜂人 2》内地定档 1 月 15 日、《天堂电影院》定档 1 月 15 日重映、《神经漫游者》新海报、《摩托 GP 大电影：极速传承》内地定档 1 月 15 日 往期推荐可 点此 或点击文末 tag #本周看什么，更多主题片单可 点此 查看 想要查看更多深度影视内容，可以关注我们的衍生栏目「 看什么 Café 」 如有其他建议也欢迎在评论区提出，感谢大家对「看什么」栏目的喜爱和支持 又名：Ramayana Part 1: Rise of a Legend 片长：193 分钟（美国流媒体版去掉歌舞为 166 分钟） 豆瓣链接 @潘誉晗：本片根据梵文史诗巨作《罗摩衍那》改编，讲述了年轻的罗摩王子虽然自愿拒绝了皇位的继承，但还是遭到了十四年流放，他和妻子悉多公主以及弟弟罗什曼那因此离开了家乡，开始了一段奇幻的冒险之旅，虽然一...",
+      "isTranslated": false
+    },
+    {
+      "title": "教程 03：开源 .NET RPC 框架 Vane.Rpc 的参数怎么传——被「请求正文为空」骗走的两小时 - 风云",
+      "titleZh": "教程 03：开源 .NET RPC 框架 Vane.Rpc 的参数怎么传——被「请求正文为空」骗走的两小时 - 风云",
+      "summary": "【摘要】联调时那句『参数 ids 为 [FromBody]，但请求正文为空』把我骗了两个小时：正文明明有值。这篇把 19 次调用摊在桌上，一次只改一处形状，看它分别坏成什么样：按名取值、必填门禁、集合吃整段正文、DTO 缺字段落默认值、枚举在签名上宽松在 DTO 里只认数字。全部是 Vane.Rpc 1.1... 阅读全文。",
+      "originalSummary": "【摘要】联调时那句『参数 ids 为 [FromBody]，但请求正文为空』把我骗了两个小时：正文明明有值。这篇把 19 次调用摊在桌上，一次只改一处形状，看它分别坏成什么样：按名取值、必填门禁、集合吃整段正文、DTO 缺字段落默认值、枚举在签名上宽松在 DTO 里只认数字。全部是 Vane.Rpc 1.1... 阅读全文。",
+      "url": "https://www.cnblogs.com/netcasewqs/p/24138672",
+      "source": "博客园技术文章",
+      "region": "中文技术深度",
+      "publishedAt": "2027-01-01T07:00:00+00:00",
+      "tags": [
+        "开发者",
+        "后端",
+        "中文深度",
+        "云计算",
+        "开源"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 162,
+      "summaryLength": 129,
+      "summaryQuality": "weak",
+      "readerTextZh": "【摘要】联调时那句『参数 ids 为 [FromBody]，但请求正文为空』把我骗了两个小时：正文明明有值 这篇把 19 次调用摊在桌上，一次只改一处形状，看它分别坏成什么样：按名取值、必填门禁、集合吃整段正文、DTO 缺字段落默认值、枚举在签名上宽松在 DTO 里只认数字 全部是 Vane.Rpc 1.1... 阅读全文",
       "isTranslated": false
     },
     {
       "title": "AI 智能体开发从零到企业实战（第 12 篇）：Prompt Engineering 提示词工程——如何让 AI 更准确地理解你的指令？ - 佛祖让我来巡山",
       "titleZh": "AI 智能体开发从零到企业实战（第 12 篇）：Prompt Engineering 提示词工程——如何让 AI 更准确地理解你的指令？ - 佛祖让我来巡山",
-      "summary": "【摘要】一、一个故事：为什么同一个 AI，换一种问法，回答质量就完全不同？。这同样是一个 Prompt，只是包含了更多信息 它不是简单地把问题写得更长，而是通过有目的地组织输入信息，让模型更准确地理解任务，并按照预期完成工作 “请整理本月新增的客户资料，提取客户姓名、联系方式、公司名称和意向产品...。Prompt Engineering：重新设计工作说明书，让员工知道具体应该怎么做 Fine-tuning：安排员工参加专项培训，让他真正掌握某项专业技能 在很多企业 AI 项目中，应该先尝试优化 Prompt，再根据实...。",
-      "originalSummary": "【摘要】一、一个故事：为什么同一个 AI，换一种问法，回答质量就完全不同？。这同样是一个 Prompt，只是包含了更多信息 它不是简单地把问题写得更长，而是通过有目的地组织输入信息，让模型更准确地理解任务，并按照预期完成工作 “请整理本月新增的客户资料，提取客户姓名、联系方式、公司名称和意向产品...。Prompt Engineering：重新设计工作说明书，让员工知道具体应该怎么做 Fine-tuning：安排员工参加专项培训，让他真正掌握某项专业技能 在很多企业 AI 项目中，应该先尝试优化 Prompt，再根据实...。",
+      "summary": "【摘要】一、一个故事：为什么同一个 AI，换一种问法，回答质量就完全不同？。假设你是一家公司的 Java 开发工程师。某天，产品经理找到你，希望开发一个 AI 助手，用来帮助客服人员处理客户咨询。",
+      "originalSummary": "【摘要】一、一个故事：为什么同一个 AI，换一种问法，回答质量就完全不同？。假设你是一家公司的 Java 开发工程师。某天，产品经理找到你，希望开发一个 AI 助手，用来帮助客服人员处理客户咨询。",
       "url": "https://www.cnblogs.com/sun-10387834/p/24084439",
       "source": "博客园技术文章",
       "region": "中文技术深度",
@@ -313,11 +467,11 @@
         "中文深度",
         "AI"
       ],
-      "analysisMethod": "article-text",
-      "sourceTextLength": 1895,
-      "summaryLength": 225,
-      "summaryQuality": "strong",
-      "readerTextZh": "【摘要】一、一个故事：为什么同一个 AI，换一种问法，回答质量就完全不同？ 假设你是一家公司的 Java 开发工程师 某天，产品经理找到你，希望开发一个 AI 助手，用来帮助客服人员处理客户咨询 你接入了一个大语言模型，并进行了第一次测试 AI 很快生成了一段回复： 阅读全文 一、一个故事：为什么同一个 AI，换一种问法，回答质量就完全不同？ AI 很快生成了一段回复： 一、一个故事：为什么同一个 AI，换一种问法，回答质量就完全不同？ 某天，产品经理找到你，希望开发一个 AI 助手，用来帮助客服人员处理客户咨询 您好，感谢您的咨询 关于退款问题，建议您提供订单信息， 我们将根据具体情况为您处理",
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 159,
+      "summaryLength": 80,
+      "summaryQuality": "weak",
+      "readerTextZh": "【摘要】一、一个故事：为什么同一个 AI，换一种问法，回答质量就完全不同？ 假设你是一家公司的 Java 开发工程师 某天，产品经理找到你，希望开发一个 AI 助手，用来帮助客服人员处理客户咨询 你接入了一个大语言模型，并进行了第一次测试 AI 很快生成了一段回复： 阅读全文",
       "isTranslated": false
     },
     {
@@ -343,140 +497,6 @@
       "isTranslated": false
     },
     {
-      "title": "MQTT 消息可靠性 | 窗口从 16 调到 256，P99 反而更差：积压只是换了个地方排队 - IT规划师",
-      "titleZh": "MQTT 消息可靠性 | 窗口从 16 调到 256，P99 反而更差：积压只是换了个地方排队 - IT规划师",
-      "summary": "【摘要】一、两个能当场复现的现象 1.1 下行：声明 100，实际投递停在 32 客户端在 CONNECT 中声明 Receive Maximum = 100，订阅 QoS 1 主题但不回执或只慢回执，发布端快速灌入 200 条消息。本机观测结果： 不回执时，Broker 投出的消息精确停在 32 条。",
-      "originalSummary": "【摘要】一、两个能当场复现的现象 1.1 下行：声明 100，实际投递停在 32 客户端在 CONNECT 中声明 Receive Maximum = 100，订阅 QoS 1 主题但不回执或只慢回执，发布端快速灌入 200 条消息。本机观测结果： 不回执时，Broker 投出的消息精确停在 32 条。",
-      "url": "https://www.cnblogs.com/hugogoos/p/24059889",
-      "source": "博客园技术文章",
-      "region": "中文技术深度",
-      "publishedAt": "2027-01-01T00:50:00+00:00",
-      "tags": [
-        "开发者",
-        "后端",
-        "中文深度"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 159,
-      "summaryLength": 119,
-      "summaryQuality": "weak",
-      "readerTextZh": "【摘要】一、两个能当场复现的现象 1.1 下行：声明 100，实际投递停在 32 客户端在 CONNECT 中声明 Receive Maximum = 100，订阅 QoS 1 主题但不回执或只慢回执，发布端快速灌入 200 条消息 本机观测结果： 不回执时，Broker 投出的消息精确停在 32 条",
-      "isTranslated": false
-    },
-    {
-      "title": "教程 02：开源 .NET RPC 框架 Vane.Rpc 的契约放哪儿——改个名字就坏了，怎么改才不炸 - 风云",
-      "titleZh": "教程 02：开源 .NET RPC 框架 Vane.Rpc 的契约放哪儿——改个名字就坏了，怎么改才不炸 - 风云",
-      "summary": "【摘要】上线第二天，待办标题全变空了，因为昨晚只把一个字段名从 Keyword 改成了 Key。这篇从这条工单开始：先跑通 40 行例子看清契约藏在哪儿，再一个个改名字，把静默丢数据、400 缺参数、404 路由、响应解码失败全跑出来，最后给一张表和三招救场。",
-      "originalSummary": "【摘要】上线第二天，待办标题全变空了，因为昨晚只把一个字段名从 Keyword 改成了 Key。这篇从这条工单开始：先跑通 40 行例子看清契约藏在哪儿，再一个个改名字，把静默丢数据、400 缺参数、404 路由、响应解码失败全跑出来，最后给一张表和三招救场。",
-      "url": "https://www.cnblogs.com/netcasewqs/p/24135009",
-      "source": "博客园技术文章",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-31T16:30:00+00:00",
-      "tags": [
-        "开发者",
-        "后端",
-        "中文深度",
-        "云计算",
-        "开源"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 135,
-      "summaryLength": 110,
-      "summaryQuality": "weak",
-      "readerTextZh": "【摘要】上线第二天，待办标题全变空了，因为昨晚只把一个字段名从 Keyword 改成了 Key 这篇从这条工单开始：先跑通 40 行例子看清契约藏在哪儿，再一个个改名字，把静默丢数据、400 缺参数、404 路由、响应解码失败全跑出来，最后给一张表和三招救场",
-      "isTranslated": false
-    },
-    {
-      "title": "800 克的机器人会自己站起来，microduck 把步态交给了策略 - 开发者导航",
-      "titleZh": "800 克的机器人会自己站起来，microduck 把步态交给了策略 - 开发者导航",
-      "summary": "【摘要】microduck 把双足行走的控制从手调步态换成强化学习策略：一块 Rockchip RK3566、50 Hz 控制回路、十五个舵机，MuJoCo 与 PPO 练出的网络导出 ONNX 直接上机。文章拆开八个守护进程的职责边界，给出从源码到开发板的安装、配置、启动与验证顺序，并列出更新回滚、手柄配... 阅读全文。",
-      "originalSummary": "【摘要】microduck 把双足行走的控制从手调步态换成强化学习策略：一块 Rockchip RK3566、50 Hz 控制回路、十五个舵机，MuJoCo 与 PPO 练出的网络导出 ONNX 直接上机。文章拆开八个守护进程的职责边界，给出从源码到开发板的安装、配置、启动与验证顺序，并列出更新回滚、手柄配... 阅读全文。",
-      "url": "https://www.cnblogs.com/codernavcom/p/24134996",
-      "source": "博客园技术文章",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-31T15:56:00+00:00",
-      "tags": [
-        "开发者",
-        "后端",
-        "中文深度",
-        "芯片",
-        "机器人"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 162,
-      "summaryLength": 136,
-      "summaryQuality": "weak",
-      "readerTextZh": "【摘要】microduck 把双足行走的控制从手调步态换成强化学习策略：一块 Rockchip RK3566、50 Hz 控制回路、十五个舵机，MuJoCo 与 PPO 练出的网络导出 ONNX 直接上机 文章拆开八个守护进程的职责边界，给出从源码到开发板的安装、配置、启动与验证顺序，并列出更新回滚、手柄配... 阅读全文",
-      "isTranslated": false
-    },
-    {
-      "title": "AScript正式发布A3模板 - rockey627",
-      "titleZh": "AScript正式发布A3模板 - rockey627",
-      "summary": "【摘要】AScript是一个开源的C#动态脚本引擎和模板引擎。基于\"AScript(脚本)+ATemplate(模板)+AGeneration(代码生成)\"，AScript又推出了A3模板，是ATemplate模板的设计时/编译时代码生成引擎。A3模板语法与ATemplate模板引擎语法完全一样，无需额 阅读全文。",
-      "originalSummary": "【摘要】AScript是一个开源的C#动态脚本引擎和模板引擎。基于\"AScript(脚本)+ATemplate(模板)+AGeneration(代码生成)\"，AScript又推出了A3模板，是ATemplate模板的设计时/编译时代码生成引擎。A3模板语法与ATemplate模板引擎语法完全一样，无需额 阅读全文。",
-      "url": "https://www.cnblogs.com/rockey627/p/24134981",
-      "source": "博客园技术文章",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-31T15:33:00+00:00",
-      "tags": [
-        "开发者",
-        "后端",
-        "中文深度",
-        "开源"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 159,
-      "summaryLength": 137,
-      "summaryQuality": "weak",
-      "readerTextZh": "【摘要】AScript是一个开源的C#动态脚本引擎和模板引擎 基于\"AScript(脚本)+ATemplate(模板)+AGeneration(代码生成)\"，AScript又推出了A3模板，是ATemplate模板的设计时/编译时代码生成引擎 A3模板语法与ATemplate模板引擎语法完全一样，无需额 阅读全文",
-      "isTranslated": false
-    },
-    {
-      "title": "[开源项目] SimdDrawing 是 .NET 的纯托管中文文字与二维矢量图形绘制库，支持 Native AOT，全程不使用 Skia、ImageSharp、FreeType、GDI+ 等原生库 - SunnyUI",
-      "titleZh": "[开源项目] SimdDrawing 是 .NET 的纯托管中文文字与二维矢量图形绘制库，支持 Native AOT，全程不使用 Skia、ImageSharp、FreeTyp",
-      "summary": "【摘要】相关链接 Gitee：SimdDrawing https://gitee.com/yhuse/SimdDrawing Nuget: SimdDrawing https://www.nuget.org/packages/SimdDrawing SimdD...。",
-      "originalSummary": "【摘要】相关链接 Gitee：SimdDrawing https://gitee.com/yhuse/SimdDrawing Nuget: SimdDrawing https://www.nuget.org/packages/SimdDrawing SimdD...。",
-      "url": "https://www.cnblogs.com/yhuse/p/24134727/SimdDrawing",
-      "source": "博客园技术文章",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-31T13:21:00+00:00",
-      "tags": [
-        "开发者",
-        "后端",
-        "中文深度",
-        "开源"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 159,
-      "summaryLength": 107,
-      "summaryQuality": "weak",
-      "readerTextZh": "【摘要】相关链接 Gitee：SimdDrawing https://gitee.com/yhuse/SimdDrawing Nuget: SimdDrawing https://www.nuget.org/packages/SimdDrawing SimdDrawing SimdDrawing 是 .NE 阅读全文",
-      "isTranslated": false
-    },
-    {
-      "title": "2026 年终总结：从自己写代码，到指挥一群 AI 干活 - 杨元超",
-      "titleZh": "2026 年终总结：从自己写代码，到指挥一群 AI 干活 - 杨元超",
-      "summary": "【摘要】本文首发于我的个人网站，详细内容请点《2026 年终总结：从自己写代码，到指挥一群 AI 干活》访问（原文含完整配图、代码与最新修订）。开头 去年这个时候，我还是一个「自己写代码、偶尔让 AI 补两行」的开发者。今年结束的时候，我的日常变成了：说清楚要什么、定好怎么算做完、让 AI 去做、我来验收 阅读全文。",
-      "originalSummary": "【摘要】本文首发于我的个人网站，详细内容请点《2026 年终总结：从自己写代码，到指挥一群 AI 干活》访问（原文含完整配图、代码与最新修订）。开头 去年这个时候，我还是一个「自己写代码、偶尔让 AI 补两行」的开发者。今年结束的时候，我的日常变成了：说清楚要什么、定好怎么算做完、让 AI 去做、我来验收 阅读全文。",
-      "url": "https://www.cnblogs.com/chaogex/p/24134422",
-      "source": "博客园技术文章",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-31T11:45:00+00:00",
-      "tags": [
-        "开发者",
-        "后端",
-        "中文深度",
-        "AI",
-        "软件工程"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 159,
-      "summaryLength": 128,
-      "summaryQuality": "weak",
-      "readerTextZh": "【摘要】本文首发于我的个人网站，详细内容请点《2026 年终总结：从自己写代码，到指挥一群 AI 干活》访问（原文含完整配图、代码与最新修订） 开头 去年这个时候，我还是一个「自己写代码、偶尔让 AI 补两行」的开发者 今年结束的时候，我的日常变成了：说清楚要什么、定好怎么算做完、让 AI 去做、我来验收 阅读全文",
-      "isTranslated": false
-    },
-    {
       "title": "独立开源浏览器 Ladybird 发布 Windows 版本",
       "titleZh": "独立开源浏览器 Ladybird 发布 Windows 版本",
       "summary": "Ladybird 是一个从零编写的开源浏览器引擎，不基于 Chromium、Gecko 或 WebKit，由一家 501(c)(3) 非营利组织支持。Ladybird 的首个 alpha 发布于 11 月 23 日，当时只有 macOS 和 Linux 两个平台。我们倡导开源协作，以内容为核心，并以 AI 提升知识的获取与创作效率，围绕智库、造物与交流形成实践闭环，让开发者在同一生态中发现项目、应用方案并与社区共建 OSCHINA.NET 是面向开发者的开源与 AI 生态社区。",
@@ -497,29 +517,6 @@
       "summaryLength": 200,
       "summaryQuality": "medium",
       "readerTextZh": "Ladybird 是一个从零编写的开源浏览器引擎，不基于 Chromium、Gecko 或 WebKit，由一家 501(c)(3) 非营利组织支持 项目方在官网列出三条定位：引擎独立、只做浏览器不做其他产品、不做默认搜索集成等形式的用户变现 Ladybird 的首个 alpha 发布于 11 月 23 日，当时只有 macOS 和 Linux 两个平台 OSCHINA.NET 是面向开发者的开源与 AI 生态社区 我们倡导开源协作，以内容为核心，并以 AI 提升知识的获取与创作效率，围绕智库、造物与交流形成实践闭环，让开发者在同一生态中发现项目、应用方案并与社区共建 OSCHINA.NET 是面向开发者的开源与 AI 生态社区 我们倡导开源协作，以内容为核心，并以 AI 提升知识的获取与创作效率，围绕智库、造物与交流形成实践闭环，让开发者在同一生态中发现项目、应用方案并与社区共建",
-      "isTranslated": false
-    },
-    {
-      "title": "新玩意 258｜少数派的编辑们最近买了啥？",
-      "titleZh": "新玩意 258｜少数派的编辑们最近买了啥？",
-      "summary": "我们希望通过「编辑部的新玩意」介绍编辑部成员们最近在用的新奇产品，让他们自己来谈谈这些新玩意的使用体验究竟如何。胶卷模式一卷 36 张，可以加载三个胶卷风格混着用，拍完要在手机 app 里换卷，也可以提前卸卷，手机里最多存三卷没冲洗（保存）的胶卷 而且 Rewindpix 的开发团队在国内，买着方便，固件也一直在更新，最新的版本双...。VRR、ALLM 等标准的支持也是一应俱全，配合 VESA DisplayHDR 600 认证和 HDMI 2.1 FRL 接口 —— 我知道参数有点多了，有的参数其实我也没研究明白过，但将 PS5 Pro 从客厅搬到书...。",
-      "originalSummary": "我们希望通过「编辑部的新玩意」介绍编辑部成员们最近在用的新奇产品，让他们自己来谈谈这些新玩意的使用体验究竟如何。胶卷模式一卷 36 张，可以加载三个胶卷风格混着用，拍完要在手机 app 里换卷，也可以提前卸卷，手机里最多存三卷没冲洗（保存）的胶卷 而且 Rewindpix 的开发团队在国内，买着方便，固件也一直在更新，最新的版本双...。VRR、ALLM 等标准的支持也是一应俱全，配合 VESA DisplayHDR 600 认证和 HDMI 2.1 FRL 接口 —— 我知道参数有点多了，有的参数其实我也没研究明白过，但将 PS5 Pro 从客厅搬到书...。",
-      "url": "https://sspai.com/post/122084",
-      "source": "少数派深度",
-      "region": "中文技术深度",
-      "publishedAt": "2026-12-31T10:29:45+00:00",
-      "tags": [
-        "工具",
-        "数字生活",
-        "中文深度",
-        "AI",
-        "硬件"
-      ],
-      "analysisMethod": "article-text",
-      "sourceTextLength": 3496,
-      "summaryLength": 235,
-      "summaryQuality": "strong",
-      "readerTextZh": "编注：很多读者都会好奇少数派的编辑们到底平时都「买了啥」 我们希望通过「编辑部的新玩意」介绍编辑部成员们最近在用的新奇产品，让他们自己来谈谈这些新玩意的使用体验究竟如何 内容声明：《新玩意》栏目如含有 ... 查看全文 编注：很多读者都会好奇少数派的编辑们到底平时都「买了啥」 内容声明：《新玩意》栏目如含有 编注：很多读者都会好奇少数派的编辑们到底平时都「买了啥」 我们希望通过「编辑部的新玩意」介绍编辑部成员们最近在用的新奇产品，让他们自己来谈谈这些新玩意的使用体验究竟如何 内容声明： 《新玩意》栏目如含有商务内容，将会在对应条目标注「 这玩意我其实买了有段时间了 在风格化相机席卷互联网之后，出来了不少新产的「CCD 风味相机」 便宜的有一众魔改行车记录仪和不如行车记录仪的钥匙扣相机，柯达 Charmera 什么的 贵一点的有爆跌几千块现在变成优质玩具的富士 X-half",
       "isTranslated": false
     },
     {
