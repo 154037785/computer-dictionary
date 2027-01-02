@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T19:26:33.200509+00:00",
-  "nextUpdate": "2027-01-02T07:26:33.200509+00:00",
+  "updatedAt": "2027-01-02T04:47:44.308293+00:00",
+  "nextUpdate": "2027-01-02T16:47:44.308293+00:00",
   "sources": [
     {
       "name": "IT之家",
@@ -106,6 +106,144 @@
   "errors": [],
   "items": [
     {
+      "title": "Stewart Brand has died",
+      "titleZh": "Stewart Brand出现新的技术和产品进展",
+      "summary": "U14RQ发生科技产业或开发者生态变化，涉及关键数字：2027、01。从已有材料看，这不是孤立的标题变化，而是与开发者、创业相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Stewart Brand发生科技产业或开发者生态变化。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
+      "originalSummary": "https://unwall.app/www.nytimes.com/2027/01/01/us/stewart-bra... , https://archive.ph/U14RQ。",
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "source": "Hacker News",
+      "region": "国际",
+      "publishedAt": "2027-01-02T02:42:33+00:00",
+      "tags": [
+        "开发者",
+        "创业",
+        "开源",
+        "安全",
+        "软件工程"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 183,
+      "summaryLength": 293,
+      "summaryQuality": "fair",
+      "readerTextZh": "U14RQ发生科技产业或开发者生态变化，涉及关键数字：2027、01。从已有材料看，这不是孤立的标题变化，而是与开发者、创业相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Stewart Brand发生科技产业或开发者生态变化。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
+      "isTranslated": true
+    },
+    {
+      "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+      "titleZh": "Polymarket出现新的技术和产品进展",
+      "summary": "Polymarket、Iran发生科技产业或开发者生态变化，涉及关键数字：174 、18.6x。从已有材料看，这不是孤立的标题变化，而是与开发者、创业相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
+      "originalSummary": "174 new Polymarket accounts bet 18.6x normal before the Iran strike。",
+      "url": "https://www.petervijeh.com/projects/iran-strike",
+      "source": "Hacker News",
+      "region": "国际",
+      "publishedAt": "2027-01-02T01:59:26+00:00",
+      "tags": [
+        "开发者",
+        "创业",
+        "开源",
+        "安全",
+        "软件工程"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 153,
+      "summaryLength": 277,
+      "summaryQuality": "weak",
+      "readerTextZh": "Polymarket、Iran发生科技产业或开发者生态变化，涉及关键数字：174 、18.6x。从已有材料看，这不是孤立的标题变化，而是与开发者、创业相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
+      "isTranslated": true
+    },
+    {
+      "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+      "titleZh": "New披露安全风险",
+      "summary": "Apple、Specifically、CVE-2026-132519发生AI 模型或智能体能力进展，涉及关键数字：27 、0。从已有材料看，这不是孤立的标题变化，而是与安全、漏洞相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。New、Exploit Kit Targets、Users Through Hacked Websites、Without User Interaction发生科技产业或开发者生态变化，涉及关键数字：0、27。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。",
+      "originalSummary": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's S...。The exploit code has been codenamed d0wnp0ur, a reference to an exploit chain called sl0pra1n on which it's ba...。Specifically, it leverages a working exploit for CVE-2026-132519 that was。",
+      "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+      "source": "The Hacker News",
+      "region": "国际",
+      "publishedAt": "2027-01-02T01:52:58+00:00",
+      "tags": [
+        "安全",
+        "漏洞",
+        "攻击",
+        "AI",
+        "软件工程"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 392,
+      "summaryLength": 306,
+      "summaryQuality": "medium",
+      "readerTextZh": "Apple、Specifically、CVE-2026-132519发生AI 模型或智能体能力进展，涉及关键数字：27 、0。从已有材料看，这不是孤立的标题变化，而是与安全、漏洞相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。New、Exploit Kit Targets、Users Through Hacked Websites、Without User Interaction发生科技产业或开发者生态变化，涉及关键数字：0、27。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
+      "isTranslated": true
+    },
+    {
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "titleZh": "Plaud披露安全风险",
+      "summary": "Has、Plaud AI、It、AI发生安全事件或漏洞修复。从已有材料看，这不是孤立的标题变化，而是与科技产业、硬件相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Plaud发生科技产业或开发者生态变化。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
+      "originalSummary": "Has someone ever recorded you with a Plaud AI voice recorder?。It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you sai...。Plaud just announced a data breach , one where a hacker actually accessed the data。",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "source": "The Verge",
+      "region": "国际",
+      "publishedAt": "2027-01-01T21:55:18+00:00",
+      "tags": [
+        "科技产业",
+        "硬件",
+        "AI",
+        "安全",
+        "软件工程"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 692,
+      "summaryLength": 281,
+      "summaryQuality": "medium",
+      "readerTextZh": "Has、Plaud AI、It、AI发生安全事件或漏洞修复。从已有材料看，这不是孤立的标题变化，而是与科技产业、硬件相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Plaud发生科技产业或开发者生态变化。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
+      "isTranslated": true
+    },
+    {
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "titleZh": "Detecting推进 AI 模型与应用能力",
+      "summary": "Detecting、AI、KiB发生AI 模型或智能体能力进展，涉及关键数字：18 K。从已有材料看，这不是孤立的标题变化，而是与开发者、创业相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
+      "originalSummary": "Detecting speech without AI in just 18 KiB of C。",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "source": "Hacker News",
+      "region": "国际",
+      "publishedAt": "2027-01-01T20:54:03+00:00",
+      "tags": [
+        "开发者",
+        "创业",
+        "开源",
+        "AI",
+        "安全"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 138,
+      "summaryLength": 273,
+      "summaryQuality": "weak",
+      "readerTextZh": "Detecting、AI、KiB发生AI 模型或智能体能力进展，涉及关键数字：18 K。从已有材料看，这不是孤立的标题变化，而是与开发者、创业相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
+      "isTranslated": true
+    },
+    {
+      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+      "titleZh": "Joy出现新的技术和产品进展",
+      "summary": "Joy、Cooking发生科技产业或开发者生态变化，涉及关键数字：1931。从已有材料看，这不是孤立的标题变化，而是与开发者、创业相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
+      "originalSummary": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader。",
+      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+      "source": "Hacker News",
+      "region": "国际",
+      "publishedAt": "2027-01-01T20:14:16+00:00",
+      "tags": [
+        "开发者",
+        "创业",
+        "开源",
+        "安全",
+        "软件工程"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 208,
+      "summaryLength": 270,
+      "summaryQuality": "fair",
+      "readerTextZh": "Joy、Cooking发生科技产业或开发者生态变化，涉及关键数字：1931。从已有材料看，这不是孤立的标题变化，而是与开发者、创业相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
+      "isTranslated": true
+    },
+    {
       "title": "Exotic quantum vortexes can be modeled with soap bubbles",
       "titleZh": "Exotic推进 AI 模型与应用能力",
       "summary": "In、Most、Science Advances发生AI 模型或智能体能力进展。从已有材料看，这不是孤立的标题变化，而是与科学、安全相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Exotic发生AI 模型或智能体能力进展。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
@@ -154,7 +292,7 @@
     {
       "title": "How to regain control of your feed if you’re sticking with social media",
       "titleZh": "如果您坚持使用社交媒体，如何重新掌控您的信息流",
-      "summary": "但是，如果您对自己的信息流感到厌倦，但又不想完全放弃社交媒体，您可以采取一些措施来重塑您的信息流。但是，如果您想退出社交媒体，说起来容易做起来难。How发生AI 模型或智能体能力进展。从已有材料看，这不是孤立的标题变化，而是与创业、AI相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文；站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
+      "summary": "但是，如果您对自己的动态消息感到厌倦，但又不想完全放弃社交媒体，您可以采取一些措施来重塑您的动态消息。但是，如果您想退出社交媒体，说起来容易做起来难。How发生AI 模型或智能体能力进展。从已有材料看，这不是孤立的标题变化，而是与创业、AI相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文；站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
       "originalSummary": "But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed an...。But, if you Quitting social media is easier said than done。Launched in 2024, you can access the feature in your settings to customize your preferences for different topi...。",
       "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
       "source": "TechCrunch",
@@ -169,9 +307,9 @@
       ],
       "analysisMethod": "article-text",
       "sourceTextLength": 5568,
-      "summaryLength": 318,
+      "summaryLength": 320,
       "summaryQuality": "strong",
-      "readerTextZh": "但是，如果您对自己的信息流感到厌倦，但又不想完全放弃社交媒体，您可以采取一些措施来重塑您的信息流。但是，如果您想退出社交媒体，说起来容易做起来难。How发生AI 模型或智能体能力进展。从已有材料看，这不是孤立的标题变化，而是与创业、AI相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文；站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
+      "readerTextZh": "但是，如果您对自己的动态消息感到厌倦，但又不想完全放弃社交媒体，您可以采取一些措施来重塑您的动态消息。但是，如果您想退出社交媒体，说起来容易做起来难。How发生AI 模型或智能体能力进展。从已有材料看，这不是孤立的标题变化，而是与创业、AI相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文；站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
       "isTranslated": true
     },
     {
@@ -199,7 +337,7 @@
     {
       "title": "SPACs are back, and robot makers are lining up to use them",
       "titleZh": "SPAC卷土重来，机器人制造商纷纷排队使用",
-      "summary": "与特殊目的收购公司的合并是2026年进入公开市场的首选途径。2026年，试图将自主技术应用于现实世界的机器人公司遭遇了资本骗局。SPACs发生科技产业或开发者生态变化。从已有材料看，这不是孤立的标题变化，而是与创业、AI相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文；站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
+      "summary": "与特殊目的收购公司合并是2026年进入公开市场的首选途径。2026年，试图将自主技术应用于现实世界的机器人公司遭遇了资本骗局。SPACs发生科技产业或开发者生态变化。从已有材料看，这不是孤立的标题变化，而是与创业、AI相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文；站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
       "originalSummary": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026。In 2026, robotics companies trying to apply their autonomous tech to the real world confronted the capital con...。A handful more announced SPAC deals they expect to complete in 2027。",
       "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
       "source": "TechCrunch",
@@ -214,9 +352,9 @@
       ],
       "analysisMethod": "article-text",
       "sourceTextLength": 6471,
-      "summaryLength": 315,
+      "summaryLength": 314,
       "summaryQuality": "strong",
-      "readerTextZh": "与特殊目的收购公司的合并是2026年进入公开市场的首选途径。2026年，试图将自主技术应用于现实世界的机器人公司遭遇了资本骗局。SPACs发生科技产业或开发者生态变化。从已有材料看，这不是孤立的标题变化，而是与创业、AI相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文；站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
+      "readerTextZh": "与特殊目的收购公司合并是2026年进入公开市场的首选途径。2026年，试图将自主技术应用于现实世界的机器人公司遭遇了资本骗局。SPACs发生科技产业或开发者生态变化。从已有材料看，这不是孤立的标题变化，而是与创业、AI相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文；站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
       "isTranslated": true
     },
     {
@@ -243,74 +381,6 @@
       "isTranslated": true
     },
     {
-      "title": "Newer Claude seems more willing to implement user tracking",
-      "titleZh": "Newer Claude出现新的技术和产品进展",
-      "summary": "Newer Claude发生科技产业或开发者生态变化。从已有材料看，这不是孤立的标题变化，而是与开发者、创业相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
-      "originalSummary": "Newer Claude seems more willing to implement user tracking。",
-      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-      "source": "Hacker News",
-      "region": "国际",
-      "publishedAt": "2027-01-01T16:38:30+00:00",
-      "tags": [
-        "开发者",
-        "创业",
-        "开源",
-        "安全",
-        "软件工程"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 214,
-      "summaryLength": 261,
-      "summaryQuality": "fair",
-      "readerTextZh": "Newer Claude发生科技产业或开发者生态变化。从已有材料看，这不是孤立的标题变化，而是与开发者、创业相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
-      "isTranslated": true
-    },
-    {
-      "title": "Chongqing on Cyberpunk 35mm",
-      "titleZh": "Chongqing出现新的技术和产品进展",
-      "summary": "Chongqing、Cyberpunk发生科技产业或开发者生态变化，涉及关键数字：35m。从已有材料看，这不是孤立的标题变化，而是与开发者、创业相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
-      "originalSummary": "Chongqing on Cyberpunk 35mm。",
-      "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
-      "source": "Hacker News",
-      "region": "国际",
-      "publishedAt": "2027-01-01T16:32:13+00:00",
-      "tags": [
-        "开发者",
-        "创业",
-        "开源",
-        "安全",
-        "软件工程"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 156,
-      "summaryLength": 277,
-      "summaryQuality": "weak",
-      "readerTextZh": "Chongqing、Cyberpunk发生科技产业或开发者生态变化，涉及关键数字：35m。从已有材料看，这不是孤立的标题变化，而是与开发者、创业相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
-      "isTranslated": true
-    },
-    {
-      "title": "Meet Blood, an agent-first programming language coders actually enjoy",
-      "titleZh": "Meet Blood推进 AI 模型与应用能力",
-      "summary": "Hand、AI、It、Blood发生AI 模型或智能体能力进展，涉及关键数字：2026。从已有材料看，这不是孤立的标题变化，而是与软件工程、安全相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Meet Blood发生AI 模型或智能体能力进展。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
-      "originalSummary": "Hand coding was declared obsolete in 2026, and human code review may be the next to fall to AI’s omnivorous autocomplete, but – oh...。It's equally ironic that Blood, a programming language built specifically for AI agents, is now rapidly growin...。“Blood might be the first programming language in history where developers are shipping working apps...。",
-      "url": "https://www.theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776",
-      "source": "The Register",
-      "region": "国际",
-      "publishedAt": "2027-01-01T16:30:00+00:00",
-      "tags": [
-        "软件工程",
-        "安全",
-        "云计算",
-        "AI"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 4154,
-      "summaryLength": 297,
-      "summaryQuality": "medium",
-      "readerTextZh": "Hand、AI、It、Blood发生AI 模型或智能体能力进展，涉及关键数字：2026。从已有材料看，这不是孤立的标题变化，而是与软件工程、安全相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Meet Blood发生AI 模型或智能体能力进展。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
-      "isTranslated": true
-    },
-    {
       "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
       "titleZh": "Meet出现新的技术和产品进展",
       "summary": "Very、Dottie Toplitzky Blum、Virginia Jenkins Riley、Nancy Welker发生科技产业或开发者生态变化，涉及关键数字：40 b。从已有材料看，这不是孤立的标题变化，而是与科学、安全相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。",
@@ -330,29 +400,6 @@
       "summaryLength": 210,
       "summaryQuality": "medium",
       "readerTextZh": "Very、Dottie Toplitzky Blum、Virginia Jenkins Riley、Nancy Welker发生科技产业或开发者生态变化，涉及关键数字：40 b。从已有材料看，这不是孤立的标题变化，而是与科学、安全相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
-      "isTranslated": true
-    },
-    {
-      "title": "What if the bottleneck is software demand, not supply?",
-      "titleZh": "What出现新的技术和产品进展",
-      "summary": "What发生科技产业或开发者生态变化。从已有材料看，这不是孤立的标题变化，而是与开发者、创业相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
-      "originalSummary": "What if the bottleneck is software demand, not supply?。",
-      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
-      "source": "Hacker News",
-      "region": "国际",
-      "publishedAt": "2027-01-01T15:43:02+00:00",
-      "tags": [
-        "开发者",
-        "创业",
-        "开源",
-        "安全",
-        "软件工程"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 205,
-      "summaryLength": 254,
-      "summaryQuality": "fair",
-      "readerTextZh": "What发生科技产业或开发者生态变化。从已有材料看，这不是孤立的标题变化，而是与开发者、创业相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
       "isTranslated": true
     },
     {
@@ -470,76 +517,9 @@
       "isTranslated": true
     },
     {
-      "title": "The rise of the alt AI accelerators",
-      "titleZh": "AI推进 AI 模型与应用能力",
-      "summary": "November、SC26、Nvidia、Primary发生芯片与算力进展，涉及关键数字：26。从已有材料看，这不是孤立的标题变化，而是与软件工程、安全相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
-      "originalSummary": "November's SC26 conference was chock full of Nvidia news, both from the company and about it, which served to suck a lot of the rh...。Primary rival AMD's messaging around its new CPUs and GPUs was a bit muted due to the onslaught of fast-moving...。Tough town and sometimes you just can't catch a break。",
-      "url": "https://www.theregister.com/hpc/2027/01/01/the-rise-of-the-alt-ai-accelerators/5313280",
-      "source": "The Register",
-      "region": "国际",
-      "publishedAt": "2027-01-01T09:14:00+00:00",
-      "tags": [
-        "软件工程",
-        "安全",
-        "云计算",
-        "AI",
-        "芯片"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 6412,
-      "summaryLength": 279,
-      "summaryQuality": "medium",
-      "readerTextZh": "November、SC26、Nvidia、Primary发生芯片与算力进展，涉及关键数字：26。从已有材料看，这不是孤立的标题变化，而是与软件工程、安全相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
-      "isTranslated": true
-    },
-    {
-      "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
-      "titleZh": "Foxit Confirms Admin Console披露安全风险",
-      "summary": "Foxit、Foxit Admin Console发生科技产业或开发者生态变化。从已有材料看，这不是孤立的标题变化，而是与安全、漏洞相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Foxit Confirms Admin Console、Breach、Urges Microsoft Entra Users、Revoke App Secrets发生安全事件或漏洞修复。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。",
-      "originalSummary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console...。",
-      "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
-      "source": "The Hacker News",
-      "region": "国际",
-      "publishedAt": "2027-01-01T07:02:29+00:00",
-      "tags": [
-        "安全",
-        "漏洞",
-        "攻击",
-        "软件工程"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 396,
-      "summaryLength": 317,
-      "summaryQuality": "medium",
-      "readerTextZh": "Foxit、Foxit Admin Console发生科技产业或开发者生态变化。从已有材料看，这不是孤立的标题变化，而是与安全、漏洞相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Foxit Confirms Admin Console、Breach、Urges Microsoft Entra Users、Revoke App Secrets发生安全事件或漏洞修复。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
-      "isTranslated": true
-    },
-    {
-      "title": "Linux Mint and Deepin both turn 27 amid distro release flurry",
-      "titleZh": "Linux Mint出现新的技术和产品进展",
-      "summary": "First、Linux Mint、Christmas、It发生科技产业或开发者生态变化，涉及关键数字：27。从已有材料看，这不是孤立的标题变化，而是与软件工程、安全相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Linux Mint、Deepin发生科技产业或开发者生态变化，涉及关键数字：27。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
-      "originalSummary": "First and probably set to be the most popular was Linux Mint 27。The new version débuted a week before Christmas , and the project has pages describing what's new in the relea...。It's not just the end of the working week, it's the end of the working year, and a lot of projects a...。",
-      "url": "https://www.theregister.com/os-platforms/2027/01/01/linux-mint-and-deepin-both-turn-27-amid-distro-release-flurry/5318731",
-      "source": "The Register",
-      "region": "国际",
-      "publishedAt": "2027-01-01T03:55:00+00:00",
-      "tags": [
-        "软件工程",
-        "安全",
-        "云计算",
-        "开源"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 3467,
-      "summaryLength": 321,
-      "summaryQuality": "medium",
-      "readerTextZh": "First、Linux Mint、Christmas、It发生科技产业或开发者生态变化，涉及关键数字：27。从已有材料看，这不是孤立的标题变化，而是与软件工程、安全相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Linux Mint、Deepin发生科技产业或开发者生态变化，涉及关键数字：27。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
-      "isTranslated": true
-    },
-    {
       "title": "The government squeezes in one more startup stake before 2027",
       "titleZh": "政府在2027年之前再挤入一家初创企业的股份",
-      "summary": "政府在2027年之前再挤入一家初创企业的股份。相关公司/项目发生科技产业或开发者生态变化，涉及关键数字：2027。从已有材料看，这不是孤立的标题变化，而是与创业、AI相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文；站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
+      "summary": "政府在2027年之前再挤进一家初创企业的股份。相关公司/项目发生科技产业或开发者生态变化，涉及关键数字：2027。从已有材料看，这不是孤立的标题变化，而是与创业、AI相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文；站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
       "originalSummary": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too。David Sacks, who co-founded Craft, served as the White House AI and crypto czar and now co-chairs the same sci...。The Federal Aviation Administration said Thursday it has secured a warrant in Air Space Intelligence...。",
       "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
       "source": "TechCrunch",
@@ -556,7 +536,7 @@
       "sourceTextLength": 5576,
       "summaryLength": 287,
       "summaryQuality": "strong",
-      "readerTextZh": "政府在2027年之前再挤入一家初创企业的股份。相关公司/项目发生科技产业或开发者生态变化，涉及关键数字：2027。从已有材料看，这不是孤立的标题变化，而是与创业、AI相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文；站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
+      "readerTextZh": "政府在2027年之前再挤进一家初创企业的股份。相关公司/项目发生科技产业或开发者生态变化，涉及关键数字：2027。从已有材料看，这不是孤立的标题变化，而是与创业、AI相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文；站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
       "isTranslated": true
     },
     {
@@ -580,29 +560,6 @@
       "summaryLength": 314,
       "summaryQuality": "fair",
       "readerTextZh": "Virginia Governor Abigail Spanberger、Thursday发生AI 模型或智能体能力进展。从已有材料看，这不是孤立的标题变化，而是与安全、漏洞相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Virginia、AI发生AI 模型或智能体能力进展。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
-      "isTranslated": true
-    },
-    {
-      "title": "No needle needed! Play your records with an iPhone camera and GPT instead",
-      "titleZh": "No推进 AI 模型与应用能力",
-      "summary": "An AI、AI-written、Pro Max、Matt Beton发生AI 模型或智能体能力进展，涉及关键数字：17。从已有材料看，这不是孤立的标题变化，而是与软件工程、安全相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。No、Play、GPT发生科技产业或开发者生态变化。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
-      "originalSummary": "An AI researcher has found a way to play his tunes without a needle, relying instead on his iPhone camera and AI-written software...。“This proof-of-concept showed that audio reconstruction using a video taken on an iPhone 17 Pro Max camera is...。Matt Beton, a Cambridge mathematics graduate who helped establish the research team at open source A...。",
-      "url": "https://www.theregister.com/offbeat/2026/12/31/no-needle-needed-play-your-records-with-an-iphone-camera-and-gpt-instead/5318770",
-      "source": "The Register",
-      "region": "国际",
-      "publishedAt": "2026-12-31T19:42:50+00:00",
-      "tags": [
-        "软件工程",
-        "安全",
-        "云计算",
-        "AI",
-        "开源"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 4187,
-      "summaryLength": 310,
-      "summaryQuality": "medium",
-      "readerTextZh": "An AI、AI-written、Pro Max、Matt Beton发生AI 模型或智能体能力进展，涉及关键数字：17。从已有材料看，这不是孤立的标题变化，而是与软件工程、安全相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。No、Play、GPT发生科技产业或开发者生态变化。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
       "isTranslated": true
     },
     {
@@ -698,68 +655,153 @@
       "isTranslated": true
     },
     {
-      "title": "DDR5 太贵：AMD 宣布让 AM4 再战一年，2027 继续支持并扩充入门级 CPU 产品线",
-      "titleZh": "DDR5 太贵：AMD 宣布让 AM4 再战一年，2027 继续支持并扩充入门级 CPU 产品线",
-      "summary": "今日报道，AMD 高管确认 2027 年将继续延长 AM4 平台支持，并扩大入门级处理器产品阵容，同时继续布局游戏、创作和 AI 等市场。AMD 日本公司组件渠道（APJ）售前负责人佐藤美明在采访中表示，AMD 将继续提供适合游戏、创作和 AI 等不同需求的产品，并通过延长 AM4 插槽支持、扩充低端产品阵容，让用户继续升级和完善 PC。该显卡配备 32GB 显存，他认为，随着本地 AI 需求增长，以及 ROCm 软件生态和大语言模型优化持续完善，这款产品更容易获得市场关注 CPU 方面，他表示 R7 9800X3D 仍然保持较高人气，并特别提到 3D...。",
-      "originalSummary": "今日报道，AMD 高管确认 2027 年将继续延长 AM4 平台支持，并扩大入门级处理器产品阵容，同时继续布局游戏、创作和 AI 等市场。AMD 日本公司组件渠道（APJ）售前负责人佐藤美明在采访中表示，AMD 将继续提供适合游戏、创作和 AI 等不同需求的产品，并通过延长 AM4 插槽支持、扩充低端产品阵容，让用户继续升级和完善 PC。该显卡配备 32GB 显存，他认为，随着本地 AI 需求增长，以及 ROCm 软件生态和大语言模型优化持续完善，这款产品更容易获得市场关注 CPU 方面，他表示 R7 9800X3D 仍然保持较高人气，并特别提到 3D...。",
-      "url": "https://www.ithome.com/1/050/845.htm",
-      "source": "IT之家",
-      "region": "国内",
-      "publishedAt": "2027-01-01T15:44:37+00:00",
+      "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+      "titleZh": "Amazon SageMaker Optimized Generative推进 AI 模型与应用能力",
+      "summary": "You、LLM、HyperPod、Starting发生AI 模型或智能体能力进展。从已有材料看，这不是孤立的标题变化，而是与AI、云计算相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Amazon SageMaker Optimized Generative、AI、Amazon SageMaker HyperPod发生AI 模型或智能体能力进展。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。",
+      "originalSummary": "You can now find the best way to serve a large language model (LLM) on your own HyperPod cluster, measured against your own traffi...。Starting today, inference recommendations is available on HyperPod clusters orchestrated by Amazon Elastic Kub...。",
+      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+      "source": "AWS Machine Learning Blog",
+      "region": "国际",
+      "publishedAt": "2026-12-30T23:30:18+00:00",
       "tags": [
-        "国内科技",
-        "消费电子",
+        "AI",
+        "云计算",
+        "工程",
+        "安全",
+        "软件工程"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 52965,
+      "summaryLength": 309,
+      "summaryQuality": "medium",
+      "readerTextZh": "You、LLM、HyperPod、Starting发生AI 模型或智能体能力进展。从已有材料看，这不是孤立的标题变化，而是与AI、云计算相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Amazon SageMaker Optimized Generative、AI、Amazon SageMaker HyperPod发生AI 模型或智能体能力进展。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
+      "isTranslated": true
+    },
+    {
+      "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+      "titleZh": "How Senpex推进 AI 模型与应用能力",
+      "summary": "Senpex、United States、Canada、Amazon发生AI 模型或智能体能力进展，涉及关键数字：60。从已有材料看，这不是孤立的标题变化，而是与AI、云计算相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。How Senpex、MCP、Amazon Bedrock AgentCore发生AI 模型或智能体能力进展。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。",
+      "originalSummary": "Senpex, a last-mile delivery platform operating across the United States and Canada, built a self-serve logistics agent on Amazon...。In this post, we describe what New Math Data, an AWS Premier Tier Services Partner, built for Senpex: a Model...。Its dispatchers now get answers from live operational data in plain language, often in under 60 seco...。",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+      "source": "AWS Machine Learning Blog",
+      "region": "国际",
+      "publishedAt": "2026-12-30T19:26:23+00:00",
+      "tags": [
+        "AI",
+        "云计算",
+        "工程",
+        "安全",
+        "软件工程"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 13910,
+      "summaryLength": 300,
+      "summaryQuality": "medium",
+      "readerTextZh": "Senpex、United States、Canada、Amazon发生AI 模型或智能体能力进展，涉及关键数字：60。从已有材料看，这不是孤立的标题变化，而是与AI、云计算相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。How Senpex、MCP、Amazon Bedrock AgentCore发生AI 模型或智能体能力进展。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
+      "isTranslated": true
+    },
+    {
+      "title": "AI 系统测试：新场景下的同源技术",
+      "titleZh": "AI 系统测试：新场景下的同源技术",
+      "summary": "AI 带来了新风险，但基于风险的测试本身没有变 Dominique Mühlbauer 在 Agile Testing Days 大会题为 “Back to the Basics” 的演讲中提出：测试的本质是收集信息，降低不确定性。不要看到绿色通过标识、自动修复的测试就直接采信，一定要确认通过的真实原因 3. 基于风险的测试：由于穷举测试 AI 的输出是不现实的，所以应该根据真实世界的故障影响来确定测试深度 查看英文原文： https://www...。AI 带来了新风险（幻觉、偏见、不确定性），但基于风险的测试本身没有变。",
+      "originalSummary": "AI 带来了新风险，但基于风险的测试本身没有变 Dominique Mühlbauer 在 Agile Testing Days 大会题为 “Back to the Basics” 的演讲中提出：测试的本质是收集信息，降低不确定性。不要看到绿色通过标识、自动修复的测试就直接采信，一定要确认通过的真实原因 3. 基于风险的测试：由于穷举测试 AI 的输出是不现实的，所以应该根据真实世界的故障影响来确定测试深度 查看英文原文： https://www...。AI 带来了新风险（幻觉、偏见、不确定性），但基于风险的测试本身没有变。",
+      "url": "https://www.infoq.cn/article/6lJ1DQD6AAVZlWpoCf6S?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
+      "region": "国内",
+      "publishedAt": "2027-01-02T11:00:00+00:00",
+      "tags": [
+        "软件工程",
+        "架构",
         "AI"
       ],
       "analysisMethod": "article-text",
-      "sourceTextLength": 2013,
-      "summaryLength": 234,
+      "sourceTextLength": 1928,
+      "summaryLength": 219,
       "summaryQuality": "strong",
-      "readerTextZh": "据日本媒体 AKIBA PC Hotline! 今日报道，AMD 高管确认 2027 年将继续延长 AM4 平台支持，并扩大入门级处理器产品阵容，同时继续布局游戏、创作和 AI 等市场 AMD 日本公司组件渠道（APJ）售前负责人佐藤美明在采访中表示，AMD 将继续提供适合游戏、创作和 AI 等不同需求的产品，并通过延长 AM4 插槽支持、扩充低端产品阵容，让用户继续升级和完善 PC 在处理器方面，他还特别推荐了面向 AM4 平台的 R5 5500F，以及面向 AM5 平台的 R5 7500F 前者采用 Zen 3 架构，兼容 DDR4 内存，可供现有 AM4 用户升级时考虑 在 AM4 产品方面，R5 5500F 是 AMD 于 2026 年 9 月最新推出的 Zen 3 桌面处理器，采用 6 核 12 线程设计，支持 DDR4 内存，附带“幽灵潜行”散热器 对于 AM5 平台，AMD 此前在 2026 年台北国际电脑展上确认 AM5 平台支持将延续至 2029 年 AMD R5 7500F 作为 AM5 入门选择，用户未来无需更换主板即可升级到更高性能的 AM5 处理器（具体兼容性仍取决于主板及 BIOS 支持）",
+      "readerTextZh": "AI 带来了新风险，但基于风险的测试本身没有变 测试的本质是收集信息，降低不确定性 AI 带来了新风险，但基于风险的测试本身没有变 Dominique Mühlbauer 在 Agile Testing Days 大会题为 “Back to the Basics” 的演讲中提出：测试的本质是收集信息，降低不确定性 AI 带来了新风险（幻觉、偏见、不确定性），但基于风险的测试本身没有变 他建议团队从单次执行的“通过/失败”判定转向统计阈值判定，借助大规模评估实现模型漂移监控，并且测试完整的系统，而不只是模型本身 Mühlbauer 认为，信息收集是测试行业的核心 尽管出现了毒性（Toxicity）、人机对齐（Human-AI Alignment）、上下文窗口（Context Window）、提示词工程（Prompt Engineering）等新术语，这一点在 AI 时代依旧没变 测试人员仍可使用他们熟悉的工具和技术，例如基于风险的测试、探索性测试、指标度量与问题排查 风险帮我们确定该去哪里收集信息，测试则是风险缓解的重要手段 AI 对应新的质量标准与风险，例如幻觉、偏见、不确定性 我们面对的是一个全新的风险版图，但测试本身没有变",
       "isTranslated": false
     },
     {
-      "title": "奕境总经理曾清林谈“L3 自动驾驶”：现售车型能否升级由法规、标准和准入审查来回答",
-      "titleZh": "奕境总经理曾清林谈“L3 自动驾驶”：现售车型能否升级由法规、标准和准入审查来回答",
-      "summary": "奕境汽车品牌总经理曾清林 2026 年 12 月 31 日在其微博发文谈 L3 自动驾驶标准，称坚定支持 L3 相关国家标准和准入体系建设，当前阶段应把精力放在提升 L2 阶段辅助驾驶的能力与安全性上。▲ 奕境汽车品牌总经理曾清林 据其微博内容，他认为 L3 标准让智驾能力的评价 不再只依赖企业自己的讲述 、一段视频或某个特定场景下的展示，而是回到统一、严格、可验证的安全标尺之下。曾清林称，他此前已把 L3 相关标准打印出来研读多遍，感受是该标准对自动驾驶技术水平和企业体系能力提出很高要求，考核的不再是某一项功能，而是研发、验证、运行与安全保障的一整套能力。",
-      "originalSummary": "奕境汽车品牌总经理曾清林 2026 年 12 月 31 日在其微博发文谈 L3 自动驾驶标准，称坚定支持 L3 相关国家标准和准入体系建设，当前阶段应把精力放在提升 L2 阶段辅助驾驶的能力与安全性上。▲ 奕境汽车品牌总经理曾清林 据其微博内容，他认为 L3 标准让智驾能力的评价 不再只依赖企业自己的讲述 、一段视频或某个特定场景下的展示，而是回到统一、严格、可验证的安全标尺之下。曾清林称，他此前已把 L3 相关标准打印出来研读多遍，感受是该标准对自动驾驶技术水平和企业体系能力提出很高要求，考核的不再是某一项功能，而是研发、验证、运行与安全保障的一整套能力。",
-      "url": "https://www.ithome.com/1/050/843.htm",
-      "source": "IT之家",
+      "title": "Exact：面向 AI 原生的语言与框架，用于构建原生跨平台应用",
+      "titleZh": "Exact：面向 AI 原生的语言与框架，用于构建原生跨平台应用",
+      "summary": "它使用一种基于缩进的强类型语言 Contract，该语言会被编译为基于 Rust 的运行时计划 你可以用 Contract 声明 UI、数据结构、查询以及同步写入。推荐使用 TypeScript 编写“普通应用逻辑”——在移动端编译为可在 ibex3 上执行的 .ibc ，实现快速热重载和 OTA 更新，在 Web 端则编译为普通 ESM。他们用 AI 智能体将一个拥有 10 项功能的现有 React Native 应用移植到 Exact，过程中生成了约 8600 行 Contract 和 TypeScript 代码。",
+      "originalSummary": "它使用一种基于缩进的强类型语言 Contract，该语言会被编译为基于 Rust 的运行时计划 你可以用 Contract 声明 UI、数据结构、查询以及同步写入。推荐使用 TypeScript 编写“普通应用逻辑”——在移动端编译为可在 ibex3 上执行的 .ibc ，实现快速热重载和 OTA 更新，在 Web 端则编译为普通 ESM。他们用 AI 智能体将一个拥有 10 项功能的现有 React Native 应用移植到 Exact，过程中生成了约 8600 行 Contract 和 TypeScript 代码。",
+      "url": "https://www.infoq.cn/article/gmJL3rYjeTjzGHulm9qf?utm_source=rss&utm_medium=article",
+      "source": "InfoQ 中文",
       "region": "国内",
-      "publishedAt": "2027-01-01T15:34:59+00:00",
+      "publishedAt": "2027-01-02T10:00:00+00:00",
       "tags": [
-        "国内科技",
-        "消费电子",
-        "安全",
-        "机器人"
+        "软件工程",
+        "架构",
+        "AI"
       ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 794,
-      "summaryLength": 245,
-      "summaryQuality": "medium",
-      "readerTextZh": "奕境汽车品牌总经理曾清林 2026 年 12 月 31 日在其微博发文谈 L3 自动驾驶标准，称坚定支持 L3 相关国家标准和准入体系建设，当前阶段应把精力放在提升 L2 阶段辅助驾驶的能力与安全性上 ▲ 奕境汽车品牌总经理曾清林 据其微博内容，他认为 L3 标准让智驾能力的评价 不再只依赖企业自己的讲述 、一段视频或某个特定场景下的展示，而是回到统一、严格、可验证的安全标尺之下 曾清林称，他此前已把 L3 相关标准打印出来研读多遍，感受是该标准对自动驾驶技术水平和企业体系能力提出很高要求，考核的不再是某一项功能，而是研发、验证、运行与安全保障的一整套能力 他提到，目前行业智驾水平良莠不齐，有些连 L2 都没做好、做稳定 对于现售车型能否升级、OTA 需要经过什么程序、软硬件分别需要达到什么要求， 他表示应当由法规、标准和准入审查回答 ，并称“政策讨论不是阵营之争” ▲ 奕境曾清林微博截图 IT之家注意到，强制性国家标准《智能网联汽车自动驾驶系统安全要求》（GB 44721—2026）于 2026 年 7 月 30 日批准发布， 将于 2027 年 7 月 1 日起在国内实施 ，适用于搭载 L3 级、L4 级系统的 M 类和 N 类车辆 据IT之家 2026 年 12 月 27 日报道，比亚迪集团高级副总裁、汽车新技术研究院院长杨冬生表示，在售的 L3 架构车型尚未获得相关公告， 未来也不能通过 OTA 升级获得 L3 功能 ，配套制度预计到 2028 年才能全面就位 《 比亚迪杨冬生：在售 L3 架构车型尚未获得相关公告，未来不能通过 OTA 升级获得 L3 功能 》",
+      "analysisMethod": "article-text",
+      "sourceTextLength": 1859,
+      "summaryLength": 216,
+      "summaryQuality": "strong",
+      "readerTextZh": "Expo 团队推出基于 Rust 的“智能体原生”框架 Exact，支持单源码编译为 iOS、Android、Web、macOS 等多平台原生应用 Expo 团队推出基于 Rust 的“智能体原生”框架 Exact，支持单源码编译为 iOS、Android、Web、macOS 等多平台原生应用 由热门 React 框架 Expo 背后的团队打造的 Exact 是一个基于 Rust 的“智能体原生”框架 ，支持用一套源码构建面向 iOS、Android、Linux、Web、macOS 等多平台的应用 Exact 的核心架构在所有平台上共用一套常驻场景 它使用一种基于缩进的强类型语言 Contract，该语言会被编译为基于 Rust 的运行时计划 你可以用 Contract 声明 UI、数据结构、查询以及同步写入 Contract 做了刻意的约束：不支持递归循环、没有隐式副作用链、不存在重渲染断崖 编译器在构建阶段就知道所有依赖，只更新发生变化的部分 应用逻辑可以用 Rust 或 TypeScript 编写 推荐使用 TypeScript 编写“普通应用逻辑”——在移动端编译为可在 ibex3 上执行的 .ibc ，实现快速热重载和 OTA 更新，在 Web 端则编译为普通 ESM Rust 更适合对性能敏感的代码、原生绑定和确定性逻辑 两种语言可以混合使用，开发者也可以选择不使用 TypeScript，而是构建纯 Rust 二进制文件 Exact 力求在每个平台上尽可能保持原生 它在 Web 上使用 DOM/CSS，运行时仅约 20 KB",
       "isTranslated": false
     },
     {
-      "title": "AI 辅助攻击 4 个月增 91 倍：网安团队满负荷，超六成从业者称缺人",
-      "titleZh": "AI 辅助攻击 4 个月增 91 倍：网安团队满负荷，超六成从业者称缺人",
-      "summary": "据 CBS News 于 2026 年 12 月 31 日报道，AI 辅助的网络攻击激增，使网络安全事件响应团队长期处于满负荷状态，部分公司已开始拒接新的委托。据该媒体报道，网络安全公司 Counter Hack 创始人 Ed Skoudis 表示，这些公司严重超出服务能力，甚至无法履行与客户签订的预付服务协议。据 2026 年 12 月发布的 ISC2 劳动力研究，对全球 1.7 万余名网络安全从业者的调查显示， 近三分之二（63%） 称所在组织缺少预防和排查安全问题所需的人手，77% 处于中度到高度工作压力之下。",
-      "originalSummary": "据 CBS News 于 2026 年 12 月 31 日报道，AI 辅助的网络攻击激增，使网络安全事件响应团队长期处于满负荷状态，部分公司已开始拒接新的委托。据该媒体报道，网络安全公司 Counter Hack 创始人 Ed Skoudis 表示，这些公司严重超出服务能力，甚至无法履行与客户签订的预付服务协议。据 2026 年 12 月发布的 ISC2 劳动力研究，对全球 1.7 万余名网络安全从业者的调查显示， 近三分之二（63%） 称所在组织缺少预防和排查安全问题所需的人手，77% 处于中度到高度工作压力之下。",
-      "url": "https://www.ithome.com/1/050/840.htm",
+      "title": "从国外系统到国产自研，中国航信自主可控离港平台在北京首都机场启用",
+      "titleZh": "从国外系统到国产自研，中国航信自主可控离港平台在北京首都机场启用",
+      "summary": "据中国民航报，2027 年 1 月 1 日零时，中国航信配合北京首都国际机场将全部 40 家国内、地区及国际航空公司使用的离港平台 从原国外系统平稳切换至中国航信自主研发的国产化 ASCII 离港平台。中国航信 ASCII 离港平台长期服务于国内各机场，为国内外航空公司提供值机、登机等核心离港业务的技术支撑， 运行至今已有 15 年。这是继 2026 年 5 月国产化 ASCII 离港平台在广州白云国际机场完全启用之后，再次在核心枢纽机场整体替换为完全自主可控的国产离港平台。",
+      "originalSummary": "据中国民航报，2027 年 1 月 1 日零时，中国航信配合北京首都国际机场将全部 40 家国内、地区及国际航空公司使用的离港平台 从原国外系统平稳切换至中国航信自主研发的国产化 ASCII 离港平台。中国航信 ASCII 离港平台长期服务于国内各机场，为国内外航空公司提供值机、登机等核心离港业务的技术支撑， 运行至今已有 15 年。这是继 2026 年 5 月国产化 ASCII 离港平台在广州白云国际机场完全启用之后，再次在核心枢纽机场整体替换为完全自主可控的国产离港平台。",
+      "url": "https://www.ithome.com/1/050/929.htm",
       "source": "IT之家",
       "region": "国内",
-      "publishedAt": "2027-01-01T15:15:51+00:00",
+      "publishedAt": "2027-01-02T03:55:12+00:00",
       "tags": [
         "国内科技",
         "消费电子",
-        "AI",
-        "安全"
+        "云计算"
       ],
       "analysisMethod": "feed-text",
-      "sourceTextLength": 895,
-      "summaryLength": 217,
+      "sourceTextLength": 492,
+      "summaryLength": 209,
       "summaryQuality": "medium",
-      "readerTextZh": "据 CBS News 于 2026 年 12 月 31 日报道，AI 辅助的网络攻击激增，使网络安全事件响应团队长期处于满负荷状态，部分公司已开始拒接新的委托 据该媒体报道，网络安全公司 Counter Hack 创始人 Ed Skoudis 表示，这些公司严重超出服务能力，甚至无法履行与客户签订的预付服务协议 他估算，能够处理入侵事件的专家每周工作达 80 小时 据 2026 年 12 月发布的 ISC2 劳动力研究，对全球 1.7 万余名网络安全从业者的调查显示， 近三分之二（63%） 称所在组织缺少预防和排查安全问题所需的人手，77% 处于中度到高度工作压力之下 报道称，攻击侧数据来自 CrowdStrike 年度威胁报告 2026 年 7 月至 11 月， 该公司观测到的 AI 辅助入侵增长了 91 倍 2025 年入侵者取得目标访问权的平均用时为 29 分钟，比 2024 年快 65% 网络安全公司 Gigamon CEO Shane Buckley 称，以往攻防双方都是人，如今攻击方以机器速度推进，形成不对等，“就像带刀去参加枪战”",
+      "readerTextZh": "据中国民航报，2027 年 1 月 1 日零时，中国航信配合北京首都国际机场将全部 40 家国内、地区及国际航空公司使用的离港平台 从原国外系统平稳切换至中国航信自主研发的国产化 ASCII 离港平台 整个切换过程平稳有序，系统运行稳定，航班保障正常， 旅客出行无感 IT之家注： 离港系统是支撑民航航班运行与旅客出行的核心信息系统 ，其自主可控水平直接关系行业运行安全 中国航信 ASCII 离港平台长期服务于国内各机场，为国内外航空公司提供值机、登机等核心离港业务的技术支撑， 运行至今已有 15 年 这是继 2026 年 5 月国产化 ASCII 离港平台在广州白云国际机场完全启用之后，再次在核心枢纽机场整体替换为完全自主可控的国产离港平台 为确保切换顺利进行，中国航信与首都机场组建联合项目组，抽调 100 余名业务技术骨干集中办公、协同推进 项目从启动到正式投产历时 4 个月 ，累计完成 600 多套前端软件、近 2500 套设备部署，完成 40 家航空公司系统逐一对接联调，并实现与机场各生产系统的打通衔接",
+      "isTranslated": false
+    },
+    {
+      "title": "叫上 5 个好友一起闯罪城，《GTA: VCS》民间 PC 版迎来免费联机 MOD",
+      "titleZh": "叫上 5 个好友一起闯罪城，《GTA: VCS》民间 PC 版迎来免费联机 MOD",
+      "summary": "《GTA：罪恶都市传奇（VCS）》迎来全新玩家自制模组 VCS Multiplayer，支持 2 至 6 名玩家在 PC 上联机通关全部剧情 ，还带回了曾经由 PSP 独占的 10 种多人模式。《GTA：罪恶都市传奇》此前全平台均不支持多人合作游玩剧情，模组作者 Cavalier 推出的免费模组 VCS Multiplayer 填补了这一空白，最多可容纳 6 人在线游玩。VCS Multiplayer 于去年 12 月 31 日登陆 GitHub，首发版本号为 0.1.0，适配玩家社区打造的《罪恶都市传奇 20 周年纪念版》，即 2006 年 PSP 原作的原生 PC 移植版。",
+      "originalSummary": "《GTA：罪恶都市传奇（VCS）》迎来全新玩家自制模组 VCS Multiplayer，支持 2 至 6 名玩家在 PC 上联机通关全部剧情 ，还带回了曾经由 PSP 独占的 10 种多人模式。《GTA：罪恶都市传奇》此前全平台均不支持多人合作游玩剧情，模组作者 Cavalier 推出的免费模组 VCS Multiplayer 填补了这一空白，最多可容纳 6 人在线游玩。VCS Multiplayer 于去年 12 月 31 日登陆 GitHub，首发版本号为 0.1.0，适配玩家社区打造的《罪恶都市传奇 20 周年纪念版》，即 2006 年 PSP 原作的原生 PC 移植版。",
+      "url": "https://www.ithome.com/1/050/890.htm",
+      "source": "IT之家",
+      "region": "国内",
+      "publishedAt": "2027-01-02T03:26:16+00:00",
+      "tags": [
+        "国内科技",
+        "消费电子",
+        "开源"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 1012,
+      "summaryLength": 234,
+      "summaryQuality": "medium",
+      "readerTextZh": "《GTA：罪恶都市传奇（VCS）》迎来全新玩家自制模组 VCS Multiplayer，支持 2 至 6 名玩家在 PC 上联机通关全部剧情 ，还带回了曾经由 PSP 独占的 10 种多人模式 该模组仅适用于 玩家自行移植的非官方 PC 版 ，首个版本也明确标注为测试版 《GTA：罪恶都市传奇》此前全平台均不支持多人合作游玩剧情，模组作者 Cavalier 推出的免费模组 VCS Multiplayer 填补了这一空白，最多可容纳 6 人在线游玩 IT之家附链接： https://github.com/Karimov-Akbar/vcs-multiplayer VCS Multiplayer 于去年 12 月 31 日登陆 GitHub，首发版本号为 0.1.0，适配玩家社区打造的《罪恶都市传奇 20 周年纪念版》，即 2006 年 PSP 原作的原生 PC 移植版 玩家无需单独启动程序，直接在游戏菜单中选择新增的“多人游戏”选项即可 联机时，由一名玩家担任房主，游戏进度以房主的存档为准 其他玩家加入房主的游戏世界后， 从跟踪车辆到消灭守卫，所有任务目标都能帮忙完成",
+      "isTranslated": false
+    },
+    {
+      "title": "App+1 | 光韵：让 Mac 的多屏亮度更好调节",
+      "titleZh": "App+1 | 光韵：让 Mac 的多屏亮度更好调节",
+      "summary": "我们会不定期挑选 Matrix 最优质的文章，展示来自用户的最真实的体验和观点 晚上加班关了灯，按键盘上的 F1 想把屏幕调暗一点，结果只有笔记本那块屏幕暗下去了，面前那台 27 寸大屏依然亮得刺眼。MacBook 自带屏幕的亮度曲线和外接屏完全不是一回事——同样设成 50%，MacBook 已经很柔和了，外接屏可能还亮得发白。老牌的 Lunar 功能非常全，不过对我来说界面偏重，20 多美元的定价也稍微高了些 折腾到最后，我干脆用纯 Swift 和 AppKit 自己写了一个原生小工具，中文名叫 「光韵」（LumaTone）。",
+      "originalSummary": "我们会不定期挑选 Matrix 最优质的文章，展示来自用户的最真实的体验和观点 晚上加班关了灯，按键盘上的 F1 想把屏幕调暗一点，结果只有笔记本那块屏幕暗下去了，面前那台 27 寸大屏依然亮得刺眼。MacBook 自带屏幕的亮度曲线和外接屏完全不是一回事——同样设成 50%，MacBook 已经很柔和了，外接屏可能还亮得发白。老牌的 Lunar 功能非常全，不过对我来说界面偏重，20 多美元的定价也稍微高了些 折腾到最后，我干脆用纯 Swift 和 AppKit 自己写了一个原生小工具，中文名叫 「光韵」（LumaTone）。",
+      "url": "https://sspai.com/post/121503",
+      "source": "少数派",
+      "region": "国内",
+      "publishedAt": "2027-01-02T03:02:27+00:00",
+      "tags": [
+        "数字生活",
+        "软件工具"
+      ],
+      "analysisMethod": "article-text",
+      "sourceTextLength": 2226,
+      "summaryLength": 228,
+      "summaryQuality": "strong",
+      "readerTextZh": "怎么让两块不同的屏幕在日常调节时，观感始终同步？ 查看全文 怎么让两块不同的屏幕在日常调节时，观感始终同步？ Matrix 是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考 我们会不定期挑选 Matrix 最优质的文章，展示来自用户的最真实的体验和观点 晚上加班关了灯，按键盘上的 F1 想把屏幕调暗一点，结果只有笔记本那块屏幕暗下去了，面前那台 27 寸大屏依然亮得刺眼 好不容易腾出一只手，伸到显示器背面摸索那个反人类的五向摇杆，按进菜单一层层调完亮度，第二天早上拉开窗帘，又得重新抠一遍 更折腾的是双屏拼接 MacBook 自带屏幕的亮度曲线和外接屏完全不是一回事——同样设成 50%，MacBook 已经很柔和了，外接屏可能还亮得发白 把外接屏单独拉低，到了中午太阳大的时候，两块屏幕的明暗反差又会反过来 其实市面上早就有不少成熟工具 开源免费的 MonitorControl 日常够用，但多屏之间的非线性亮度对齐和分时段曲线稍微欠了一点",
       "isTranslated": false
     },
     {
@@ -806,49 +848,6 @@
       "isTranslated": false
     },
     {
-      "title": "Canvas 获得 HTML 的交互能力，Web 开发者却要面对新的隐私争议",
-      "titleZh": "Canvas 获得 HTML 的交互能力，Web 开发者却要面对新的隐私争议",
-      "summary": "Chrome 157 正式推出 HTML-in-Canvas：让实时 DOM 内容融入 2D、WebGL 和 WebGPU 场景 Chrome 157 正式推出 HTML-in-Canvas：让实时 DOM 内容融入 2D、WebGL 和 WebGPU 场景...。该 API 允许开发者在 元素内部渲染实时、可交互的 HTML 内容，支持 2D、WebGL 和 WebGPU 上下文，同时保留传统 Canvas 渲染通常会丢失的各种交互行为 WICG 提案说明文档 介绍了这套 API...。通过该 API 绘制的内容仍然保留在无障碍树（Accessibility Tree）中，文本选择、页面内查找（Find in Page）、翻译、自动填充、浏览器扩展和 DevTools 检查等功能也都...。",
-      "originalSummary": "Chrome 157 正式推出 HTML-in-Canvas：让实时 DOM 内容融入 2D、WebGL 和 WebGPU 场景 Chrome 157 正式推出 HTML-in-Canvas：让实时 DOM 内容融入 2D、WebGL 和 WebGPU 场景...。该 API 允许开发者在 元素内部渲染实时、可交互的 HTML 内容，支持 2D、WebGL 和 WebGPU 上下文，同时保留传统 Canvas 渲染通常会丢失的各种交互行为 WICG 提案说明文档 介绍了这套 API...。通过该 API 绘制的内容仍然保留在无障碍树（Accessibility Tree）中，文本选择、页面内查找（Find in Page）、翻译、自动填充、浏览器扩展和 DevTools 检查等功能也都...。",
-      "url": "https://www.infoq.cn/article/rNK4ApVQHQLyYTqiZ7Pq?utm_source=rss&utm_medium=article",
-      "source": "InfoQ 中文",
-      "region": "国内",
-      "publishedAt": "2027-01-01T10:00:00+00:00",
-      "tags": [
-        "软件工程",
-        "架构",
-        "芯片",
-        "安全"
-      ],
-      "analysisMethod": "article-text",
-      "sourceTextLength": 2844,
-      "summaryLength": 277,
-      "summaryQuality": "strong",
-      "readerTextZh": "Chrome 157 正式推出 HTML-in-Canvas：让实时 DOM 内容融入 2D、WebGL 和 WebGPU 场景 Chrome 157 正式推出 HTML-in-Canvas：让实时 DOM 内容融入 2D、WebGL 和 WebGPU 场景 经过约两年的实验和源站试用（Origin Trial），Google 已在 Chrome 157 中正式推出 HTML-in-Canvas API，并默认启用 该 API 允许开发者在 元素内部渲染实时、可交互的 HTML 内容，支持 2D、WebGL 和 WebGPU 上下文，同时保留传统 Canvas 渲染通常会丢失的各种交互行为 WICG 提案说明文档 介绍了这套 API 的五项基本机制：Canvas 启用选项、 drawable 属性、绘制事件、绘制方法，以及几何同步 通过该 API 绘制的内容仍然保留在无障碍树（Accessibility Tree）中，文本选择、页面内查找（Find in Page）、翻译、自动填充、浏览器扩展和 DevTools 检查等功能也都可以正常使用 Canvas 需要设置 content=\"drawable\" ，而每个需要单独绘制的元素都必须带有 drawable 属性 对于 2D Canvas， drawElementImage() 用于绘制元素，通常会自动同步其几何信息 在 WebGL 和 WebGPU 场景中，对应的方法分别是 texElementSubImage2D() 和 drawElementImageToTexture() ，并配合 updateElementGeometry() 使用，以确保命中测试（Hit Testing）和无障碍几何信息能够与 3D 场景中的元素移动保持同步 从 Chrome 157 开始，Chrome 和 Chrome Android 均支持这一功能，基于 Chromium 的 Microsoft Edge 157 也将随之支持 在更早版本的 Chromium 中，开发者可以通过 chrome://flags/#canvas-draw...",
-      "isTranslated": false
-    },
-    {
-      "title": "2027 年第一天，全球 AI 一线大佬集体立下开年 Flag，存档待验！",
-      "titleZh": "2027 年第一天，全球 AI 一线大佬集体立下开年 Flag，存档待验！",
-      "summary": "同一个 2027 年，AI 大佬们预言了不同的剧本 同一个 2027 年，AI 大佬们预言了不同的剧本 早在 2025 年 4 月，前 OpenAI 研究员 Daniel Kokotajlo 和四位合作者发布了一份名为《AI 2027》的报告。写到 2027 年，故事的时间线甚至细化到了每一个月 在他们笔下，AI 从最初帮程序员写写代码，到逐渐接手 AI 研究员的工作，直至有一天，研发下一代 AI 这件事，AI 自己就能搞定了。接下来，类似的突破将出现在更多学科，一个由 AI 推动科学发现的时代正在到来 12 月 17 日，硅谷知名投资人 Elad Gil 发表了一篇题为《2027 年，AI 十倍加速》的长文，引来了马斯克、李飞飞的关注 在 G...。",
-      "originalSummary": "同一个 2027 年，AI 大佬们预言了不同的剧本 同一个 2027 年，AI 大佬们预言了不同的剧本 早在 2025 年 4 月，前 OpenAI 研究员 Daniel Kokotajlo 和四位合作者发布了一份名为《AI 2027》的报告。写到 2027 年，故事的时间线甚至细化到了每一个月 在他们笔下，AI 从最初帮程序员写写代码，到逐渐接手 AI 研究员的工作，直至有一天，研发下一代 AI 这件事，AI 自己就能搞定了。接下来，类似的突破将出现在更多学科，一个由 AI 推动科学发现的时代正在到来 12 月 17 日，硅谷知名投资人 Elad Gil 发表了一篇题为《2027 年，AI 十倍加速》的长文，引来了马斯克、李飞飞的关注 在 G...。",
-      "url": "https://www.infoq.cn/article/vNw7VdFXOToJl4x4F4GP?utm_source=rss&utm_medium=article",
-      "source": "InfoQ 中文",
-      "region": "国内",
-      "publishedAt": "2027-01-01T00:12:00+00:00",
-      "tags": [
-        "软件工程",
-        "架构",
-        "AI"
-      ],
-      "analysisMethod": "article-text",
-      "sourceTextLength": 2308,
-      "summaryLength": 265,
-      "summaryQuality": "strong",
-      "readerTextZh": "同一个 2027 年，AI 大佬们预言了不同的剧本 同一个 2027 年，AI 大佬们预言了不同的剧本 早在 2025 年 4 月，前 OpenAI 研究员 Daniel Kokotajlo 和四位合作者发布了一份名为《AI 2027》的报告 他们 以近乎写科幻小说的方式，详细推演了未来几年 AI 的发展 写到 2027 年，故事的时间线甚至细化到了每一个月 在他们笔下，AI 从最初帮程序员写写代码，到逐渐接手 AI 研究员的工作，直至有一天，研发下一代 AI 这件事，AI 自己就能搞定了 此后，原本需要人类耗费数年才能完成的技术迭代，被压缩到了短短几个月里 当时读这份报告，还有一种读科幻小说特有的乐趣 你可以一边津津有味地追更情节，一边暗自琢磨： 等真到了 2027 年，世界会变成这样吗？ 翻了翻过去一个月科技圈的演讲、访谈和长文，我们发现，赶在新年前给 2027 年立下 Flag 的人还真不少 从奥特曼、马斯克，到 Anthropic 的两位联合创始人，再到硅谷投资人和国内的大模型创业者，大家对新的一年都有不少颇为大胆的设想 就拿贯穿全文的“AI 自主研发下一代 AI”来说，Anthropic 联合创始人 Jack Clark 已经给出了他的下注：这件事在 2027 年落地的概率，大约是 50% 两天前，DeepMind 联合创始人、微软 AI CEO Mustafa Suleyman（穆斯塔法·苏莱曼）也赶在新年前，一口气写下了十五个关于 2027 年的预言 在他的预测中，AI 甚至有了“独立谋生”的本事",
-      "isTranslated": false
-    },
-    {
       "title": "新玩意 258｜少数派的编辑们最近买了啥？",
       "titleZh": "新玩意 258｜少数派的编辑们最近买了啥？",
       "summary": "我们希望通过「编辑部的新玩意」介绍编辑部成员们最近在用的新奇产品，让他们自己来谈谈这些新玩意的使用体验究竟如何。胶卷模式一卷 36 张，可以加载三个胶卷风格混着用，拍完要在手机 app 里换卷，也可以提前卸卷，手机里最多存三卷没冲洗（保存）的胶卷 而且 Rewindpix 的开发团队在国内，买着方便，固件也一直在更新，最新的版本双...。VRR、ALLM 等标准的支持也是一应俱全，配合 VESA DisplayHDR 600 认证和 HDMI 2.1 FRL 接口 —— 我知道参数有点多了，有的参数其实我也没研究明白过，但将 PS5 Pro 从客厅搬到书...。",
@@ -889,52 +888,6 @@
       "summaryQuality": "strong",
       "readerTextZh": "一起来看看你在这些数字载体上留下的痕迹吧 查看全文 一起来看看你在这些数字载体上留下的痕迹吧 一起来看看你在这些数字载体上留下的痕迹吧 一起来看看你在这些数字载体上留下的痕迹吧 时光飞逝，岁月如梭 我们又要迎接全新的一年了，在这最后一个月，各个 App 和平台陆续推出了年度总结报告 今年在 Vibe Coding 的加持下，年度报告们都开始卷了起来，不仅是早早竞相上线，而且在设计与数据方面都异常丰富 一起来看看你在这些数字载体上留下的痕迹吧 「音乐回忆」已经成了 Apple Music 首页的常驻栏目 平时可以按月查看最常听的艺人、歌曲和专辑，也能翻出历年的回忆歌单 12 月 1 日，Apple 率先推出「音乐回忆 2026」 打开「音乐」App 的「新发现」，或者访问 Apple Music 音乐回忆 ⁠，就能查看今年的完整回顾",
       "isTranslated": false
-    },
-    {
-      "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
-      "titleZh": "Amazon SageMaker Optimized Generative推进 AI 模型与应用能力",
-      "summary": "You、LLM、HyperPod、Starting发生AI 模型或智能体能力进展。从已有材料看，这不是孤立的标题变化，而是与AI、云计算相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Amazon SageMaker Optimized Generative、AI、Amazon SageMaker HyperPod发生AI 模型或智能体能力进展。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。",
-      "originalSummary": "You can now find the best way to serve a large language model (LLM) on your own HyperPod cluster, measured against your own traffi...。Starting today, inference recommendations is available on HyperPod clusters orchestrated by Amazon Elastic Kub...。",
-      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
-      "source": "AWS Machine Learning Blog",
-      "region": "国际",
-      "publishedAt": "2026-12-30T23:30:18+00:00",
-      "tags": [
-        "AI",
-        "云计算",
-        "工程",
-        "安全",
-        "软件工程"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 52965,
-      "summaryLength": 309,
-      "summaryQuality": "medium",
-      "readerTextZh": "You、LLM、HyperPod、Starting发生AI 模型或智能体能力进展。从已有材料看，这不是孤立的标题变化，而是与AI、云计算相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Amazon SageMaker Optimized Generative、AI、Amazon SageMaker HyperPod发生AI 模型或智能体能力进展。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
-      "isTranslated": true
-    },
-    {
-      "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
-      "titleZh": "How Senpex推进 AI 模型与应用能力",
-      "summary": "Senpex、United States、Canada、Amazon发生AI 模型或智能体能力进展，涉及关键数字：60。从已有材料看，这不是孤立的标题变化，而是与AI、云计算相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。How Senpex、MCP、Amazon Bedrock AgentCore发生AI 模型或智能体能力进展。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。",
-      "originalSummary": "Senpex, a last-mile delivery platform operating across the United States and Canada, built a self-serve logistics agent on Amazon...。In this post, we describe what New Math Data, an AWS Premier Tier Services Partner, built for Senpex: a Model...。Its dispatchers now get answers from live operational data in plain language, often in under 60 seco...。",
-      "url": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
-      "source": "AWS Machine Learning Blog",
-      "region": "国际",
-      "publishedAt": "2026-12-30T19:26:23+00:00",
-      "tags": [
-        "AI",
-        "云计算",
-        "工程",
-        "安全",
-        "软件工程"
-      ],
-      "analysisMethod": "feed-text",
-      "sourceTextLength": 13910,
-      "summaryLength": 300,
-      "summaryQuality": "medium",
-      "readerTextZh": "Senpex、United States、Canada、Amazon发生AI 模型或智能体能力进展，涉及关键数字：60。从已有材料看，这不是孤立的标题变化，而是与AI、云计算相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。How Senpex、MCP、Amazon Bedrock AgentCore发生AI 模型或智能体能力进展。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
-      "isTranslated": true
     },
     {
       "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
@@ -1003,6 +956,52 @@
       "summaryLength": 312,
       "summaryQuality": "medium",
       "readerTextZh": "When、How、Coding、Git发生AI 模型或智能体能力进展，涉及关键数字：2026。从已有材料看，这不是孤立的标题变化，而是与开源、开发者相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Coding、Git、Top发生AI 模型或智能体能力进展，涉及关键数字：2026。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
+      "isTranslated": true
+    },
+    {
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "titleZh": "Niels Provos披露安全风险",
+      "summary": "In April、Anthropic、Mythos、OpenBSD发生安全事件或漏洞修复，涉及关键数字：2026。从已有材料看，这不是孤立的标题变化，而是与开源、开发者相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Niels Provos、AI发生AI 模型或智能体能力进展。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。",
+      "originalSummary": "In April 2026, Anthropic announced that its Mythos model had found a serious vulnerability in OpenBSD, the security-focused open s...。The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The...。When Niels Provos heard about it, he did what any curious engineer would do: he downloaded the Git r...。",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "source": "GitHub Blog",
+      "region": "国际",
+      "publishedAt": "2026-12-29T16:00:00+00:00",
+      "tags": [
+        "开源",
+        "开发者",
+        "软件工程",
+        "AI",
+        "安全"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 12444,
+      "summaryLength": 313,
+      "summaryQuality": "medium",
+      "readerTextZh": "In April、Anthropic、Mythos、OpenBSD发生安全事件或漏洞修复，涉及关键数字：2026。从已有材料看，这不是孤立的标题变化，而是与开源、开发者相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。Niels Provos、AI发生AI 模型或智能体能力进展。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。如果后续来源补充了技术细节、官方回应或修复计划，下一轮自动更新会重新提炼摘要。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
+      "isTranslated": true
+    },
+    {
+      "title": "60 of our biggest announcements in 2026",
+      "titleZh": "Google AI发布产品或能力更新",
+      "summary": "Google AI、Gemini、Gemini Omni、Pixel发生产品发布或能力更新，涉及关键数字：60 、2026、4。从已有材料看，这不是孤立的标题变化，而是与AI、产品相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。相关公司/项目发生科技产业或开发者生态变化，涉及关键数字：60 、2026。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。",
+      "originalSummary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more。",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "source": "Google AI Blog",
+      "region": "国际",
+      "publishedAt": "2026-12-29T15:00:00+00:00",
+      "tags": [
+        "AI",
+        "产品",
+        "研究",
+        "安全",
+        "软件工程"
+      ],
+      "analysisMethod": "feed-text",
+      "sourceTextLength": 123,
+      "summaryLength": 284,
+      "summaryQuality": "weak",
+      "readerTextZh": "Google AI、Gemini、Gemini Omni、Pixel发生产品发布或能力更新，涉及关键数字：60 、2026、4。从已有材料看，这不是孤立的标题变化，而是与AI、产品相关的产品、平台或安全进展。读者需要知道的重点是：相关主体已经释放了新的动作或风险信号，后续影响可能体现在开发者工作流、企业系统接入、用户数据保护、成本评估或生态竞争上。在更多细节公布前，应重点核对原文中的时间、版本、受影响对象和官方后续说明。相关公司/项目发生科技产业或开发者生态变化，涉及关键数字：60 、2026。目前可确认的信息主要来自来源页面提供的标题、导语和可抓取正文。站内会保留原文入口，便于继续核对发布时间、受影响对象、产品版本、漏洞编号或商业条款。\n\n原文正文较长，已先提供中文核心阅读版；需要核对细节时可打开原文。",
       "isTranslated": true
     }
   ]
